@@ -1,10 +1,10 @@
 # Shell issues
 
-**82** open issues (37 labeled for beginners) across **46** active Shell projects.
+**83** open issues (37 labeled for beginners) across **48** active Shell projects.
 
 [Shell quickstart](../../languages/shell.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/shell.xml)
 
-> Updated automatically on **2026-12-19 21:03 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-20 11:32 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -13,7 +13,7 @@
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
 | [Having trouble with the install](https://github.com/shibco/ableton-linux/issues/384) 💬 3 | [shibco/ableton-linux](https://github.com/shibco/ableton-linux) | 1k | 🟡 help wanted | 2026-12-19 |  |
-| [Introduce sanitize_shell_output to further modules](https://github.com/e-m-b-a/emba/issues/2265) 💬 1 | [e-m-b-a/emba](https://github.com/e-m-b-a/emba) | 3.8k | 🟢 beginner | 2026-12-18 | [📘 guide](https://github.com/e-m-b-a/emba/blob/HEAD/CONTRIBUTING.md) |
+| ['review-findings.sh record --date 2026-13-45' accepts a date that does not exist](https://github.com/sno-ai/agent-skills/issues/226) | [sno-ai/agent-skills](https://github.com/sno-ai/agent-skills) | 885 | 🟢 beginner | 2026-12-19 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/sno-ai/agent-skills/blob/HEAD/CONTRIBUTING.md) |
 | [Request for Windows (arm64) native binary (Windows Co-Pilot PC with Qualcomm Snapdragon X Plus/Elite CPU)](https://github.com/Betterbird/thunderbird-patches/issues/417) 💬 9 | [Betterbird/thunderbird-patches](https://github.com/Betterbird/thunderbird-patches) | 1.1k | 🟡 help wanted | 2026-12-18 |  |
 | [Add 19.1 builds for Sony Xperia Z5 Compact 'suzuran'](https://github.com/lineageos4microg/docker-lineage-cicd/issues/981) | [lineageos4microg/docker-lineage-cicd](https://github.com/lineageos4microg/docker-lineage-cicd) | 559 | 🟡 help wanted | 2026-12-18 |  |
 | [App Request: Qenna Writer](https://github.com/wimpysworld/deb-get/issues/2280) | [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get) | 1.8k | 🟢 beginner | 2026-12-17 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/wimpysworld/deb-get/blob/HEAD/CONTRIBUTING.md) |
@@ -45,7 +45,7 @@
 | [Compatible with UOS / deepin operating systems](https://github.com/mkasberg/ghostty-ubuntu/issues/234) | [mkasberg/ghostty-ubuntu](https://github.com/mkasberg/ghostty-ubuntu) | 1.3k | 🟢 beginner | 2026-11-08 |  |
 | [Issue ghostty on Parrot OS](https://github.com/mkasberg/ghostty-ubuntu/issues/235) | [mkasberg/ghostty-ubuntu](https://github.com/mkasberg/ghostty-ubuntu) | 1.3k | 🟢 beginner | 2026-11-08 |  |
 | [Notebookbar tooltips: Allow custom tooltips](https://github.com/CollaboraOnline/online/issues/10044) 💬 2 | [CollaboraOnline/online](https://github.com/CollaboraOnline/online) | 3.4k | 🟡 help wanted | 2026-11-06 | 📄 AI policy · 🔏 DCO · [📘 guide](https://github.com/CollaboraOnline/online/blob/HEAD/CONTRIBUTING.md) |
-| [Can you please do for GetX](https://github.com/evanca/flutter-ai-rules/issues/2) 💬 1 | [evanca/flutter-ai-rules](https://github.com/evanca/flutter-ai-rules) | 684 | 🟢 beginner | 2026-11-05 |  |
+| [Can you please do for GetX](https://github.com/evanca/flutter-ai-rules/issues/2) 💬 1 | [evanca/flutter-ai-rules](https://github.com/evanca/flutter-ai-rules) | 683 | 🟢 beginner | 2026-11-05 |  |
 | [\[Cinnamon 6.6.7\] Missing icons](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/issues/4239) 💬 2 | [PapirusDevelopmentTeam/papirus-icon-theme](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) | 8.3k | 🟡 help wanted | 2026-11-02 |  |
 | [Missing icon: PhotoCraft](https://github.com/SylEleuth/gruvbox-plus-icon-pack/issues/564) 💬 1 | [SylEleuth/gruvbox-plus-icon-pack](https://github.com/SylEleuth/gruvbox-plus-icon-pack) | 849 | 🟡 help wanted | 2026-11-02 |  |
 | [\[Bug\] CKAD Question 20: Validation script does not match up with task description](https://github.com/sailor-sh/CK-X/issues/44) 💬 1 | [sailor-sh/CK-X](https://github.com/sailor-sh/CK-X) | 1.4k | 🟢 beginner | 2026-11-01 | [📘 guide](https://github.com/sailor-sh/CK-X/blob/HEAD/docs/CONTRIBUTING.md) |
@@ -58,7 +58,8 @@
 | [Renegade X Using HTTPS](https://github.com/uklans/cache-domains/issues/232) 💬 12 | [uklans/cache-domains](https://github.com/uklans/cache-domains) | 705 | 🟡 help wanted | 2026-10-25 |  |
 | [PCIe Gen 3/4 support](https://github.com/amoghmunikote/cmpunlocker/issues/9) 💬 20 | [amoghmunikote/cmpunlocker](https://github.com/amoghmunikote/cmpunlocker) | 1k | 🟡 help wanted | 2026-10-24 | [📘 guide](https://github.com/amoghmunikote/cmpunlocker/blob/HEAD/docs/CONTRIBUTING.md) |
 | [\[Swift\] Initial support](https://github.com/sublimehq/Packages/issues/3918) 💬 8 | [sublimehq/Packages](https://github.com/sublimehq/Packages) | 3k | 🟡 help wanted | 2026-10-23 |  |
-| [Re-measure the native-Windows headless hang (#6) on agy 1.4.x](https://github.com/yuting0624/antigravity-for-claude-code/issues/88) 💬 1 | [yuting0624/antigravity-for-claude-code](https://github.com/yuting0624/antigravity-for-claude-code) | 598 | 🟢 beginner | 2026-10-19 | [📘 guide](https://github.com/yuting0624/antigravity-for-claude-code/blob/HEAD/CONTRIBUTING.md) |
+| [Release dependency management improvements umbrella](https://github.com/kubernetes/sig-release/issues/601) 💬 26 | [kubernetes/sig-release](https://github.com/kubernetes/sig-release) | 644 | 🟡 help wanted | 2026-10-22 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/kubernetes/sig-release/blob/HEAD/CONTRIBUTING.md) |
+| [Re-measure the native-Windows headless hang (#6) on agy 1.4.x](https://github.com/yuting0624/antigravity-for-claude-code/issues/88) 💬 1 | [yuting0624/antigravity-for-claude-code](https://github.com/yuting0624/antigravity-for-claude-code) | 600 | 🟢 beginner | 2026-10-19 | [📘 guide](https://github.com/yuting0624/antigravity-for-claude-code/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE\] Expose metrics of data plane's underlying components including share manager/nfs ganesha and spdk d…](https://github.com/longhorn/longhorn/issues/12046) | [longhorn/longhorn](https://github.com/longhorn/longhorn) | 8.1k | 🟡 help wanted | 2026-10-14 | 🔏 DCO · [📘 guide](https://github.com/longhorn/longhorn/blob/HEAD/CONTRIBUTING.md) |
 | [Video Thumbnails Failing to Generate on NextCloud Snap](https://github.com/nextcloud-snap/nextcloud-snap/issues/1327) 💬 61 | [nextcloud-snap/nextcloud-snap](https://github.com/nextcloud-snap/nextcloud-snap) | 1.8k | 🟡 help wanted | 2026-10-08 | [📘 guide](https://github.com/nextcloud-snap/nextcloud-snap/blob/HEAD/CONTRIBUTING.md) |
 | [add documentation to build lunatik on-tree using make menuconfig](https://github.com/luainkernel/lunatik/issues/413) | [luainkernel/lunatik](https://github.com/luainkernel/lunatik) | 613 | 🟢 beginner | 2026-10-07 |  |
@@ -90,7 +91,7 @@
 | [Emulation check for CVE-2026-24061 – GNU InetUtils telnetd Authentication Bypass Vulnerability](https://github.com/e-m-b-a/emba/issues/1905) 💬 1 | [e-m-b-a/emba](https://github.com/e-m-b-a/emba) | 3.8k | 🟢 beginner | 2026-07-23 | [📘 guide](https://github.com/e-m-b-a/emba/blob/HEAD/CONTRIBUTING.md) |
 | [Support for s390x](https://github.com/bblanchon/pdfium-binaries/issues/166) 💬 19 | [bblanchon/pdfium-binaries](https://github.com/bblanchon/pdfium-binaries) | 1.5k | 🟡 help wanted | 2026-07-14 |  |
 | [Add support for unsup](https://github.com/itzg/docker-minecraft-server/issues/3798) 💬 1 | [itzg/docker-minecraft-server](https://github.com/itzg/docker-minecraft-server) | 14.7k | 🟡 help wanted | 2026-07-08 |  |
-| [Add support for 32k page size (ARM?) to avoid 'ELF load command address/offset not page-aligned'](https://github.com/nextcloud/docker/issues/2078) 💬 12 | [nextcloud/docker](https://github.com/nextcloud/docker) | 7.4k | 🟡 help wanted | 2026-07-07 |  |
+| [Add support for 32k page size (ARM?) to avoid 'ELF load command address/offset not page-aligned'](https://github.com/nextcloud/docker/issues/2078) 💬 12 | [nextcloud/docker](https://github.com/nextcloud/docker) | 7.5k | 🟡 help wanted | 2026-07-07 |  |
 | [welcome page - security question](https://github.com/Euro-Office/DocumentServer/issues/183) 💬 2 | [Euro-Office/DocumentServer](https://github.com/Euro-Office/DocumentServer) | 1.9k | 🟢 beginner | 2026-07-03 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/Euro-Office/DocumentServer/blob/HEAD/CONTRIBUTING.md) |
 | ["🙋 问题交流。。。 \| 设备别名可否保存到/etc/config/wechatpush里](https://github.com/tty228/luci-app-wechatpush/issues/404) | [tty228/luci-app-wechatpush](https://github.com/tty228/luci-app-wechatpush) | 1.4k | 🟡 help wanted | 2026-06-30 |  |
 | [bug? Cancel/Exclude object in Fluidd not working correctly](https://github.com/OpenNeptune3D/OpenNept4une/issues/287) 💬 5 | [OpenNeptune3D/OpenNept4une](https://github.com/OpenNeptune3D/OpenNept4une) | 701 | 🟡 help wanted | 2026-06-28 |  |

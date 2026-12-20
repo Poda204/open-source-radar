@@ -1,8 +1,8 @@
 # Data and databases issues
 
-**259** open issues (132 labeled for beginners) across **78** projects tagged with topics like `database`, `sql`, `postgresql`, `mysql`, `sqlite`, `nosql`.
+**257** open issues (131 labeled for beginners) across **77** projects tagged with topics like `database`, `sql`, `postgresql`, `mysql`, `sqlite`, `nosql`.
 
-> Updated automatically on **2026-12-19 21:03 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-20 11:32 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -35,7 +35,6 @@
 | [Add typing to grimoirelab-core](https://github.com/chaoss/grimoirelab/issues/895) 💬 4 | [chaoss/grimoirelab](https://github.com/chaoss/grimoirelab) | 643 | 🟢 beginner | 2026-12-11 | [📘 guide](https://github.com/chaoss/grimoirelab/blob/HEAD/CONTRIBUTING.md) |
 | [Eliminate SubqueryAlias](https://github.com/apache/datafusion/issues/5407) 💬 8 | [apache/datafusion](https://github.com/apache/datafusion) | 9.8k | 🟡 help wanted | 2026-12-10 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/apache/datafusion/blob/HEAD/CONTRIBUTING.md) |
 | [Webhook source: support HTTP GET verification handshake for providers like Meta/Facebook, WhatsApp, Instagram](https://github.com/risingwavelabs/risingwave/issues/26236) 💬 6 | [risingwavelabs/risingwave](https://github.com/risingwavelabs/risingwave) | 9.5k | 🟢 beginner | 2026-12-10 | ✍️ CLA · [📘 guide](https://github.com/risingwavelabs/risingwave/blob/HEAD/CONTRIBUTING.md) |
-| ['as:' option in associations overrides expected struct class](https://github.com/hanakai-rb/rom/issues/701) | [hanakai-rb/rom](https://github.com/hanakai-rb/rom) | 2.1k | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/hanakai-rb/rom/blob/HEAD/CONTRIBUTING.md) |
 | [Point users to a TaskInstance's Event Log if tasks are missing](https://github.com/apache/airflow/issues/43510) 💬 4 | [apache/airflow](https://github.com/apache/airflow) | 48k | 🟢 beginner | 2026-12-09 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/apache/airflow/blob/HEAD/CONTRIBUTING.rst) |
 | [Remove getPCollection from (Un)CommittedBundle](https://github.com/apache/beam/issues/18081) 💬 3 | [apache/beam](https://github.com/apache/beam) | 8.7k | 🟢 beginner | 2026-12-09 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/apache/beam/blob/HEAD/CONTRIBUTING.md) |
 | [Problems with MaterializedPostgreSQL to Neon (LakeBase)](https://github.com/ClickHouse/ClickHouse/issues/84431) 💬 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 51.6k | 🟡 help wanted | 2026-12-08 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/ClickHouse/ClickHouse/blob/HEAD/CONTRIBUTING.md) |
@@ -210,5 +209,6 @@
 | [include git commit id in status information and artifact README](https://github.com/yacy/yacy_search_server/issues/466) 💬 1 | [yacy/yacy_search_server](https://github.com/yacy/yacy_search_server) | 4.1k | 🟢 beginner | 2026-09-06 | [📘 guide](https://github.com/yacy/yacy_search_server/blob/HEAD/CONTRIBUTING.md) |
 | [Refresh CHYT benchmark results](https://github.com/ClickHouse/ClickBench/issues/1459) | [ClickHouse/ClickBench](https://github.com/ClickHouse/ClickBench) | 1.2k | 🟡 help wanted | 2026-09-03 |  |
 | [Style Issues caused by RTL](https://github.com/directus/directus/issues/25599) 💬 6 | [directus/directus](https://github.com/directus/directus) | 39k | 🟡 help wanted | 2026-09-02 |  |
+| [Item permissions rules filter - '_in' operator with dynamic variable of array type](https://github.com/directus/directus/issues/24395) 💬 2 | [directus/directus](https://github.com/directus/directus) | 39k | 🟡 help wanted | 2026-09-02 |  |
 
-Showing the 200 most recently updated. See all 259 on the website.
+Showing the 200 most recently updated. See all 257 on the website.
