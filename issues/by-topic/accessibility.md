@@ -2,7 +2,7 @@
 
 **9** open issues (1 labeled for beginners) across **5** projects tagged with topics like `accessibility`, `a11y`, `wcag`, `aria`, `screen-reader`, `screenreader`.
 
-> Updated automatically on **2026-12-20 11:32 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-20 21:19 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -10,7 +10,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [NumberField opens numeric keyboard with , instead of . on some iPhone regions](https://github.com/adobe/react-spectrum/issues/5731) 💬 6 | [adobe/react-spectrum](https://github.com/adobe/react-spectrum) | 16.2k | 🟡 help wanted | 2026-12-20 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/adobe/react-spectrum/blob/HEAD/CONTRIBUTING.md) |
+| [NumberField opens numeric keyboard with , instead of . on some iPhone regions](https://github.com/adobe/react-spectrum/issues/5731) 💬 7 | [adobe/react-spectrum](https://github.com/adobe/react-spectrum) | 16.2k | 🟡 help wanted | 2026-12-20 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/adobe/react-spectrum/blob/HEAD/CONTRIBUTING.md) |
 | [\[Broken Website\] \[Google Workspace enterprise\] Google Meet chat breaks and has missing buttons](https://github.com/darkreader/darkreader/issues/15953) 💬 11 | [darkreader/darkreader](https://github.com/darkreader/darkreader) | 22.7k | 🟡 help wanted | 2026-11-02 | [📘 guide](https://github.com/darkreader/darkreader/blob/HEAD/CONTRIBUTING.md) |
 | [Selectable Collection keyboardDelegates](https://github.com/adobe/react-spectrum/issues/6839) 💬 1 | [adobe/react-spectrum](https://github.com/adobe/react-spectrum) | 16.2k | 🟡 help wanted | 2026-10-03 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/adobe/react-spectrum/blob/HEAD/CONTRIBUTING.md) |
 | [Feature Request: Resize Window with Ctrl + Mouse Scroll](https://github.com/pablopunk/SwiftShift/issues/98) 💬 4 | [pablopunk/SwiftShift](https://github.com/pablopunk/SwiftShift) | 681 | 🟡 help wanted | 2026-09-18 |  |
