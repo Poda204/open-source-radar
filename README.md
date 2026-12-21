@@ -113,7 +113,7 @@ All thresholds and label lists live in [`scripts/config.toml`](scripts/config.to
 
 ### How the welcomeness score works
 
-To help gauge how responsive a project is — alongside [Projects that merge outside contributors](https://tanbirramim.github.io/open-source-radar/stats/#welcoming-projects) on the stats page — each project can carry a 0–100 welcomeness score built from five parts over a **90-day window**:
+The score is being rolled out (tracked in [#985](https://github.com/TanbirRamim/open-source-radar/issues/985)) and will show on issue cards. To help gauge how responsive a project is, alongside [Projects that merge outside contributors](https://tanbirramim.github.io/open-source-radar/stats/#welcoming-projects) on the stats page, each project can carry a 0–100 welcomeness score built from five parts over a **90-day window**:
 
 - **40 points:** merge rate of pull requests from outside contributors in the last 90 days
 - **20 points:** median time to merge outside pull requests (full points at 3 days or less, zero at 30 days or more, linear in between)
@@ -121,7 +121,7 @@ To help gauge how responsive a project is — alongside [Projects that merge out
 - **15 points:** repository pushed in the last 30 days
 - **10 points:** contributing guide detected
 
-A project gets **no score** when there is not enough reliable signal — fewer than 10 outside pull requests in the 90-day window or capped search results. The score is a hint to help you compare activity, not a verdict on a project.
+A project gets **no score** when there is not enough reliable signal: fewer than 10 outside pull requests in the 90-day window, or capped search results. The score is a hint to help you compare activity, not a verdict on a project.
 
 ### Run it yourself
 
@@ -366,6 +366,7 @@ Maintainers are people with limited time. When you use this list:
 - [@rajshekharbind](https://github.com/rajshekharbind): the Serbian translation of chapter 6 of the guide ([#979](https://github.com/TanbirRamim/open-source-radar/pull/979)); the Hebrew translation of chapter 5 ([#980](https://github.com/TanbirRamim/open-source-radar/pull/980))
 - [@akshayjais2007-ops](https://github.com/akshayjais2007-ops): the Track this button on issue cards ([#981](https://github.com/TanbirRamim/open-source-radar/pull/981))
 - [@cxi09l](https://github.com/cxi09l): a CI check that every website test file actually runs ([#984](https://github.com/TanbirRamim/open-source-radar/pull/984)); the Arabic translation of chapter 10, which completes the Arabic guide ([#983](https://github.com/TanbirRamim/open-source-radar/pull/983))
+- [@Poda204](https://github.com/Poda204): the README and FAQ explanation of the welcomeness score ([#989](https://github.com/TanbirRamim/open-source-radar/pull/989))
 
 If you found your first issue here, starring the repository helps other newcomers find it too.
 
