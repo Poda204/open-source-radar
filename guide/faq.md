@@ -20,6 +20,10 @@ Ask on the issue first: "Are you still working on this? If not I'd like to pick 
 
 One. Claim the next one after your first pull request is open.
 
+### What does the welcomeness score mean?
+
+It is a 0–100 summary built from five signals over a 90-day window: outside PR merge rate, median time to merge, maintainer replies on listed issues, pushes in the last 30 days, and having a contributing guide. Projects with fewer than 10 outside PRs in the window (or capped search results) get no score rather than a guess. Treat it as a quick hint for choosing where to start, not a verdict on a project — see [chapter 3](03-choose-a-project.md).
+
 ### I'm not sure I can finish it. Should I still try?
 
 Yes, but pick something you can size. If you can reproduce the problem and find the code involved within an hour, it is probably a good fit. If you get stuck, it is fine to say so on the issue and unassign yourself. See [chapter 4](04-find-an-issue.md#can-you-finish-it).

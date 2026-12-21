@@ -111,6 +111,18 @@ The [data pipeline](scripts/radar.py) is a single Python script with no dependen
 
 All thresholds and label lists live in [`scripts/config.toml`](scripts/config.toml). The badges are detected automatically and can be wrong, so always read the project's own contributing guide. If you spot a mistake, [open an issue](https://github.com/TanbirRamim/open-source-radar/issues/new/choose).
 
+### How the welcomeness score works
+
+To help gauge how responsive a project is — alongside [Projects that merge outside contributors](https://tanbirramim.github.io/open-source-radar/stats/#welcoming-projects) on the stats page — each project can carry a 0–100 welcomeness score built from five parts over a **90-day window**:
+
+- **40 points:** merge rate of pull requests from outside contributors in the last 90 days
+- **20 points:** median time to merge outside pull requests (full points at 3 days or less, zero at 30 days or more, linear in between)
+- **15 points:** share of the project's listed issues with a maintainer reply
+- **15 points:** repository pushed in the last 30 days
+- **10 points:** contributing guide detected
+
+A project gets **no score** when there is not enough reliable signal — fewer than 10 outside pull requests in the 90-day window or capped search results. The score is a hint to help you compare activity, not a verdict on a project.
+
 ### Run it yourself
 
 ```bash
