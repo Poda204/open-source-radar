@@ -1,10 +1,10 @@
 # Shell issues
 
-**84** open issues (38 labeled for beginners) across **48** active Shell projects.
+**81** open issues (35 labeled for beginners) across **46** active Shell projects.
 
 [Shell quickstart](../../languages/shell.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/shell.xml)
 
-> Updated automatically on **2026-12-20 21:19 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-21 13:44 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,8 +12,8 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| ['review-findings.sh --help' does not list '--date' for 'record'](https://github.com/sno-ai/agent-skills/issues/238) | [sno-ai/agent-skills](https://github.com/sno-ai/agent-skills) | 886 | 🟢 beginner | 2026-12-20 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/sno-ai/agent-skills/blob/HEAD/CONTRIBUTING.md) |
-| ['review-findings.sh list --status ""' lists everything instead of refusing the empty value](https://github.com/sno-ai/agent-skills/issues/235) | [sno-ai/agent-skills](https://github.com/sno-ai/agent-skills) | 886 | 🟢 beginner | 2026-12-20 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/sno-ai/agent-skills/blob/HEAD/CONTRIBUTING.md) |
+| [Package request: podman](https://github.com/termux/termux-packages/issues/10188) 💬 16 | [termux/termux-packages](https://github.com/termux/termux-packages) | 17.6k | 🟡 help wanted | 2026-12-21 | 🤖 disclose AI use · [📘 guide](https://github.com/termux/termux-packages/blob/HEAD/CONTRIBUTING.md) |
+| [App Request: D-Connect](https://github.com/wimpysworld/deb-get/issues/2288) | [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get) | 1.8k | 🟢 beginner | 2026-12-21 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/wimpysworld/deb-get/blob/HEAD/CONTRIBUTING.md) |
 | [Having trouble with the install](https://github.com/shibco/ableton-linux/issues/384) 💬 3 | [shibco/ableton-linux](https://github.com/shibco/ableton-linux) | 1k | 🟡 help wanted | 2026-12-19 |  |
 | [Request for Windows (arm64) native binary (Windows Co-Pilot PC with Qualcomm Snapdragon X Plus/Elite CPU)](https://github.com/Betterbird/thunderbird-patches/issues/417) 💬 9 | [Betterbird/thunderbird-patches](https://github.com/Betterbird/thunderbird-patches) | 1.1k | 🟡 help wanted | 2026-12-18 |  |
 | [Add 19.1 builds for Sony Xperia Z5 Compact 'suzuran'](https://github.com/lineageos4microg/docker-lineage-cicd/issues/981) | [lineageos4microg/docker-lineage-cicd](https://github.com/lineageos4microg/docker-lineage-cicd) | 559 | 🟡 help wanted | 2026-12-18 |  |
@@ -33,8 +33,6 @@
 | [default wallpaper's season only work for users from the northen hemisphere](https://github.com/ublue-os/bluefin/issues/1594) 💬 12 | [ublue-os/bluefin](https://github.com/ublue-os/bluefin) | 2.7k | 🟡 help wanted | 2026-12-09 | 🤖 disclose AI use · [📘 guide](https://github.com/ublue-os/bluefin/blob/HEAD/CONTRIBUTING.md) |
 | [\[UI\]\[FEATURE\] Browser icon should have a badge reflecting cluster state](https://github.com/longhorn/longhorn/issues/12463) 💬 3 | [longhorn/longhorn](https://github.com/longhorn/longhorn) | 8.1k | 🟢 beginner | 2026-12-07 | 🔏 DCO · [📘 guide](https://github.com/longhorn/longhorn/blob/HEAD/CONTRIBUTING.md) |
 | [Certain VST GUIs not functioning right](https://github.com/shibco/ableton-linux/issues/379) 💬 7 | [shibco/ableton-linux](https://github.com/shibco/ableton-linux) | 1k | 🟡 help wanted | 2026-12-05 |  |
-| [Add optional auto-update feature](https://github.com/marlonrichert/zsh-snap/issues/102) 💬 5 | [marlonrichert/zsh-snap](https://github.com/marlonrichert/zsh-snap) | 1.6k | 🟡 help wanted | 2026-12-04 |  |
-| [Handle moved or deleted repos](https://github.com/marlonrichert/zsh-snap/issues/155) | [marlonrichert/zsh-snap](https://github.com/marlonrichert/zsh-snap) | 1.6k | 🟢 beginner | 2026-12-04 |  |
 | [Leaks user passwords via parameter expansion of variables in command arguments and command substitution](https://github.com/Macjutsu/super/issues/301) 💬 5 | [Macjutsu/super](https://github.com/Macjutsu/super) | 920 | 🟡 help wanted | 2026-12-01 |  |
 | [Support for devuan Linux](https://github.com/mkasberg/ghostty-ubuntu/issues/254) | [mkasberg/ghostty-ubuntu](https://github.com/mkasberg/ghostty-ubuntu) | 1.3k | 🟢 beginner | 2026-11-30 |  |
 | [Plan injection needs Python 3.8+ since v3.12.0, fails silently without it, and the shell chain no longer work…](https://github.com/OthmanAdi/planning-with-files/issues/378) 💬 4 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 28.7k | 🟡 help wanted | 2026-11-28 | [📘 guide](https://github.com/OthmanAdi/planning-with-files/blob/HEAD/CONTRIBUTING.md) |
@@ -49,7 +47,6 @@
 | [Can you please do for GetX](https://github.com/evanca/flutter-ai-rules/issues/2) 💬 1 | [evanca/flutter-ai-rules](https://github.com/evanca/flutter-ai-rules) | 683 | 🟢 beginner | 2026-11-05 |  |
 | [\[Cinnamon 6.6.7\] Missing icons](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/issues/4239) 💬 2 | [PapirusDevelopmentTeam/papirus-icon-theme](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) | 8.3k | 🟡 help wanted | 2026-11-02 |  |
 | [Missing icon: PhotoCraft](https://github.com/SylEleuth/gruvbox-plus-icon-pack/issues/564) 💬 1 | [SylEleuth/gruvbox-plus-icon-pack](https://github.com/SylEleuth/gruvbox-plus-icon-pack) | 850 | 🟡 help wanted | 2026-11-02 |  |
-| [\[Bug\] CKAD Question 20: Validation script does not match up with task description](https://github.com/sailor-sh/CK-X/issues/44) 💬 1 | [sailor-sh/CK-X](https://github.com/sailor-sh/CK-X) | 1.4k | 🟢 beginner | 2026-11-01 | [📘 guide](https://github.com/sailor-sh/CK-X/blob/HEAD/docs/CONTRIBUTING.md) |
 | [Create initial SDK swift library](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/issues/210) 💬 4 | [Visual-Regression-Tracker/Visual-Regression-Tracker](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker) | 732 | 🟡 help wanted | 2026-10-31 | [📘 guide](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE\] CLI support preflight check for Talos Linux](https://github.com/longhorn/longhorn/issues/9950) 💬 3 | [longhorn/longhorn](https://github.com/longhorn/longhorn) | 8.1k | 🟢 beginner | 2026-10-30 | 🔏 DCO · [📘 guide](https://github.com/longhorn/longhorn/blob/HEAD/CONTRIBUTING.md) |
 | [Project. Delete. Perform task on background instead of blocking await](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/issues/270) 💬 1 | [Visual-Regression-Tracker/Visual-Regression-Tracker](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker) | 732 | 🟢 beginner | 2026-10-30 | [📘 guide](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/HEAD/CONTRIBUTING.md) |

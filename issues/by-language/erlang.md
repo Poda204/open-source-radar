@@ -1,10 +1,10 @@
 # Erlang issues
 
-**21** open issues (0 labeled for beginners) across **1** active Erlang projects.
+**19** open issues (0 labeled for beginners) across **1** active Erlang projects.
 
 [Erlang quickstart](../../languages/erlang.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/erlang.xml)
 
-> Updated automatically on **2026-12-20 21:19 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-21 13:44 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,8 +12,6 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [SIGTERM sent to a port program's os_pid right after open_port/2 returns is silently discarded](https://github.com/erlang/otp/issues/12234) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-11-23 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
-| [erlang:disconnect_node/1 blocks net_kernel, and every tick and connection with it, until the connection's con…](https://github.com/erlang/otp/issues/12266) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-11-23 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [Windows: a port with exit_status can lose a child's output that is still in the pipe when the child exits](https://github.com/erlang/otp/issues/12170) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-11-16 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [erl_child_setup: "failed with error 32 on line 284" when the emulator dies while a port is starting](https://github.com/erlang/otp/issues/12203) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-11-16 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [code:ensure_loaded/1 answers {error,nofile} and application:load/1 "no such file or directory" when the proce…](https://github.com/erlang/otp/issues/12215) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-11-16 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |

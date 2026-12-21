@@ -11482,6 +11482,17 @@
     ],
     "scanned_at": "2026-12-17T00:05:38+00:00"
   },
+  "apache/luovell": {
+    "ai": "policy",
+    "ai_file": "AGENTS.md",
+    "cla": false,
+    "dco": false,
+    "files": [
+      "AGENTS.md",
+      "CONTRIBUTING.md"
+    ],
+    "scanned_at": "2026-12-21T13:38:14+00:00"
+  },
   "apache/maka": {
     "ai": "disclose",
     "ai_file": "CONTRIBUTING.md",
@@ -19328,7 +19339,7 @@
       ".github/pull_request_template.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-13T20:32:31+00:00"
+    "scanned_at": "2026-12-21T13:38:14+00:00"
   },
   "felangel/bloc": {
     "ai": "none",
@@ -25395,7 +25406,7 @@
       ".github/CONTRIBUTING.md",
       "AGENTS.md"
     ],
-    "scanned_at": "2026-12-02T04:22:51+00:00"
+    "scanned_at": "2026-12-21T13:38:14+00:00"
   },
   "kristijanhusak/laravel-form-builder": {
     "ai": "none",
@@ -39414,7 +39425,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-11-18T00:33:35+00:00"
+    "scanned_at": "2026-12-21T13:38:14+00:00"
   },
   "terser/terser": {
     "ai": "none",
@@ -40429,7 +40440,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-10-27T11:24:40+00:00"
+    "scanned_at": "2026-12-21T13:38:14+00:00"
   },
   "tursodatabase/turso": {
     "ai": "none",
