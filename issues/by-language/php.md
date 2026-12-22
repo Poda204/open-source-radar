@@ -1,10 +1,10 @@
 # PHP issues
 
-**105** open issues (52 labeled for beginners) across **38** active PHP projects.
+**101** open issues (47 labeled for beginners) across **38** active PHP projects.
 
 [PHP quickstart](../../languages/php.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/php.xml)
 
-> Updated automatically on **2026-12-21 13:44 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-22 00:22 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,10 +12,11 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [Do not run PHP workflows when Playwright tests were modified](https://github.com/nextcloud/server/issues/63648) 💬 2 | [nextcloud/server](https://github.com/nextcloud/server) | 37.9k | 🟢 beginner | 2026-12-21 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
-| [Show and scroll to the current conversation in the split-view conversations list](https://github.com/freescout-help-desk/freescout/issues/5974) | [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout) | 4.7k | 🟡 help wanted | 2026-12-21 |  |
+| [Missing translations for Burmese (my)](https://github.com/symfony/symfony/issues/51897) 💬 3 | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-21 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
+| [New package-manager](https://github.com/serveroshq/panel/issues/250) 💬 2 | [serveroshq/panel](https://github.com/serveroshq/panel) | 1.5k | 🟡 help wanted | 2026-12-21 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/serveroshq/panel/blob/HEAD/.github/CONTRIBUTING.md) |
+| [7.8.8: Uncaught exception on invalid login or password](https://github.com/ChurchCRM/CRM/issues/13554) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟡 help wanted | 2026-12-21 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
+| [Report upgrades from installs with no lifecycle marker as upgrades, not new installs](https://github.com/ChurchCRM/CRM/issues/13519) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟡 help wanted | 2026-12-21 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
 | [First walk: cover the immediate 2FA grace state in the tour wait condition](https://github.com/ChurchCRM/CRM/issues/13939) 💬 1 | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟢 beginner | 2026-12-21 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
-| [Missing translations for Burmese (my)](https://github.com/symfony/symfony/issues/51897) 💬 3 | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-20 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
 | [Missing translations for Greek (el)](https://github.com/symfony/symfony/issues/69734) | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-19 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
 | [Missing translations for Hebrew (he)](https://github.com/symfony/symfony/issues/69735) | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-19 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
 | [Missing translations for Hungarian (hu)](https://github.com/symfony/symfony/issues/69736) | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-19 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
@@ -30,7 +31,6 @@
 | [Missing translations for Serbian (sr_Latn)](https://github.com/symfony/symfony/issues/69749) | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-19 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
 | [Missing translations for Slovak (sk)](https://github.com/symfony/symfony/issues/69750) | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-19 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
 | [Missing translations for Slovenian (sl)](https://github.com/symfony/symfony/issues/69751) | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-19 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
-| [Missing translations for Spanish (es)](https://github.com/symfony/symfony/issues/69752) | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-19 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
 | [Missing translations for Swedish (sv)](https://github.com/symfony/symfony/issues/69753) | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-19 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
 | [Missing translations for Tagalog (tl)](https://github.com/symfony/symfony/issues/69754) | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-19 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
 | [Missing translations for Tajik (tg)](https://github.com/symfony/symfony/issues/69755) | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-19 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
@@ -38,10 +38,7 @@
 | [Index Page Numbers Incorrect when used with TOC](https://github.com/mpdf/mpdf/issues/1076) 💬 3 | [mpdf/mpdf](https://github.com/mpdf/mpdf) | 4.7k | 🟡 help wanted | 2026-12-18 | [📘 guide](https://github.com/mpdf/mpdf/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Support NixOS](https://github.com/serveroshq/panel/issues/46) 💬 1 | [serveroshq/panel](https://github.com/serveroshq/panel) | 1.5k | 🟡 help wanted | 2026-12-18 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/serveroshq/panel/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Services table: make column headers clickable and sortable](https://github.com/serveroshq/panel/issues/181) 💬 2 | [serveroshq/panel](https://github.com/serveroshq/panel) | 1.5k | 🟢 beginner | 2026-12-18 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/serveroshq/panel/blob/HEAD/.github/CONTRIBUTING.md) |
-| [New package-manager](https://github.com/serveroshq/panel/issues/250) 💬 1 | [serveroshq/panel](https://github.com/serveroshq/panel) | 1.5k | 🟡 help wanted | 2026-12-18 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/serveroshq/panel/blob/HEAD/.github/CONTRIBUTING.md) |
-| [AI assistant -Local](https://github.com/serveroshq/panel/issues/251) 💬 1 | [serveroshq/panel](https://github.com/serveroshq/panel) | 1.5k | 🟢 beginner | 2026-12-18 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/serveroshq/panel/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Epic: Custom fields — enable/disable, bulk-create, and self-registration](https://github.com/ChurchCRM/CRM/issues/12681) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟡 help wanted | 2026-12-17 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
-| [Master CI: Windows node-checks lint job failing on every PR since Dec 13 ~04:16 UTC](https://github.com/ChurchCRM/CRM/issues/13277) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟢 beginner | 2026-12-17 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
 | [Profile config creation is not made in a transaction](https://github.com/nextcloud/server/issues/35774) 💬 1 | [nextcloud/server](https://github.com/nextcloud/server) | 37.9k | 🟢 beginner | 2026-12-16 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
 | [\[Bug\]: Button to reset password not phrased well](https://github.com/nextcloud/server/issues/43632) 💬 2 | [nextcloud/server](https://github.com/nextcloud/server) | 37.9k | 🟢 beginner | 2026-12-16 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Scrolling Issue in Grader View](https://github.com/Submitty/Submitty/issues/13232) 💬 4 | [Submitty/Submitty](https://github.com/Submitty/Submitty) | 825 | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/Submitty/Submitty/blob/HEAD/CONTRIBUTING.md) |
@@ -59,7 +56,6 @@
 | [Wrong Federated-Cloud-ID displayed](https://github.com/nextcloud/server/issues/24373) 💬 21 | [nextcloud/server](https://github.com/nextcloud/server) | 37.9k | 🟢 beginner | 2026-12-06 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Make Calendar push notifications link directly to events instead of notification feed](https://github.com/nextcloud/server/issues/32122) 💬 5 | [nextcloud/server](https://github.com/nextcloud/server) | 37.9k | 🟢 beginner | 2026-12-06 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Allow to get CookieJar in IClientService](https://github.com/nextcloud/server/issues/14447) 💬 4 | [nextcloud/server](https://github.com/nextcloud/server) | 37.9k | 🟢 beginner | 2026-12-06 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
-| [Option to duplicate a workflow operation](https://github.com/nextcloud/server/issues/722) 💬 1 | [nextcloud/server](https://github.com/nextcloud/server) | 37.9k | 🟢 beginner | 2026-12-06 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
 | [gettext locale overrides not applied](https://github.com/glpi-project/glpi/issues/22377) 💬 8 | [glpi-project/glpi](https://github.com/glpi-project/glpi) | 6.8k | 🟢 beginner | 2026-12-06 | 🤖 disclose AI use · [📘 guide](https://github.com/glpi-project/glpi/blob/HEAD/CONTRIBUTING.md) |
 | [Uncaught TypeError when creating/editing "Visits a specific URL" point action](https://github.com/mautic/mautic/issues/18472) 💬 1 | [mautic/mautic](https://github.com/mautic/mautic) | 11.3k | 🟢 beginner | 2026-12-03 | [📘 guide](https://github.com/mautic/mautic/blob/HEAD/.github/CONTRIBUTING.md) |
 | [\[Feature\] Persian (jalali) calendar](https://github.com/FreshRSS/FreshRSS/issues/8379) 💬 4 | [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) | 16.8k | 🟡 help wanted | 2026-12-02 | [📘 guide](https://github.com/FreshRSS/FreshRSS/blob/HEAD/CONTRIBUTING.md) |

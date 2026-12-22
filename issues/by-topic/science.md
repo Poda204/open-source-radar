@@ -1,8 +1,8 @@
 # Science and research issues
 
-**77** open issues (31 labeled for beginners) across **20** projects tagged with topics like `science`, `scientific-computing`, `bioinformatics`, `physics`, `astronomy`, `chemistry`.
+**78** open issues (31 labeled for beginners) across **20** projects tagged with topics like `science`, `scientific-computing`, `bioinformatics`, `physics`, `astronomy`, `chemistry`.
 
-> Updated automatically on **2026-12-21 13:44 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-22 00:22 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -11,6 +11,7 @@
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
 | [JetBrains inspections don't see Arch query source generators and cause warnings on 'partial'](https://github.com/Revolutionary-Games/Thrive/issues/7699) 💬 6 | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟡 help wanted | 2026-12-21 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
+| [Use material3 dialogs](https://github.com/kylecorry31/Trail-Sense/issues/1158) | [kylecorry31/Trail-Sense](https://github.com/kylecorry31/Trail-Sense) | 3.1k | 🟡 help wanted | 2026-12-21 | [📘 guide](https://github.com/kylecorry31/Trail-Sense/blob/HEAD/CONTRIBUTING.md) |
 | [juliac --trim: Laplace transform execution fails on missing runtime dispatches (has_symwrapper, Base.isequal,…](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2223) 💬 1 | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.5k | 🟡 help wanted | 2026-12-20 |  |
 | [Create a Thriveopedia stages root page](https://github.com/Revolutionary-Games/Thrive/issues/7709) | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟢 beginner | 2026-12-18 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
 | [Report your benchmark results here!](https://github.com/ProjectPhysX/FluidX3D/issues/8) 💬 282 | [ProjectPhysX/FluidX3D](https://github.com/ProjectPhysX/FluidX3D) | 5.4k | 🟡 help wanted | 2026-12-17 |  |
@@ -39,7 +40,6 @@
 | [FR: Random sampler for 'Iterators.ProductIterator'](https://github.com/JuliaLang/julia/issues/43266) 💬 5 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49.3k | 🟢 beginner | 2026-11-13 | 🤖 disclose AI use · [📘 guide](https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md) |
 | [Explicitly document the 'missing' behavior for all functions that handle 'missing' values](https://github.com/JuliaLang/julia/issues/45142) 💬 4 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49.3k | 🟢 beginner | 2026-11-13 | 🤖 disclose AI use · [📘 guide](https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md) |
 | [Low battery alerts](https://github.com/kylecorry31/Trail-Sense/issues/2413) | [kylecorry31/Trail-Sense](https://github.com/kylecorry31/Trail-Sense) | 3.1k | 🟡 help wanted | 2026-11-12 | [📘 guide](https://github.com/kylecorry31/Trail-Sense/blob/HEAD/CONTRIBUTING.md) |
-| [Associate image with beacons](https://github.com/kylecorry31/Trail-Sense/issues/128) | [kylecorry31/Trail-Sense](https://github.com/kylecorry31/Trail-Sense) | 3.1k | 🟡 help wanted | 2026-11-12 | [📘 guide](https://github.com/kylecorry31/Trail-Sense/blob/HEAD/CONTRIBUTING.md) |
 | [24 hour analog clock](https://github.com/kylecorry31/Trail-Sense/issues/2416) | [kylecorry31/Trail-Sense](https://github.com/kylecorry31/Trail-Sense) | 3.1k | 🟡 help wanted | 2026-11-12 | [📘 guide](https://github.com/kylecorry31/Trail-Sense/blob/HEAD/CONTRIBUTING.md) |
 | [Option to switch sides of ruler](https://github.com/kylecorry31/Trail-Sense/issues/2439) | [kylecorry31/Trail-Sense](https://github.com/kylecorry31/Trail-Sense) | 3.1k | 🟡 help wanted | 2026-11-12 | [📘 guide](https://github.com/kylecorry31/Trail-Sense/blob/HEAD/CONTRIBUTING.md) |
 | [Add type filter to beacons](https://github.com/kylecorry31/Trail-Sense/issues/396) | [kylecorry31/Trail-Sense](https://github.com/kylecorry31/Trail-Sense) | 3.1k | 🟡 help wanted | 2026-11-12 | [📘 guide](https://github.com/kylecorry31/Trail-Sense/blob/HEAD/CONTRIBUTING.md) |
@@ -62,6 +62,7 @@
 | [Add military time support](https://github.com/kylecorry31/Trail-Sense/issues/830) 💬 2 | [kylecorry31/Trail-Sense](https://github.com/kylecorry31/Trail-Sense) | 3.1k | 🟡 help wanted | 2026-11-12 | [📘 guide](https://github.com/kylecorry31/Trail-Sense/blob/HEAD/CONTRIBUTING.md) |
 | [Split paths](https://github.com/kylecorry31/Trail-Sense/issues/977) | [kylecorry31/Trail-Sense](https://github.com/kylecorry31/Trail-Sense) | 3.1k | 🟡 help wanted | 2026-11-12 | [📘 guide](https://github.com/kylecorry31/Trail-Sense/blob/HEAD/CONTRIBUTING.md) |
 | [Draw GPS heading on mapviews](https://github.com/kylecorry31/Trail-Sense/issues/2505) 💬 5 | [kylecorry31/Trail-Sense](https://github.com/kylecorry31/Trail-Sense) | 3.1k | 🟡 help wanted | 2026-11-12 | [📘 guide](https://github.com/kylecorry31/Trail-Sense/blob/HEAD/CONTRIBUTING.md) |
+| [Add description in error banners](https://github.com/kylecorry31/Trail-Sense/issues/2509) 💬 1 | [kylecorry31/Trail-Sense](https://github.com/kylecorry31/Trail-Sense) | 3.1k | 🟡 help wanted | 2026-11-12 | [📘 guide](https://github.com/kylecorry31/Trail-Sense/blob/HEAD/CONTRIBUTING.md) |
 | [Draw shaded polygons, lines, and arcs](https://github.com/Stellarium/stellarium/issues/3144) 💬 5 | [Stellarium/stellarium](https://github.com/Stellarium/stellarium) | 10.3k | 🟡 help wanted | 2026-11-10 | [📘 guide](https://github.com/Stellarium/stellarium/blob/HEAD/CONTRIBUTING.md) |
 | [GenericUnivariateSelect has silly defaults](https://github.com/scikit-learn/scikit-learn/issues/6346) 💬 6 | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 68.6k | 🟡 help wanted | 2026-11-09 | 🤖 disclose AI use · [📘 guide](https://github.com/scikit-learn/scikit-learn/blob/HEAD/CONTRIBUTING.md) |
 | [Other worlds: Moon and Mars as alternate globes](https://github.com/bilawalsidhu/gods-eye-view/issues/738) 💬 7 | [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | 69.9k | 🟡 help wanted | 2026-11-07 | [📘 guide](https://github.com/bilawalsidhu/gods-eye-view/blob/HEAD/CONTRIBUTING.md) |
