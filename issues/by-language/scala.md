@@ -1,10 +1,10 @@
 # Scala issues
 
-**35** open issues (15 labeled for beginners) across **18** active Scala projects.
+**36** open issues (15 labeled for beginners) across **18** active Scala projects.
 
 [Scala quickstart](../../languages/scala.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/scala.xml)
 
-> Updated automatically on **2026-12-22 00:22 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-22 13:28 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Http: Make PredefinedFromEntityUnmarshallers bail-out after certain nr of bytes read-in](https://github.com/akka/akka-http/issues/143) 💬 10 | [akka/akka-http](https://github.com/akka/akka-http) | 1.4k | 🟡 help wanted | 2026-12-22 | ✍️ CLA · [📘 guide](https://github.com/akka/akka-http/blob/HEAD/CONTRIBUTING.md) |
 | [Retry-After delay-seconds parser throws NumberFormatException on overflow instead of returning ParseFailure](https://github.com/http4s/http4s/issues/7843) 💬 1 | [http4s/http4s](https://github.com/http4s/http4s) | 2.6k | 🟢 beginner | 2026-12-21 | [📘 guide](https://github.com/http4s/http4s/blob/HEAD/CONTRIBUTING.md) |
 | [Host header constructor and parser accept invalid port numbers (negative, &gt; 65535)](https://github.com/http4s/http4s/issues/7844) 💬 1 | [http4s/http4s](https://github.com/http4s/http4s) | 2.6k | 🟢 beginner | 2026-12-21 | [📘 guide](https://github.com/http4s/http4s/blob/HEAD/CONTRIBUTING.md) |
 | [Allow to specify a branch when filing for an issue](https://github.com/gitbucket/gitbucket/issues/1440) 💬 5 | [gitbucket/gitbucket](https://github.com/gitbucket/gitbucket) | 9.4k | 🟡 help wanted | 2026-12-20 | [📘 guide](https://github.com/gitbucket/gitbucket/blob/HEAD/.github/CONTRIBUTING.md) |

@@ -1,10 +1,10 @@
 # Lua issues
 
-**26** open issues (17 labeled for beginners) across **10** active Lua projects.
+**25** open issues (16 labeled for beginners) across **10** active Lua projects.
 
 [Lua quickstart](../../languages/lua.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/lua.xml)
 
-> Updated automatically on **2026-12-22 00:22 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-22 13:28 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,7 +12,6 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [_NET_FRAME_EXTENTS still includes the titlebar size for fullscreen clients](https://github.com/awesomeWM/awesome/issues/4124) 💬 1 | [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | 7k | 🟢 beginner | 2026-12-21 |  |
 | [Sloppy Focus not always following](https://github.com/awesomeWM/awesome/issues/4135) 💬 4 | [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | 7k | 🟢 beginner | 2026-12-21 |  |
 | [X11 int16 overflow during mouse resize that needs clamping](https://github.com/awesomeWM/awesome/issues/4143) 💬 1 | [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | 7k | 🟢 beginner | 2026-12-21 |  |
 | [Game design - Hold Fire stops commands but keeps targeting](https://github.com/beyond-all-reason/Beyond-All-Reason/issues/10465) 💬 1 | [beyond-all-reason/Beyond-All-Reason](https://github.com/beyond-all-reason/Beyond-All-Reason) | 4.4k | 🟢 beginner | 2026-12-15 | ⚠️ AI restricted · ✍️ CLA · [📘 guide](https://github.com/beyond-all-reason/Beyond-All-Reason/blob/HEAD/CONTRIBUTING.md) |

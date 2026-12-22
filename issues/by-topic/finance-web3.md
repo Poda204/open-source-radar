@@ -1,8 +1,8 @@
 # Finance and Web3 issues
 
-**45** open issues (17 labeled for beginners) across **12** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `cryptocurrenc`.
+**43** open issues (17 labeled for beginners) across **12** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `cryptocurrenc`.
 
-> Updated automatically on **2026-12-22 00:22 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-22 13:28 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -10,12 +10,10 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [🤖 \[Bug\]: ios - VoiceOver and accessibility problems](https://github.com/actualbudget/actual/issues/10049) 💬 1 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-12-20 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [🤖 \[Bug\]: mobile - custom report graphs are missing](https://github.com/actualbudget/actual/issues/10048) | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-12-20 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [🤖 \[Bug\]: mobile - tapping a spent amount on the budget opens an empty transaction list](https://github.com/actualbudget/actual/issues/10047) 💬 1 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-12-20 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [🤖 \[Bug\]: mobile - nearby payees and the location button don't show reliably](https://github.com/actualbudget/actual/issues/10045) 💬 1 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-12-20 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [🤖 \[Bug\]: mobile - new transaction doesn't appear in the account list until you leave and come back](https://github.com/actualbudget/actual/issues/10044) | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-12-20 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
-| [🤖 \[Bug\]: ios - bottom navigation bar slides under the home indicator and is hard to reach](https://github.com/actualbudget/actual/issues/10042) | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-12-20 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [🤖 \[Bug\]: ios - app crash-loops on startup with a large budget](https://github.com/actualbudget/actual/issues/10039) 💬 1 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-12-20 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [🤖 \[Bug\]: ios - OpenID sign-in hangs when Microsoft Edge is the default browser](https://github.com/actualbudget/actual/issues/10038) 💬 1 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-12-20 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [Use Trusted Types API in JS to prevent XSS](https://github.com/PrivateBin/PrivateBin/issues/1716) | [PrivateBin/PrivateBin](https://github.com/PrivateBin/PrivateBin) | 8.8k | 🟡 help wanted | 2026-12-14 | 🤖 disclose AI use · [📘 guide](https://github.com/PrivateBin/PrivateBin/blob/HEAD/.github/CONTRIBUTING.md) |

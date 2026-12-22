@@ -1,10 +1,10 @@
 # Erlang issues
 
-**21** open issues (0 labeled for beginners) across **2** active Erlang projects.
+**18** open issues (0 labeled for beginners) across **2** active Erlang projects.
 
 [Erlang quickstart](../../languages/erlang.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/erlang.xml)
 
-> Updated automatically on **2026-12-22 00:22 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-22 13:28 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -13,8 +13,6 @@
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
 | [Will message is lost when CONNECT uses MQTT 5 enhanced authentication](https://github.com/emqx/emqx/issues/20604) 💬 1 | [emqx/emqx](https://github.com/emqx/emqx) | 17k | 🟡 help wanted | 2026-12-21 | ⚠️ AI restricted · [📘 guide](https://github.com/emqx/emqx/blob/HEAD/CONTRIBUTING.md) |
-| [Truncated trailing Topic Filter in SUBSCRIBE/UNSUBSCRIBE is silently dropped and the prefix is committed](https://github.com/emqx/emqx/issues/20603) | [emqx/emqx](https://github.com/emqx/emqx) | 17k | 🟡 help wanted | 2026-12-21 | ⚠️ AI restricted · [📘 guide](https://github.com/emqx/emqx/blob/HEAD/CONTRIBUTING.md) |
-| [QoS 2 PUBREC with a negative reason code (&gt;= 0x80) is treated as success](https://github.com/emqx/emqx/issues/20529) 💬 1 | [emqx/emqx](https://github.com/emqx/emqx) | 17k | 🟡 help wanted | 2026-12-18 | ⚠️ AI restricted · [📘 guide](https://github.com/emqx/emqx/blob/HEAD/CONTRIBUTING.md) |
 | [Windows: a port with exit_status can lose a child's output that is still in the pipe when the child exits](https://github.com/erlang/otp/issues/12170) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-11-16 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [erl_child_setup: "failed with error 32 on line 284" when the emulator dies while a port is starting](https://github.com/erlang/otp/issues/12203) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-11-16 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [code:ensure_loaded/1 answers {error,nofile} and application:load/1 "no such file or directory" when the proce…](https://github.com/erlang/otp/issues/12215) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-11-16 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
@@ -22,7 +20,6 @@
 | [asn1: PER and UPER with maps omit an extension addition group whose components are all OPTIONAL](https://github.com/erlang/otp/issues/11934) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-10-26 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [asn1: a decoded unknown CHOICE alternative ({asn1_ExtAlt, Bytes}) cannot be encoded](https://github.com/erlang/otp/issues/11936) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-10-26 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [asn1: BER generation shifts an unresolved formal used as an APPLICATION tag number](https://github.com/erlang/otp/issues/11861) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
-| [asn1: cstring tokenization rejects doubled quotation marks and physical newlines](https://github.com/erlang/otp/issues/11860) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [asn1: an outer extension marker on an intersection drops the effective size and extension bit](https://github.com/erlang/otp/issues/11859) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [asn1: a union of SIZE constraints loses its PER-visible length bounds](https://github.com/erlang/otp/issues/11858) 💬 1 | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [asn1: DER retains named BIT STRING trailing zeros for bitstring inputs](https://github.com/erlang/otp/issues/11856) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |

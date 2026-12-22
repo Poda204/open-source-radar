@@ -8668,7 +8668,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-11-14T22:08:43+00:00"
+    "scanned_at": "2026-12-22T13:22:54+00:00"
   },
   "The-Rustceeans/WinRust": {
     "ai": "none",
@@ -9506,7 +9506,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-10-21T10:22:32+00:00"
+    "scanned_at": "2026-12-22T13:22:54+00:00"
   },
   "WinterChenS/my-site": {
     "ai": "none",
@@ -10372,7 +10372,7 @@
       ".github/pull_request_template.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-10-27T10:50:40+00:00"
+    "scanned_at": "2026-12-22T13:22:54+00:00"
   },
   "ajv-validator/ajv": {
     "ai": "none",
@@ -11415,7 +11415,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-11-17T15:13:51+00:00"
+    "scanned_at": "2026-12-22T13:22:54+00:00"
   },
   "apache/iggy": {
     "ai": "disclose",
@@ -13422,7 +13422,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-10-27T10:53:53+00:00"
+    "scanned_at": "2026-12-22T13:22:54+00:00"
   },
   "bloomberg/xcdiff": {
     "ai": "none",
@@ -18136,7 +18136,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-10-27T10:58:57+00:00"
+    "scanned_at": "2026-12-22T13:22:54+00:00"
   },
   "elixir-broadway/broadway": {
     "ai": "none",
@@ -25256,7 +25256,7 @@
     "files": [
       ".github/pull_request_template.md"
     ],
-    "scanned_at": "2026-11-19T15:11:24+00:00"
+    "scanned_at": "2026-12-22T13:22:56+00:00"
   },
   "kkebo/DNSecure": {
     "ai": "none",
@@ -25310,7 +25310,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-10-23T20:55:29+00:00"
+    "scanned_at": "2026-12-22T13:22:56+00:00"
   },
   "koajs/koa": {
     "ai": "none",
@@ -25695,9 +25695,10 @@
     "dco": false,
     "files": [
       "AGENTS.md",
+      "AI_POLICY.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-11-10T01:25:11+00:00"
+    "scanned_at": "2026-12-22T13:22:56+00:00"
   },
   "kyverno/policies": {
     "ai": "none",
@@ -29228,7 +29229,7 @@
       ".github/PULL_REQUEST_TEMPLATE.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-10-26T22:11:36+00:00"
+    "scanned_at": "2026-12-22T13:22:56+00:00"
   },
   "molly554/whiteboard-ai-tutor": {
     "ai": "none",
@@ -34283,7 +34284,7 @@
       "AI_POLICY.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-11-17T15:15:56+00:00"
+    "scanned_at": "2026-12-22T13:22:56+00:00"
   },
   "quay/clair": {
     "ai": "none",
@@ -42795,7 +42796,7 @@
       ".github/PULL_REQUEST_TEMPLATE.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-13T20:32:36+00:00"
+    "scanned_at": "2026-12-22T13:22:56+00:00"
   },
   "xmonad/xmonad-contrib": {
     "ai": "none",
