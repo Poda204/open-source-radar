@@ -1,10 +1,10 @@
 # Swift issues
 
-**89** open issues (33 labeled for beginners) across **49** active Swift projects.
+**91** open issues (35 labeled for beginners) across **49** active Swift projects.
 
 [Swift quickstart](../../languages/swift.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/swift.xml)
 
-> Updated automatically on **2026-12-22 22:44 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-23 13:05 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,8 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [\[BUG\] Command Mode fails with Gemini 3/4 models (HTTP 400: missing thought_signature in functionCall parts)](https://github.com/altic-dev/FluidVoice/issues/1573) 💬 1 | [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) | 13.7k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/altic-dev/FluidVoice/blob/HEAD/CONTRIBUTING.md) |
+| [\[BUG\] Smart Capitalization changes identifier case inside inline code](https://github.com/altic-dev/FluidVoice/issues/1568) 💬 1 | [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) | 13.7k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/altic-dev/FluidVoice/blob/HEAD/CONTRIBUTING.md) |
 | [Sidebar should be visible at first start](https://github.com/kiwix/kiwix-apple/issues/1907) | [kiwix/kiwix-apple](https://github.com/kiwix/kiwix-apple) | 848 | 🟢 beginner | 2026-12-22 |  |
 | [🚀 功能建议：支持自定义扩展](https://github.com/tisfeng/Easydict/issues/136) 💬 8 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.7k | 🟡 help wanted | 2026-12-20 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
 | [🚀 功能建议：增加对在线词典的支持（如MDX Server）](https://github.com/tisfeng/Easydict/issues/241) 💬 11 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.7k | 🟢 beginner | 2026-12-19 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
@@ -52,7 +54,7 @@
 | [Support for DTDs?](https://github.com/tadija/AEXML/issues/168) 💬 5 | [tadija/AEXML](https://github.com/tadija/AEXML) | 1k | 🟡 help wanted | 2026-11-18 |  |
 | [Cold-launch first window opens in $HOME, ignoring working-directory config (later New Window actions work fin…](https://github.com/manaflow-ai/cmux/issues/14962) 💬 4 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-15 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
 | [Suggestion: display disk and size attributes with appropriate byte size units](https://github.com/openai/tart/issues/820) 💬 2 | [openai/tart](https://github.com/openai/tart) | 8.4k | 🟢 beginner | 2026-11-13 | [📘 guide](https://github.com/openai/tart/blob/HEAD/CONTRIBUTING.md) |
-| [🐝 Feature request: add a icon for unmaintained apps and/or move them to a seperate list](https://github.com/jaywcjlove/awesome-mac/issues/1584) 💬 4 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 121.5k | 🟡 help wanted | 2026-11-07 | 📄 AI policy · [📘 guide](https://github.com/jaywcjlove/awesome-mac/blob/HEAD/docs/CONTRIBUTING.md) |
+| [🐝 Feature request: add a icon for unmaintained apps and/or move them to a seperate list](https://github.com/jaywcjlove/awesome-mac/issues/1584) 💬 4 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 121.6k | 🟡 help wanted | 2026-11-07 | 📄 AI policy · [📘 guide](https://github.com/jaywcjlove/awesome-mac/blob/HEAD/docs/CONTRIBUTING.md) |
 | [Feature request- how the player will look in the lockscreen](https://github.com/TortugaPower/BookPlayer/issues/864) 💬 7 | [TortugaPower/BookPlayer](https://github.com/TortugaPower/BookPlayer) | 2.3k | 🟢 beginner | 2026-11-06 | [📘 guide](https://github.com/TortugaPower/BookPlayer/blob/HEAD/CONTRIBUTING.md) |
 | [Workspaces and terminals have no creation time: the daemon never records one, so the sidebar cannot show an a…](https://github.com/manaflow-ai/cmux/issues/15855) 💬 2 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-04 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
 | [Mobile agent chat: define and extend discovery and transcript fallback coverage beyond Claude/Codex](https://github.com/manaflow-ai/cmux/issues/15663) 💬 4 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-04 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
@@ -69,10 +71,10 @@
 | [Add support for Embedded Swift](https://github.com/swiftlang/swift-testing/issues/977) 💬 12 | [swiftlang/swift-testing](https://github.com/swiftlang/swift-testing) | 2.2k | 🟡 help wanted | 2026-10-26 | [📘 guide](https://github.com/swiftlang/swift-testing/blob/HEAD/CONTRIBUTING.md) |
 | [\[SR-13797\] Segfault in swift::PartialApplyInst::create](https://github.com/swiftlang/swift/issues/56194) 💬 4 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70.8k | 🟢 beginner | 2026-10-23 | [📘 guide](https://github.com/swiftlang/swift/blob/HEAD/CONTRIBUTING.md) |
 | [GM.addElement support](https://github.com/quoid/userscripts/issues/627) 💬 13 | [quoid/userscripts](https://github.com/quoid/userscripts) | 5k | 🟡 help wanted | 2026-10-21 |  |
-| [多开消息bug，Mac来微信消息的时候，我点进去并不会跳转到对应的消息窗口。](https://github.com/fzlzjerry/wechat-antirecall/issues/35) 💬 9 | [fzlzjerry/wechat-antirecall](https://github.com/fzlzjerry/wechat-antirecall) | 504 | 🟡 help wanted | 2026-10-19 |  |
+| [多开消息bug，Mac来微信消息的时候，我点进去并不会跳转到对应的消息窗口。](https://github.com/fzlzjerry/wechat-antirecall/issues/35) 💬 9 | [fzlzjerry/wechat-antirecall](https://github.com/fzlzjerry/wechat-antirecall) | 505 | 🟡 help wanted | 2026-10-19 |  |
 | [Support value validations](https://github.com/apple/swift-configuration/issues/64) 💬 1 | [apple/swift-configuration](https://github.com/apple/swift-configuration) | 830 | 🟢 beginner | 2026-10-16 | [📘 guide](https://github.com/apple/swift-configuration/blob/HEAD/CONTRIBUTING.md) |
 | [CFPrefs provider](https://github.com/apple/swift-configuration/issues/33) | [apple/swift-configuration](https://github.com/apple/swift-configuration) | 830 | 🟢 beginner | 2026-10-16 | [📘 guide](https://github.com/apple/swift-configuration/blob/HEAD/CONTRIBUTING.md) |
-| [All file names to lower case](https://github.com/lab421/forel/issues/60) 💬 1 | [lab421/forel](https://github.com/lab421/forel) | 1.1k | 🟡 help wanted | 2026-10-09 | 🤖 disclose AI use |
+| [All file names to lower case](https://github.com/lab421/forel/issues/60) 💬 1 | [lab421/forel](https://github.com/lab421/forel) | 1.2k | 🟡 help wanted | 2026-10-09 | 🤖 disclose AI use |
 | [Pointer speed has no effect on trackpad on M2 and later Macs](https://github.com/linearmouse/linearmouse/issues/270) 💬 15 | [linearmouse/linearmouse](https://github.com/linearmouse/linearmouse) | 7.4k | 🟡 help wanted | 2026-10-03 | [📘 guide](https://github.com/linearmouse/linearmouse/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE\] BYOM Feature for FluidMeet](https://github.com/altic-dev/FluidVoice/issues/1022) 💬 1 | [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) | 13.7k | 🟡 help wanted | 2026-10-01 | [📘 guide](https://github.com/altic-dev/FluidVoice/blob/HEAD/CONTRIBUTING.md) |
 | [Linux: run SpeakType 2 end to end and report what breaks](https://github.com/karansinghgit/speaktype/issues/164) 💬 1 | [karansinghgit/speaktype](https://github.com/karansinghgit/speaktype) | 611 | 🟡 help wanted | 2026-09-26 | [📘 guide](https://github.com/karansinghgit/speaktype/blob/HEAD/CONTRIBUTING.md) |
@@ -80,13 +82,13 @@
 | [Ship SpeakType on Flathub](https://github.com/karansinghgit/speaktype/issues/163) | [karansinghgit/speaktype](https://github.com/karansinghgit/speaktype) | 611 | 🟡 help wanted | 2026-09-22 | [📘 guide](https://github.com/karansinghgit/speaktype/blob/HEAD/CONTRIBUTING.md) |
 | [FR: Add configurable Finder context menu actions and one-click compression](https://github.com/idawnlight/ShichiZip/issues/63) 💬 2 | [idawnlight/ShichiZip](https://github.com/idawnlight/ShichiZip) | 1k | 🟡 help wanted | 2026-09-20 |  |
 | [Add support for Raycast/Alfred](https://github.com/buresdv/Cork/issues/135) 💬 1 | [buresdv/Cork](https://github.com/buresdv/Cork) | 4.7k | 🟡 help wanted | 2026-09-19 | 📄 AI policy · [📘 guide](https://github.com/buresdv/Cork/blob/HEAD/CONTRIBUTING.md) |
-| [Feature Request: Resize Window with Ctrl + Mouse Scroll](https://github.com/pablopunk/SwiftShift/issues/98) 💬 4 | [pablopunk/SwiftShift](https://github.com/pablopunk/SwiftShift) | 683 | 🟡 help wanted | 2026-09-18 |  |
+| [Feature Request: Resize Window with Ctrl + Mouse Scroll](https://github.com/pablopunk/SwiftShift/issues/98) 💬 4 | [pablopunk/SwiftShift](https://github.com/pablopunk/SwiftShift) | 684 | 🟡 help wanted | 2026-09-18 |  |
 | [bug: かな入力でテンキーの入力がひらがなに化けてしまう](https://github.com/azooKey/azooKey-Desktop/issues/262) 💬 15 | [azooKey/azooKey-Desktop](https://github.com/azooKey/azooKey-Desktop) | 1.1k | 🟢 beginner | 2026-09-16 |  |
 | [Drop ZIG as the default build programme](https://github.com/idawnlight/ShichiZip/issues/52) 💬 1 | [idawnlight/ShichiZip](https://github.com/idawnlight/ShichiZip) | 1k | 🟡 help wanted | 2026-09-16 |  |
-| [Adopt iOS 17 nightstand landscape mode](https://github.com/vinhnx/Clendar/issues/255) 💬 8 | [vinhnx/Clendar](https://github.com/vinhnx/Clendar) | 748 | 🟢 beginner | 2026-09-06 |  |
+| [Adopt iOS 17 nightstand landscape mode](https://github.com/vinhnx/Clendar/issues/255) 💬 8 | [vinhnx/Clendar](https://github.com/vinhnx/Clendar) | 749 | 🟢 beginner | 2026-09-06 |  |
 | [Add support for Cygwin](https://github.com/swiftlang/swift-testing/issues/886) 💬 1 | [swiftlang/swift-testing](https://github.com/swiftlang/swift-testing) | 2.2k | 🟡 help wanted | 2026-09-03 | [📘 guide](https://github.com/swiftlang/swift-testing/blob/HEAD/CONTRIBUTING.md) |
 | [Add a Qoder CLI agent manifest](https://github.com/termio-sh/termio/issues/246) | [termio-sh/termio](https://github.com/termio-sh/termio) | 734 | 🟡 help wanted | 2026-08-27 | [📘 guide](https://github.com/termio-sh/termio/blob/HEAD/CONTRIBUTING.md) |
-| [Add Chromecast support?](https://github.com/iina/iina/issues/126) 💬 59 | [iina/iina](https://github.com/iina/iina) | 47.6k | 🟡 help wanted | 2026-08-15 | ⚠️ AI restricted · [📘 guide](https://github.com/iina/iina/blob/HEAD/CONTRIBUTING.md) |
+| [Add Chromecast support?](https://github.com/iina/iina/issues/126) 💬 59 | [iina/iina](https://github.com/iina/iina) | 47.7k | 🟡 help wanted | 2026-08-15 | ⚠️ AI restricted · [📘 guide](https://github.com/iina/iina/blob/HEAD/CONTRIBUTING.md) |
 | [Heights in feet](https://github.com/open-meteo/open-meteo/issues/78) | [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo) | 6.9k | 🟢 beginner | 2026-08-13 |  |
 | [Suggestions view closes when attempting to scroll, when New Tab is set to Custom](https://github.com/mozilla-mobile/firefox-ios/issues/28385) 💬 1 | [mozilla-mobile/firefox-ios](https://github.com/mozilla-mobile/firefox-ios) | 13.1k | 🟢 beginner | 2026-08-12 | [📘 guide](https://github.com/mozilla-mobile/firefox-ios/blob/HEAD/CONTRIBUTING.md) |
 | [Cannot delete old token in iOS App](https://github.com/freeotp/freeotp-ios/issues/370) 💬 11 | [freeotp/freeotp-ios](https://github.com/freeotp/freeotp-ios) | 774 | 🟢 beginner | 2026-08-12 | [📘 guide](https://github.com/freeotp/freeotp-ios/blob/HEAD/CONTRIBUTING.md) |

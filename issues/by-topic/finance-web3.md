@@ -1,8 +1,8 @@
 # Finance and Web3 issues
 
-**40** open issues (17 labeled for beginners) across **11** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `cryptocurrenc`.
+**37** open issues (15 labeled for beginners) across **10** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `cryptocurrenc`.
 
-> Updated automatically on **2026-12-22 22:44 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-23 13:05 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -11,10 +11,9 @@
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
 | [🤖 \[Bug\]: mobile - custom report graphs are missing](https://github.com/actualbudget/actual/issues/10048) | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-12-20 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
-| [🤖 \[Bug\]: mobile - nearby payees and the location button don't show reliably](https://github.com/actualbudget/actual/issues/10045) 💬 1 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-12-20 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [🤖 \[Bug\]: ios - app crash-loops on startup with a large budget](https://github.com/actualbudget/actual/issues/10039) 💬 1 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-12-20 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [🤖 \[Bug\]: ios - OpenID sign-in hangs when Microsoft Edge is the default browser](https://github.com/actualbudget/actual/issues/10038) 💬 1 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-12-20 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
-| [Navigator - a minimap for the entire dataset](https://github.com/tradingview/lightweight-charts/issues/2083) 💬 2 | [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) | 18.4k | 🟡 help wanted | 2026-12-08 | [📘 guide](https://github.com/tradingview/lightweight-charts/blob/HEAD/CONTRIBUTING.md) |
+| [Navigator - a minimap for the entire dataset](https://github.com/tradingview/lightweight-charts/issues/2083) 💬 2 | [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) | 18.5k | 🟡 help wanted | 2026-12-08 | [📘 guide](https://github.com/tradingview/lightweight-charts/blob/HEAD/CONTRIBUTING.md) |
 | [Bug: Reduce repr for checkoutInfo & checkoutLineInfo](https://github.com/saleor/saleor/issues/15123) 💬 9 | [saleor/saleor](https://github.com/saleor/saleor) | 23.7k | 🟢 beginner | 2026-11-30 | 📄 AI policy · [📘 guide](https://github.com/saleor/saleor/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\]: Enable Banking with "imagin / CaixaBank" bank linking fails on desktop but works on mobile browser](https://github.com/actualbudget/actual/issues/8326) 💬 9 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-11-27 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [Improve "Portfolio" icon to aid communication between traders](https://github.com/bisq-network/bisq/issues/5074) 💬 4 | [bisq-network/bisq](https://github.com/bisq-network/bisq) | 5.2k | 🟢 beginner | 2026-11-25 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/bisq-network/bisq/blob/HEAD/CONTRIBUTING.md) |
@@ -45,8 +44,6 @@
 | [\[Bug\]: Notifications overlapping](https://github.com/actualbudget/actual/issues/3536) 💬 3 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟢 beginner | 2026-07-21 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\]: App not loading on mobile / Safari iOS](https://github.com/actualbudget/actual/issues/3575) 💬 5 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-07-21 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [IntegrityError: duplicate key value violates unique constraint "product_product_slug_key"](https://github.com/saleor/saleor/issues/17908) 💬 6 | [saleor/saleor](https://github.com/saleor/saleor) | 23.7k | 🟡 help wanted | 2026-07-20 | 📄 AI policy · [📘 guide](https://github.com/saleor/saleor/blob/HEAD/CONTRIBUTING.md) |
-| [s2n_config_set_session_cache_onoff Only Works if Caching Callbacks are Already Set](https://github.com/aws/s2n-tls/issues/3463) 💬 2 | [aws/s2n-tls](https://github.com/aws/s2n-tls) | 4.8k | 🟢 beginner | 2026-07-12 |  |
 | [feat(StdStorage): support writing to packed storage slots](https://github.com/foundry-rs/forge-std/issues/32) 💬 1 | [foundry-rs/forge-std](https://github.com/foundry-rs/forge-std) | 1.1k | 🟡 help wanted | 2026-07-11 | [📘 guide](https://github.com/foundry-rs/forge-std/blob/HEAD/CONTRIBUTING.md) |
 | [Missing isString() check on nft_id allows unhandled exception](https://github.com/XRPLF/xrpld/issues/6785) 💬 1 | [XRPLF/xrpld](https://github.com/XRPLF/xrpld) | 5.3k | 🟢 beginner | 2026-07-02 | [📘 guide](https://github.com/XRPLF/xrpld/blob/HEAD/CONTRIBUTING.md) |
 | [Provide better message for transactionAPI](https://github.com/saleor/saleor/issues/13951) 💬 5 | [saleor/saleor](https://github.com/saleor/saleor) | 23.7k | 🟢 beginner | 2026-07-01 | 📄 AI policy · [📘 guide](https://github.com/saleor/saleor/blob/HEAD/CONTRIBUTING.md) |
-| [Missing type validation on public_key parameter in manifest handler](https://github.com/XRPLF/xrpld/issues/6794) 💬 1 | [XRPLF/xrpld](https://github.com/XRPLF/xrpld) | 5.3k | 🟢 beginner | 2026-06-26 | [📘 guide](https://github.com/XRPLF/xrpld/blob/HEAD/CONTRIBUTING.md) |
