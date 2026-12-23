@@ -167,6 +167,8 @@ AI assistants and crawlers can start from [llms.txt](https://radar.tanbirramim.c
 
 Prefer a feed reader? Every language has an RSS feed of its 50 newest beginner issues, for example [Python](https://radar.tanbirramim.com/feeds/python.xml). All feeds are listed on the [feed index](https://radar.tanbirramim.com/feeds/index.html).
 
+Want a weekly roundup instead? Read the [weekly digest](https://tanbirramim.github.io/open-source-radar/digest/) or subscribe to its [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/digest.xml).
+
 ## Contributing
 
 This project is itself a good first contribution. The [good first issues](https://github.com/TanbirRamim/open-source-radar/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) are scoped so you can finish one in an evening, and every pull request gets a review. Ideas:
