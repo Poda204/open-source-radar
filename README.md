@@ -359,7 +359,7 @@ Maintainers are people with limited time. When you use this list:
 - [@rajshekharbind](https://github.com/rajshekharbind): the Serbian translation of chapter 6 of the guide ([#979](https://github.com/TanbirRamim/open-source-radar/pull/979)); the Hebrew translation of chapter 5 ([#980](https://github.com/TanbirRamim/open-source-radar/pull/980))
 - [@akshayjais2007-ops](https://github.com/akshayjais2007-ops): the Track this button on issue cards ([#981](https://github.com/TanbirRamim/open-source-radar/pull/981))
 - [@cxi09l](https://github.com/cxi09l): a CI check that every website test file actually runs ([#984](https://github.com/TanbirRamim/open-source-radar/pull/984)); the Arabic translation of chapter 10, which completes the Arabic guide ([#983](https://github.com/TanbirRamim/open-source-radar/pull/983))
-- [@Poda204](https://github.com/Poda204): the README and FAQ explanation of the welcomeness score ([#989](https://github.com/TanbirRamim/open-source-radar/pull/989))
+- [@Poda204](https://github.com/Poda204): the README and FAQ explanation of the welcomeness score ([#989](https://github.com/TanbirRamim/open-source-radar/pull/989)); the welcomeness score strings in every locale ([#1011](https://github.com/TanbirRamim/open-source-radar/pull/1011))
 - [@olaf6630](https://github.com/olaf6630): the Polish translation of chapter 8 of the guide ([#991](https://github.com/TanbirRamim/open-source-radar/pull/991))
 - [@eshwarigs](https://github.com/eshwarigs): the Orchez link in the site footer ([#1004](https://github.com/TanbirRamim/open-source-radar/pull/1004))
 - [@emekalutm](https://github.com/emekalutm): community building and outreach as a non-code contribution in the guide ([#1005](https://github.com/TanbirRamim/open-source-radar/pull/1005))

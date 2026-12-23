@@ -246,3 +246,31 @@ test("every locale labels the small-project chip", () => {
   // Every chip lives under pick.*, so the label sits with its neighbours.
   assert.ok(!i18n.includes('"signal.'));
 });
+
+test("every locale defines the welcomeness score strings", () => {
+  const i18n = readFileSync(new URL("../site/assets/i18n.js", import.meta.url), "utf8");
+  const locales = [...i18n.matchAll(/\n    ([a-z]{2}): \{/g)].length;
+  const welcomeKeys = [
+    "welcome.chip",
+    "welcome.why",
+    "welcome.part.mergeRate",
+    "welcome.part.mergeSpeed",
+    "welcome.part.replies",
+    "welcome.part.recentPush",
+    "welcome.part.contributing",
+    "filters.welcoming",
+  ];
+  for (const key of welcomeKeys) {
+    const escaped = key.replace(/\./g, "\\.");
+    assert.equal(
+      [...i18n.matchAll(new RegExp(`"${escaped}": "`, "g"))].length,
+      locales,
+      `every locale defines ${key}`,
+    );
+  }
+  assert.equal(
+    [...i18n.matchAll(/"welcome\.chip": "[^"]*\{score\}[^"]*"/g)].length,
+    locales,
+    "every welcome.chip keeps the {score} placeholder",
+  );
+});
