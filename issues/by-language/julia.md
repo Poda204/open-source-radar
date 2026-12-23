@@ -1,10 +1,10 @@
 # Julia issues
 
-**50** open issues (33 labeled for beginners) across **20** active Julia projects.
+**55** open issues (36 labeled for beginners) across **20** active Julia projects.
 
 [Julia quickstart](../../languages/julia.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/julia.xml)
 
-> Updated automatically on **2026-12-23 13:05 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-23 22:40 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,12 +12,17 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [juliac --trim: Laplace transform execution fails on missing runtime dispatches (has_symwrapper, Base.isequal,…](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2223) 💬 3 | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.5k | 🟡 help wanted | 2026-12-23 |  |
 | [Provide interpolation function 'f(x, y)' for user-driven postprocessing of results](https://github.com/trixi-framework/Trixi.jl/issues/1291) 💬 5 | [trixi-framework/Trixi.jl](https://github.com/trixi-framework/Trixi.jl) | 744 | 🟢 beginner | 2026-12-23 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/trixi-framework/Trixi.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Adaptive 'ISSEM' and 'ISSEulerHeun' throw with a matrix-free linear solver](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5464) 💬 2 | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Split SDE error estimates leave out 'f2' when a 'jac' is supplied](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5465) | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
+| ['SKenCarp' returns wrong results for split SDEs](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5455) | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
 | ['RTL' (right to left) text is not rendered correctly](https://github.com/JuliaPlots/Plots.jl/issues/4127) 💬 1 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟡 help wanted | 2026-12-22 |  |
 | [ImplicitEM uses an uncomputed Jacobian in its error estimate when Wfact_t is given](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5428) | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟡 help wanted | 2026-12-22 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Adaptive in-place 'ISSEM' and 'ISSEulerHeun' apply the wrong noise increment](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5414) | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Implicit SDE solvers throw for out-of-place diagonal and for matrix noise](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5415) | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟡 help wanted | 2026-12-22 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Implicit tau-leaping solvers fail with Newton-type nonlinear solvers](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5419) | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
 | [improvements for 'plotattr'](https://github.com/JuliaPlots/Plots.jl/issues/676) | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟢 beginner | 2026-12-20 |  |
-| [juliac --trim: Laplace transform execution fails on missing runtime dispatches (has_symwrapper, Base.isequal,…](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2223) 💬 1 | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.5k | 🟡 help wanted | 2026-12-20 |  |
-| [Fix mass-matrix multiplication in the AdaptiveRadau out-of-place stage rebuild](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5373) | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟢 beginner | 2026-12-20 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Use dimensionless 'Inf' sentinel in out-of-place 'NLNewton' singularity return](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5374) | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟢 beginner | 2026-12-20 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Check algebraic Jacobian singularity in in-place 'HybridExplicitImplicitCache' ('Tsit5DA')](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5375) | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟢 beginner | 2026-12-20 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
 | [semilinear_form returns a zero coefficient for a quotient containing an element of an array-valued term](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2191) 💬 1 | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.5k | 🟡 help wanted | 2026-12-17 |  |

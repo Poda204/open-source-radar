@@ -1,10 +1,10 @@
 # C issues
 
-**153** open issues (23 labeled for beginners) across **48** active C projects.
+**154** open issues (23 labeled for beginners) across **49** active C projects.
 
 [C quickstart](../../languages/c.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/c.xml)
 
-> Updated automatically on **2026-12-23 13:05 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-23 22:40 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,9 +12,9 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Add hot corners functionality to PowerToys](https://github.com/microsoft/PowerToys/issues/1305) 💬 64 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142.8k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md) |
 | [providers/legacy.so fails link stage on OpenBSD due to undefined reference to 'memset'](https://github.com/openssl/openssl/issues/32473) 💬 4 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-22 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [network port usage app](https://github.com/microsoft/PowerToys/issues/23993) 💬 3 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142.8k | 🟡 help wanted | 2026-12-21 | [📘 guide](https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md) |
-| [Add hot corners functionality to PowerToys](https://github.com/microsoft/PowerToys/issues/1305) 💬 63 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142.8k | 🟡 help wanted | 2026-12-21 | [📘 guide](https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md) |
 | [Add OpenSSL Store parameter to hint for certificate chain resolution](https://github.com/openssl/openssl/issues/34525) 💬 3 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-21 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [Ed25519 verification accepts non-canonical public keys and small-order keys](https://github.com/openssl/openssl/issues/34535) 💬 1 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-21 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [OSSL_FUNC_DIGEST_DIGEST is registered in EVP_MD but never called anywhere in libcrypto](https://github.com/openssl/openssl/issues/34485) 💬 1 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-21 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
@@ -164,4 +164,5 @@
 | [minor security issue: file descriptor leakage](https://github.com/DynamoRIO/dynamorio/issues/2884) 💬 1 | [DynamoRIO/dynamorio](https://github.com/DynamoRIO/dynamorio) | 3.2k | 🟢 beginner | 2026-07-07 | ✍️ CLA · [📘 guide](https://github.com/DynamoRIO/dynamorio/blob/HEAD/CONTRIBUTING.md) |
 | [\[YSQL\] Investigate point-lookup path for fully-bound hash PK IN queries](https://github.com/yugabyte/yugabyte-db/issues/32026) 💬 1 | [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db) | 10.7k | 🟢 beginner | 2026-07-06 | 🤖 disclose AI use |
 | [docs: add a beginner task orchestration recipe using offline video](https://github.com/cosmo-wander-ai/cosmo-edge/issues/22) 💬 2 | [cosmo-wander-ai/cosmo-edge](https://github.com/cosmo-wander-ai/cosmo-edge) | 2.4k | 🟡 help wanted | 2026-07-06 | 🔏 DCO · [📘 guide](https://github.com/cosmo-wander-ai/cosmo-edge/blob/HEAD/CONTRIBUTING.md) |
+| [Investigate Windows 10 1607-1703 subpar d3d9 performance](https://github.com/elishacloud/dxwrapper/issues/164) 💬 6 | [elishacloud/dxwrapper](https://github.com/elishacloud/dxwrapper) | 2.1k | 🟡 help wanted | 2026-07-06 |  |
 | [咨询是否存在文件句柄超限问题](https://github.com/taosdata/TDengine/issues/35377) 💬 1 | [taosdata/TDengine](https://github.com/taosdata/TDengine) | 25.2k | 🟡 help wanted | 2026-06-30 |  |

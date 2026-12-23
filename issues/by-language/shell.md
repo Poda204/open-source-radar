@@ -1,10 +1,10 @@
 # Shell issues
 
-**88** open issues (38 labeled for beginners) across **47** active Shell projects.
+**91** open issues (41 labeled for beginners) across **47** active Shell projects.
 
 [Shell quickstart](../../languages/shell.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/shell.xml)
 
-> Updated automatically on **2026-12-23 13:05 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-23 22:40 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -13,6 +13,9 @@
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
 | [\[Feature Request\]: RK3588 DDR frequency scaling (DMC) on mainline kernels, starting with Turing RK1](https://github.com/armbian/build/issues/12029) 💬 2 | [armbian/build](https://github.com/armbian/build) | 5.6k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/armbian/build/blob/HEAD/CONTRIBUTING.md) |
+| [App Request: Fish Shell](https://github.com/wimpysworld/deb-get/issues/2302) | [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get) | 1.8k | 🟢 beginner | 2026-12-23 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/wimpysworld/deb-get/blob/HEAD/CONTRIBUTING.md) |
+| [App Request: Wickline](https://github.com/wimpysworld/deb-get/issues/2301) | [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get) | 1.8k | 🟢 beginner | 2026-12-23 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/wimpysworld/deb-get/blob/HEAD/CONTRIBUTING.md) |
+| [App Request: tpack](https://github.com/wimpysworld/deb-get/issues/2300) | [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get) | 1.8k | 🟢 beginner | 2026-12-23 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/wimpysworld/deb-get/blob/HEAD/CONTRIBUTING.md) |
 | [App Request: Axichat](https://github.com/wimpysworld/deb-get/issues/2299) | [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get) | 1.8k | 🟢 beginner | 2026-12-23 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/wimpysworld/deb-get/blob/HEAD/CONTRIBUTING.md) |
 | [Create a generic Arch Linux upgrade program](https://github.com/winesapOS/winesapOS/issues/711) 💬 31 | [winesapOS/winesapOS](https://github.com/winesapOS/winesapOS) | 1.1k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/winesapOS/winesapOS/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\]: expand_kernel_defconfig.sh fails on linux-rk35xx-vendor.config against mainline 6.1](https://github.com/armbian/build/issues/12022) 💬 1 | [armbian/build](https://github.com/armbian/build) | 5.6k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/armbian/build/blob/HEAD/CONTRIBUTING.md) |
@@ -31,7 +34,7 @@
 | [Add BoilingData to ClickBench](https://github.com/ClickHouse/ClickBench/issues/125) 💬 15 | [ClickHouse/ClickBench](https://github.com/ClickHouse/ClickBench) | 1.2k | 🟡 help wanted | 2026-12-13 |  |
 | [Audio dropouts connected to GPU](https://github.com/shibco/ableton-linux/issues/387) | [shibco/ableton-linux](https://github.com/shibco/ableton-linux) | 1k | 🟡 help wanted | 2026-12-13 |  |
 | [Agent profile for the Antigravity CLI (agy)](https://github.com/eugene1g/agent-safehouse/issues/219) 💬 1 | [eugene1g/agent-safehouse](https://github.com/eugene1g/agent-safehouse) | 2.2k | 🟢 beginner | 2026-12-11 | [📘 guide](https://github.com/eugene1g/agent-safehouse/blob/HEAD/CONTRIBUTING.md) |
-| [Notarize super 6 installer packages for Gatekeeper and Installomator](https://github.com/Macjutsu/super/issues/453) 💬 1 | [Macjutsu/super](https://github.com/Macjutsu/super) | 920 | 🟡 help wanted | 2026-12-11 |  |
+| [Notarize super 6 installer packages for Gatekeeper and Installomator](https://github.com/Macjutsu/super/issues/453) 💬 1 | [Macjutsu/super](https://github.com/Macjutsu/super) | 921 | 🟡 help wanted | 2026-12-11 |  |
 | [Add typing to grimoirelab-core](https://github.com/chaoss/grimoirelab/issues/895) 💬 4 | [chaoss/grimoirelab](https://github.com/chaoss/grimoirelab) | 643 | 🟢 beginner | 2026-12-11 | [📘 guide](https://github.com/chaoss/grimoirelab/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE\] Support for more LUKS2 encryption options for Argon2id](https://github.com/longhorn/longhorn/issues/9478) 💬 7 | [longhorn/longhorn](https://github.com/longhorn/longhorn) | 8.1k | 🟢 beginner | 2026-12-10 | 🔏 DCO · [📘 guide](https://github.com/longhorn/longhorn/blob/HEAD/CONTRIBUTING.md) |
 | [Workaround to install Ruby 2.x on macOS 11.6 Big Sur with MacPorts](https://github.com/rvm/rvm/issues/5176) 💬 4 | [rvm/rvm](https://github.com/rvm/rvm) | 5.2k | 🟢 beginner | 2026-12-10 | [📘 guide](https://github.com/rvm/rvm/blob/HEAD/CONTRIBUTING.md) |
@@ -40,7 +43,7 @@
 | [\[UI\]\[FEATURE\] Browser icon should have a badge reflecting cluster state](https://github.com/longhorn/longhorn/issues/12463) 💬 3 | [longhorn/longhorn](https://github.com/longhorn/longhorn) | 8.1k | 🟢 beginner | 2026-12-07 | 🔏 DCO · [📘 guide](https://github.com/longhorn/longhorn/blob/HEAD/CONTRIBUTING.md) |
 | [Certain VST GUIs not functioning right](https://github.com/shibco/ableton-linux/issues/379) 💬 7 | [shibco/ableton-linux](https://github.com/shibco/ableton-linux) | 1k | 🟡 help wanted | 2026-12-05 |  |
 | [Automation for promoting changes from main to stable](https://github.com/ublue-os/aurora/issues/3390) | [ublue-os/aurora](https://github.com/ublue-os/aurora) | 861 | 🟡 help wanted | 2026-12-04 | [📘 guide](https://github.com/ublue-os/aurora/blob/HEAD/CONTRIBUTING.md) |
-| [Leaks user passwords via parameter expansion of variables in command arguments and command substitution](https://github.com/Macjutsu/super/issues/301) 💬 5 | [Macjutsu/super](https://github.com/Macjutsu/super) | 920 | 🟡 help wanted | 2026-12-01 |  |
+| [Leaks user passwords via parameter expansion of variables in command arguments and command substitution](https://github.com/Macjutsu/super/issues/301) 💬 5 | [Macjutsu/super](https://github.com/Macjutsu/super) | 921 | 🟡 help wanted | 2026-12-01 |  |
 | [Support for devuan Linux](https://github.com/mkasberg/ghostty-ubuntu/issues/254) | [mkasberg/ghostty-ubuntu](https://github.com/mkasberg/ghostty-ubuntu) | 1.3k | 🟢 beginner | 2026-11-30 |  |
 | [Plan injection needs Python 3.8+ since v3.12.0, fails silently without it, and the shell chain no longer work…](https://github.com/OthmanAdi/planning-with-files/issues/378) 💬 4 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 28.8k | 🟡 help wanted | 2026-11-28 | [📘 guide](https://github.com/OthmanAdi/planning-with-files/blob/HEAD/CONTRIBUTING.md) |
 | [\[BUG\] Deleting backups causes lots of errors if s3 path cleanup is slow](https://github.com/longhorn/longhorn/issues/13646) 💬 5 | [longhorn/longhorn](https://github.com/longhorn/longhorn) | 8.1k | 🟢 beginner | 2026-11-24 | 🔏 DCO · [📘 guide](https://github.com/longhorn/longhorn/blob/HEAD/CONTRIBUTING.md) |
@@ -51,7 +54,7 @@
 | [Compatible with UOS / deepin operating systems](https://github.com/mkasberg/ghostty-ubuntu/issues/234) | [mkasberg/ghostty-ubuntu](https://github.com/mkasberg/ghostty-ubuntu) | 1.3k | 🟢 beginner | 2026-11-08 |  |
 | [Issue ghostty on Parrot OS](https://github.com/mkasberg/ghostty-ubuntu/issues/235) | [mkasberg/ghostty-ubuntu](https://github.com/mkasberg/ghostty-ubuntu) | 1.3k | 🟢 beginner | 2026-11-08 |  |
 | [Notebookbar tooltips: Allow custom tooltips](https://github.com/CollaboraOnline/online/issues/10044) 💬 2 | [CollaboraOnline/online](https://github.com/CollaboraOnline/online) | 3.4k | 🟡 help wanted | 2026-11-06 | 📄 AI policy · 🔏 DCO · [📘 guide](https://github.com/CollaboraOnline/online/blob/HEAD/CONTRIBUTING.md) |
-| [Can you please do for GetX](https://github.com/evanca/flutter-ai-rules/issues/2) 💬 1 | [evanca/flutter-ai-rules](https://github.com/evanca/flutter-ai-rules) | 684 | 🟢 beginner | 2026-11-05 |  |
+| [Can you please do for GetX](https://github.com/evanca/flutter-ai-rules/issues/2) 💬 1 | [evanca/flutter-ai-rules](https://github.com/evanca/flutter-ai-rules) | 685 | 🟢 beginner | 2026-11-05 |  |
 | [\[Cinnamon 6.6.7\] Missing icons](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/issues/4239) 💬 2 | [PapirusDevelopmentTeam/papirus-icon-theme](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) | 8.3k | 🟡 help wanted | 2026-11-02 |  |
 | [Missing icon: PhotoCraft](https://github.com/SylEleuth/gruvbox-plus-icon-pack/issues/564) 💬 1 | [SylEleuth/gruvbox-plus-icon-pack](https://github.com/SylEleuth/gruvbox-plus-icon-pack) | 853 | 🟡 help wanted | 2026-11-02 |  |
 | [Create initial SDK swift library](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/issues/210) 💬 4 | [Visual-Regression-Tracker/Visual-Regression-Tracker](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker) | 732 | 🟡 help wanted | 2026-10-31 | [📘 guide](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/HEAD/CONTRIBUTING.md) |
