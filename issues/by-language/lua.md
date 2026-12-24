@@ -1,10 +1,10 @@
 # Lua issues
 
-**24** open issues (15 labeled for beginners) across **10** active Lua projects.
+**25** open issues (16 labeled for beginners) across **10** active Lua projects.
 
 [Lua quickstart](../../languages/lua.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/lua.xml)
 
-> Updated automatically on **2026-12-24 13:18 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-24 22:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Good First Issue: Check behavior of the original game with respect to large toilets.](https://github.com/CorsixTH/CorsixTH/issues/3549) 💬 1 | [CorsixTH/CorsixTH](https://github.com/CorsixTH/CorsixTH) | 4.8k | 🟢 beginner | 2026-12-24 | [📘 guide](https://github.com/CorsixTH/CorsixTH/blob/HEAD/CONTRIBUTING.md) |
 | [Game design - Hold Fire stops commands but keeps targeting](https://github.com/beyond-all-reason/Beyond-All-Reason/issues/10465) 💬 1 | [beyond-all-reason/Beyond-All-Reason](https://github.com/beyond-all-reason/Beyond-All-Reason) | 4.4k | 🟢 beginner | 2026-12-15 | ⚠️ AI restricted · ✍️ CLA · [📘 guide](https://github.com/beyond-all-reason/Beyond-All-Reason/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\] Outstanding improvement research for undiscovered diseases/objects breaks research policy window](https://github.com/CorsixTH/CorsixTH/issues/2530) 💬 8 | [CorsixTH/CorsixTH](https://github.com/CorsixTH/CorsixTH) | 4.8k | 🟡 help wanted | 2026-12-06 | [📘 guide](https://github.com/CorsixTH/CorsixTH/blob/HEAD/CONTRIBUTING.md) |
 | [Good First Issue: Observe Random Announcements behaviour in regular gameplay](https://github.com/CorsixTH/CorsixTH/issues/3606) | [CorsixTH/CorsixTH](https://github.com/CorsixTH/CorsixTH) | 4.8k | 🟢 beginner | 2026-11-24 | [📘 guide](https://github.com/CorsixTH/CorsixTH/blob/HEAD/CONTRIBUTING.md) |

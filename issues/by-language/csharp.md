@@ -1,10 +1,10 @@
 # C# issues
 
-**197** open issues (46 labeled for beginners) across **69** active C# projects.
+**195** open issues (45 labeled for beginners) across **69** active C# projects.
 
 [C# quickstart](../../languages/csharp.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/csharp.xml)
 
-> Updated automatically on **2026-12-24 13:18 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-24 22:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,12 +12,13 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Unable to Retrieve Benchmarks Using Coreruns](https://github.com/dotnet/BenchmarkDotNet/issues/2679) 💬 4 | [dotnet/BenchmarkDotNet](https://github.com/dotnet/BenchmarkDotNet) | 11.5k | 🟡 help wanted | 2026-12-24 | [📘 guide](https://github.com/dotnet/BenchmarkDotNet/blob/HEAD/.github/CONTRIBUTING.md) |
+| [add support for overlays in kiota](https://github.com/microsoft/kiota/issues/6727) 💬 1 | [microsoft/kiota](https://github.com/microsoft/kiota) | 3.9k | 🟡 help wanted | 2026-12-24 | ✍️ CLA · [📘 guide](https://github.com/microsoft/kiota/blob/HEAD/CONTRIBUTING.md) |
 | [UWPHook Crashes through Steam](https://github.com/BrianLima/UWPHook/issues/19) 💬 4 | [BrianLima/UWPHook](https://github.com/BrianLima/UWPHook) | 2.1k | 🟡 help wanted | 2026-12-24 |  |
 | [cant find games installed on different drives](https://github.com/BrianLima/UWPHook/issues/53) 💬 10 | [BrianLima/UWPHook](https://github.com/BrianLima/UWPHook) | 2.1k | 🟡 help wanted | 2026-12-24 |  |
 | [IISHttpServer populates IServerAddressesFeature.Addresses with non-http addresses](https://github.com/dotnet/aspnetcore/issues/30792) 💬 10 | [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) | 38.6k | 🟡 help wanted | 2026-12-23 | ✍️ CLA · [📘 guide](https://github.com/dotnet/aspnetcore/blob/HEAD/CONTRIBUTING.md) |
 | [SQL Server Distributed Cache Extensions suffering significant performance issues](https://github.com/dotnet/aspnetcore/issues/28366) 💬 7 | [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) | 38.6k | 🟡 help wanted | 2026-12-23 | ✍️ CLA · [📘 guide](https://github.com/dotnet/aspnetcore/blob/HEAD/CONTRIBUTING.md) |
 | [\[Enhancement\] Label Autofit Font](https://github.com/dotnet/maui/issues/10884) 💬 6 | [dotnet/maui](https://github.com/dotnet/maui) | 23.3k | 🟢 beginner | 2026-12-23 | ✍️ CLA · [📘 guide](https://github.com/dotnet/maui/blob/HEAD/.github/CONTRIBUTING.md) |
-| [Passenger in Ukrainian](https://github.com/Zaneris/passenger/issues/3182) 💬 7 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | 2.5k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/Zaneris/passenger/blob/HEAD/CONTRIBUTING.md) |
 | [Integration with C#12 "interceptors"](https://github.com/autofac/Autofac/issues/1385) 💬 3 | [autofac/Autofac](https://github.com/autofac/Autofac) | 4.7k | 🟡 help wanted | 2026-12-22 | 🤖 disclose AI use |
 | [Design proposal: #47685 Add blob() method to JS side of Blazor DotNetStreamReference](https://github.com/dotnet/aspnetcore/issues/61826) 💬 17 | [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) | 38.6k | 🟢 beginner | 2026-12-21 | ✍️ CLA · [📘 guide](https://github.com/dotnet/aspnetcore/blob/HEAD/CONTRIBUTING.md) |
 | [JetBrains inspections don't see Arch query source generators and cause warnings on 'partial'](https://github.com/Revolutionary-Games/Thrive/issues/7699) 💬 6 | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟡 help wanted | 2026-12-21 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
@@ -34,7 +35,6 @@
 | [Create a Thriveopedia stages root page](https://github.com/Revolutionary-Games/Thrive/issues/7709) | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟢 beginner | 2026-12-18 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
 | [Data Annotation Validation for MudSelect in Multiple Mode](https://github.com/MudBlazor/MudBlazor/issues/4781) 💬 4 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-12-17 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [Customizable user-defined actions (in the context menu)](https://github.com/Ruben2776/PicView/issues/383) 💬 2 | [Ruben2776/PicView](https://github.com/Ruben2776/PicView) | 4k | 🟡 help wanted | 2026-12-17 | [📘 guide](https://github.com/Ruben2776/PicView/blob/HEAD/CONTRIBUTING.md) |
-| [New save name picking based on existing saves works weirdly with selection](https://github.com/Revolutionary-Games/Thrive/issues/7695) | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟢 beginner | 2026-12-16 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
 | [FluentFTP.GnuTLS: Windows ARM64 binaries so x64 and ARM64 are covered on Windows and Linux](https://github.com/robinrodricks/FluentFTP/issues/1889) 💬 5 | [robinrodricks/FluentFTP](https://github.com/robinrodricks/FluentFTP) | 3.4k | 🟡 help wanted | 2026-12-16 |  |
 | [MudAutocomplete changes its width when showing progress indicator](https://github.com/MudBlazor/MudBlazor/issues/11013) 💬 3 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-12-14 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [MudTextField with numeric input mode and type not binding properly when an e is in the text of the field](https://github.com/MudBlazor/MudBlazor/issues/9089) 💬 3 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-12-14 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
@@ -77,7 +77,6 @@
 | [MudTextField with Mask enabled has unexpected behavior on mobile browsers](https://github.com/MudBlazor/MudBlazor/issues/4487) 💬 32 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-11-29 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [Are there no arm64 Vulkan libs in Linux or Windows runtimes?](https://github.com/SciSharp/LLamaSharp/issues/1495) 💬 1 | [SciSharp/LLamaSharp](https://github.com/SciSharp/LLamaSharp) | 3.8k | 🟢 beginner | 2026-11-29 | [📘 guide](https://github.com/SciSharp/LLamaSharp/blob/HEAD/CONTRIBUTING.md) |
 | [NUnitLite calls .NET Core 2.0 “.NET Core 4.0.0.0”](https://github.com/nunit/nunit/issues/2435) 💬 25 | [nunit/nunit](https://github.com/nunit/nunit) | 2.6k | 🟢 beginner | 2026-11-28 | ⚠️ AI restricted · [📘 guide](https://github.com/nunit/nunit/blob/HEAD/CONTRIBUTING.md) |
-| [\[Bug\]: Print stuck in infinite loading state on Windows 11](https://github.com/Ruben2776/PicView/issues/411) 💬 4 | [Ruben2776/PicView](https://github.com/Ruben2776/PicView) | 4k | 🟡 help wanted | 2026-11-26 | [📘 guide](https://github.com/Ruben2776/PicView/blob/HEAD/CONTRIBUTING.md) |
 | [Suggestion: IDE0079 (Remove unnecessary suppression) allow .editorconfig to support prefixes](https://github.com/dotnet/roslyn/issues/54435) 💬 6 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20.8k | 🟡 help wanted | 2026-11-25 | ✍️ CLA · [📘 guide](https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md) |
 | [Analyzer proposal: treat calls to ROS&lt;char&gt; op_Equality as warning](https://github.com/dotnet/runtime/issues/54794) 💬 22 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.6k | 🟡 help wanted | 2026-11-25 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
 | [\[Analyzer\] Adjust/simplify code for numeric IntPtr](https://github.com/dotnet/runtime/issues/74518) 💬 7 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.6k | 🟡 help wanted | 2026-11-25 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
@@ -208,4 +207,3 @@
 | [Pipeline Tool use same instance for same files](https://github.com/MonoGame/MonoGame/issues/4658) 💬 3 | [MonoGame/MonoGame](https://github.com/MonoGame/MonoGame) | 14.7k | 🟡 help wanted | 2026-06-29 | ⚠️ AI restricted · [📘 guide](https://github.com/MonoGame/MonoGame/blob/HEAD/CONTRIBUTING.md) |
 | [Add Unit Tests for Effect Classes](https://github.com/MonoGame/MonoGame/issues/4698) 💬 12 | [MonoGame/MonoGame](https://github.com/MonoGame/MonoGame) | 14.7k | 🟡 help wanted | 2026-06-29 | ⚠️ AI restricted · [📘 guide](https://github.com/MonoGame/MonoGame/blob/HEAD/CONTRIBUTING.md) |
 | [\[question\] 1) how can i add a row above the table add some text in it. ? 2) and merge the cells a1 to g1 ?](https://github.com/apache/luovell/issues/612) 💬 6 | [apache/luovell](https://github.com/apache/luovell) | 3.7k | 🟡 help wanted | 2026-06-29 | 📄 AI policy · [📘 guide](https://github.com/apache/luovell/blob/HEAD/CONTRIBUTING.md) |
-| [Unhandled Exception: System.ArgumentOutOfRangeException: Count cannot be less than zero. (Parameter 'count')](https://github.com/nilaoda/N_m3u8DL-RE/issues/99) 💬 15 | [nilaoda/N_m3u8DL-RE](https://github.com/nilaoda/N_m3u8DL-RE) | 9.3k | 🟡 help wanted | 2026-06-27 |  |

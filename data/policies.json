@@ -4599,16 +4599,20 @@
     "ai_file": null,
     "cla": false,
     "dco": false,
-    "files": [],
-    "scanned_at": "2026-12-17T21:58:03+00:00"
+    "files": [
+      "AGENTS.md"
+    ],
+    "scanned_at": "2026-12-24T22:38:07+00:00"
   },
   "JuliaSymbolics/Symbolics.jl": {
     "ai": "none",
     "ai_file": null,
     "cla": false,
     "dco": false,
-    "files": [],
-    "scanned_at": "2026-12-17T21:58:03+00:00"
+    "files": [
+      "AGENTS.md"
+    ],
+    "scanned_at": "2026-12-24T22:38:07+00:00"
   },
   "Julian/lean.nvim": {
     "ai": "none",
@@ -7775,7 +7779,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-17T21:58:03+00:00"
+    "scanned_at": "2026-12-24T22:38:07+00:00"
   },
   "SciProgCentre/kmath": {
     "ai": "none",
@@ -15191,7 +15195,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-11-13T13:49:29+00:00"
+    "scanned_at": "2026-12-24T22:38:07+00:00"
   },
   "cogwheel0/luci-mobile": {
     "ai": "none",
@@ -20290,7 +20294,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-10-26T11:31:29+00:00"
+    "scanned_at": "2026-12-24T22:38:07+00:00"
   },
   "fujibee/agmsg": {
     "ai": "none",
@@ -20385,7 +20389,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-17T21:58:03+00:00"
+    "scanned_at": "2026-12-24T22:38:07+00:00"
   },
   "g1eny0ung/hugo-theme-dream": {
     "ai": "none",
@@ -28035,6 +28039,18 @@
       "CONTRIBUTING.md"
     ],
     "scanned_at": "2026-12-18T12:02:22+00:00"
+  },
+  "meta/astryx": {
+    "ai": "disclose",
+    "ai_file": "CONTRIBUTING.md",
+    "cla": true,
+    "dco": false,
+    "files": [
+      ".github/pull_request_template.md",
+      "AGENTS.md",
+      "CONTRIBUTING.md"
+    ],
+    "scanned_at": "2026-12-24T22:38:09+00:00"
   },
   "meta/flow": {
     "ai": "none",
@@ -37041,7 +37057,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-17T21:58:04+00:00"
+    "scanned_at": "2026-12-24T22:38:09+00:00"
   },
   "sharkdp/bat": {
     "ai": "none",
@@ -38713,7 +38729,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-02T04:23:53+00:00"
+    "scanned_at": "2026-12-24T22:38:09+00:00"
   },
   "super-productivity/super-productivity": {
     "ai": "none",
@@ -41911,7 +41927,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-02T04:24:03+00:00"
+    "scanned_at": "2026-12-24T22:38:09+00:00"
   },
   "wader/fq": {
     "ai": "none",
@@ -42183,7 +42199,7 @@
     "files": [
       "docs/CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-12-17T21:58:04+00:00"
+    "scanned_at": "2026-12-24T22:38:09+00:00"
   },
   "webinstall/webi-installers": {
     "ai": "none",
