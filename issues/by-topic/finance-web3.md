@@ -1,8 +1,8 @@
 # Finance and Web3 issues
 
-**39** open issues (19 labeled for beginners) across **11** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `cryptocurrenc`.
+**37** open issues (17 labeled for beginners) across **11** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `cryptocurrenc`.
 
-> Updated automatically on **2026-12-23 22:40 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-24 13:18 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -10,8 +10,6 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [Fix sign handling for pasted mobile calculator amounts](https://github.com/actualbudget/actual/issues/10110) 💬 1 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟢 beginner | 2026-12-23 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
-| [Give the mobile account balance textbox an accessible name](https://github.com/actualbudget/actual/issues/10109) 💬 1 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟢 beginner | 2026-12-23 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [🤖 \[Bug\]: ios - app crash-loops on startup with a large budget](https://github.com/actualbudget/actual/issues/10039) 💬 1 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-12-20 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [🤖 \[Bug\]: ios - OpenID sign-in hangs when Microsoft Edge is the default browser](https://github.com/actualbudget/actual/issues/10038) 💬 1 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-12-20 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [Navigator - a minimap for the entire dataset](https://github.com/tradingview/lightweight-charts/issues/2083) 💬 2 | [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) | 18.5k | 🟡 help wanted | 2026-12-08 | [📘 guide](https://github.com/tradingview/lightweight-charts/blob/HEAD/CONTRIBUTING.md) |
