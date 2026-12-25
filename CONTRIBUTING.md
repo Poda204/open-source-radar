@@ -33,7 +33,7 @@ These never run out and don't need an issue or a claim. Open the pull request di
 | A programming language | Improve its quickstart in [`languages/`](languages/README.md): a missing command, a tool that changed, a tip you wish you'd had. If the radar doesn't cover it yet, add it to `[languages]` in `scripts/config.toml` with a quickstart |
 | Nothing yet, you're just starting | Pick any issue from the [issue index](issues/README.md), try it, and if it was already taken or not beginner friendly, [report the listing](https://github.com/TanbirRamim/open-source-radar/issues/new?template=wrong-listing.yml). Or read a guide chapter and fix whatever confused you |
 | Python | Add a test for any function in `scripts/radar.py` that has none (`grep -n "^def " scripts/radar.py`, then search `scripts/test_radar.py`) |
-| HTML, CSS or JavaScript | Try the [website](https://tanbirramim.github.io/open-source-radar/) on a phone, with only a keyboard, or with a screen reader, and fix what breaks |
+| HTML, CSS or JavaScript | Try the [website](https://radar.tanbirramim.com/) on a phone, with only a keyboard, or with a screen reader, and fix what breaks |
 | Design or writing | Make a guide chapter shorter and clearer without losing anything. Plain words beat clever ones |
 | How to read an official page carefully | Re-check one program in [`data/programs.json`](data/programs.json) against its official site and fix what changed (see [Keeping programs current](#keeping-programs-current)) |
 
@@ -62,7 +62,7 @@ Maintainers who would rather not have their project listed can open an issue, an
 
 ## Keeping programs current
 
-The [programs page](https://tanbirramim.github.io/open-source-radar/programs/) and its calendar feed are built from [`data/programs.json`](data/programs.json). Nobody updates that file automatically, so it stays right only if people re-check it.
+The [programs page](https://radar.tanbirramim.com/programs/) and its calendar feed are built from [`data/programs.json`](data/programs.json). Nobody updates that file automatically, so it stays right only if people re-check it.
 
 - `python3 scripts/check_programs.py` lists every program last checked more than 120 days ago, or whose dates have all passed. Each line is ready to become a "Re-check ... dates" issue, and `--json` prints the issue title and body.
 - To update a program, read its official page (the `source` field), fix `dates`, set `checked` to the day you read it (today is fine), and link the page in your pull request.
