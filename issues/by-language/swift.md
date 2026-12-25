@@ -1,10 +1,10 @@
 # Swift issues
 
-**96** open issues (32 labeled for beginners) across **55** active Swift projects.
+**95** open issues (32 labeled for beginners) across **54** active Swift projects.
 
 [Swift quickstart](../../languages/swift.md) · [RSS feed](https://radar.tanbirramim.com/feeds/swift.xml)
 
-> Updated automatically on **2026-12-25 20:28 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 22:54 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -33,7 +33,7 @@
 | [Feature request: Log timer sessions](https://github.com/Ebullioscopic/Atoll/issues/295) 💬 1 | [Ebullioscopic/Atoll](https://github.com/Ebullioscopic/Atoll) | 5.5k | 🟡 help wanted | 2026-11-28 | [📘 guide](https://github.com/Ebullioscopic/Atoll/blob/HEAD/CONTRIBUTING.md) |
 | [German Langugage missing](https://github.com/Ebullioscopic/Atoll/issues/126) 💬 2 | [Ebullioscopic/Atoll](https://github.com/Ebullioscopic/Atoll) | 5.5k | 🟡 help wanted | 2026-11-28 | [📘 guide](https://github.com/Ebullioscopic/Atoll/blob/HEAD/CONTRIBUTING.md) |
 | [Continuous dictation session (stay on, insert text after each pause)](https://github.com/TypeWhisper/typewhisper-mac/issues/2027) 💬 3 | [TypeWhisper/typewhisper-mac](https://github.com/TypeWhisper/typewhisper-mac) | 2k | 🟡 help wanted | 2026-11-27 | ✍️ CLA · [📘 guide](https://github.com/TypeWhisper/typewhisper-mac/blob/HEAD/CONTRIBUTING.md) |
-| [Would a version for iPadOS be feasible?](https://github.com/foqos-community/foqos/issues/287) 💬 11 | [foqos-community/foqos](https://github.com/foqos-community/foqos) | 996 | 🟡 help wanted | 2026-11-27 | [📘 guide](https://github.com/foqos-community/foqos/blob/HEAD/CONTRIBUTING.md) |
+| [Would a version for iPadOS be feasible?](https://github.com/foqos-community/foqos/issues/287) 💬 11 | [foqos-community/foqos](https://github.com/foqos-community/foqos) | 997 | 🟡 help wanted | 2026-11-27 | [📘 guide](https://github.com/foqos-community/foqos/blob/HEAD/CONTRIBUTING.md) |
 | [read: expose loaded-history boundary and support bounded historical loading](https://github.com/channprj/kmsg/issues/23) | [channprj/kmsg](https://github.com/channprj/kmsg) | 301 | 🟡 help wanted | 2026-11-27 |  |
 | [read: collapsed long-message previews have no truncation/completeness signal](https://github.com/channprj/kmsg/issues/22) | [channprj/kmsg](https://github.com/channprj/kmsg) | 301 | 🟡 help wanted | 2026-11-27 |  |
 | [\[SR-8797\] Misleading compiler errors](https://github.com/swiftlang/swift/issues/51305) 💬 8 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70.8k | 🟢 beginner | 2026-11-25 | [📘 guide](https://github.com/swiftlang/swift/blob/HEAD/CONTRIBUTING.md) |
@@ -84,8 +84,8 @@
 | [Feature Request: Resize Window with Ctrl + Mouse Scroll](https://github.com/pablopunk/SwiftShift/issues/98) 💬 4 | [pablopunk/SwiftShift](https://github.com/pablopunk/SwiftShift) | 688 | 🟡 help wanted | 2026-09-18 |  |
 | [bug: かな入力でテンキーの入力がひらがなに化けてしまう](https://github.com/azooKey/azooKey-Desktop/issues/262) 💬 15 | [azooKey/azooKey-Desktop](https://github.com/azooKey/azooKey-Desktop) | 1.1k | 🟢 beginner | 2026-09-16 |  |
 | [Drop ZIG as the default build programme](https://github.com/idawnlight/ShichiZip/issues/52) 💬 1 | [idawnlight/ShichiZip](https://github.com/idawnlight/ShichiZip) | 1k | 🟡 help wanted | 2026-09-16 |  |
-| [Transcoded playback](https://github.com/kepelet/flo/issues/47) 💬 6 | [kepelet/flo](https://github.com/kepelet/flo) | 297 | 🟡 help wanted | 2026-09-12 |  |
-| [Offline playlists downloads songs separate from its respective album](https://github.com/kepelet/flo/issues/61) 💬 1 | [kepelet/flo](https://github.com/kepelet/flo) | 297 | 🟡 help wanted | 2026-09-12 |  |
+| [Transcoded playback](https://github.com/kepelet/flo/issues/47) 💬 6 | [kepelet/flo](https://github.com/kepelet/flo) | 298 | 🟡 help wanted | 2026-09-12 |  |
+| [Offline playlists downloads songs separate from its respective album](https://github.com/kepelet/flo/issues/61) 💬 1 | [kepelet/flo](https://github.com/kepelet/flo) | 298 | 🟡 help wanted | 2026-09-12 |  |
 | [Adopt iOS 17 nightstand landscape mode](https://github.com/vinhnx/Clendar/issues/255) 💬 8 | [vinhnx/Clendar](https://github.com/vinhnx/Clendar) | 749 | 🟢 beginner | 2026-09-06 |  |
 | [Add support for Cygwin](https://github.com/swiftlang/swift-testing/issues/886) 💬 1 | [swiftlang/swift-testing](https://github.com/swiftlang/swift-testing) | 2.2k | 🟡 help wanted | 2026-09-03 | [📘 guide](https://github.com/swiftlang/swift-testing/blob/HEAD/CONTRIBUTING.md) |
 | [Add a Qoder CLI agent manifest](https://github.com/termio-sh/termio/issues/246) | [termio-sh/termio](https://github.com/termio-sh/termio) | 709 | 🟡 help wanted | 2026-08-27 | [📘 guide](https://github.com/termio-sh/termio/blob/HEAD/CONTRIBUTING.md) |
@@ -107,4 +107,3 @@
 | [colors are not the correct ones](https://github.com/sw33tLie/macshot/issues/105) 💬 63 | [sw33tLie/macshot](https://github.com/sw33tLie/macshot) | 4.7k | 🟡 help wanted | 2026-07-10 | [📘 guide](https://github.com/sw33tLie/macshot/blob/HEAD/CONTRIBUTING.md) |
 | [Feature Request: Focus space shortcut](https://github.com/ianyh/Amethyst/issues/911) 💬 10 | [ianyh/Amethyst](https://github.com/ianyh/Amethyst) | 16.4k | 🟢 beginner | 2026-07-08 |  |
 | ["Go to space X"](https://github.com/ianyh/Amethyst/issues/1318) 💬 4 | [ianyh/Amethyst](https://github.com/ianyh/Amethyst) | 16.4k | 🟡 help wanted | 2026-07-03 |  |
-| [Improved fog node visibility and transparency on the client](https://github.com/StanfordSpezi/SpeziLLM/issues/89) 💬 1 | [StanfordSpezi/SpeziLLM](https://github.com/StanfordSpezi/SpeziLLM) | 291 | 🟡 help wanted | 2026-06-28 |  |

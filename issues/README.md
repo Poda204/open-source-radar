@@ -1,6 +1,6 @@
 # Issue index
 
-**3925** open, unclaimed issues from **1431** active projects (1574 labeled for beginners). Updated 2026-12-25 20:28 UTC.
+**4940** open, unclaimed issues from **1795** active projects (2018 labeled for beginners). Updated 2026-12-25 22:54 UTC.
 
 Looking for a project rather than an issue? See the [projects directory](../projects/README.md).
 
@@ -8,20 +8,20 @@ Looking for a project rather than an issue? See the [projects directory](../proj
 
 | Language | Issues | Beginner | Projects |
 | --- | ---: | ---: | ---: |
-| [C++](by-language/cpp.md) | 377 | 146 | 124 |
-| [TypeScript](by-language/typescript.md) | 363 | 141 | 117 |
-| [Python](by-language/python.md) | 353 | 134 | 135 |
-| [Rust](by-language/rust.md) | 351 | 167 | 112 |
-| [Java](by-language/java.md) | 324 | 145 | 111 |
-| [Go](by-language/go.md) | 286 | 87 | 103 |
-| [C#](by-language/csharp.md) | 250 | 69 | 85 |
-| [JavaScript](by-language/javascript.md) | 241 | 111 | 79 |
-| [C](by-language/c.md) | 215 | 42 | 75 |
+| [Python](by-language/python.md) | 491 | 199 | 188 |
+| [TypeScript](by-language/typescript.md) | 482 | 179 | 160 |
+| [C++](by-language/cpp.md) | 479 | 194 | 162 |
+| [Rust](by-language/rust.md) | 473 | 239 | 157 |
+| [Java](by-language/java.md) | 427 | 183 | 161 |
+| [Go](by-language/go.md) | 411 | 130 | 146 |
+| [JavaScript](by-language/javascript.md) | 343 | 167 | 104 |
+| [C#](by-language/csharp.md) | 330 | 95 | 113 |
+| [C](by-language/c.md) | 320 | 88 | 113 |
+| [PHP](by-language/php.md) | 191 | 84 | 53 |
 | [Kotlin](by-language/kotlin.md) | 185 | 61 | 83 |
-| [PHP](by-language/php.md) | 172 | 72 | 52 |
-| [Dart](by-language/dart.md) | 106 | 51 | 36 |
+| [Dart](by-language/dart.md) | 107 | 51 | 37 |
 | [Shell](by-language/shell.md) | 99 | 45 | 54 |
-| [Swift](by-language/swift.md) | 96 | 32 | 55 |
+| [Swift](by-language/swift.md) | 95 | 32 | 54 |
 | [Ruby](by-language/ruby.md) | 83 | 52 | 27 |
 | [HTML](by-language/html.md) | 72 | 29 | 32 |
 | [Haskell](by-language/haskell.md) | 57 | 28 | 11 |
@@ -48,17 +48,17 @@ Looking for a project rather than an issue? See the [projects directory](../proj
 
 | Topic | Issues | Beginner | Projects |
 | --- | ---: | ---: | ---: |
-| [Mobile and desktop apps](by-topic/mobile.md) | 639 | 212 | 226 |
-| [Cloud, DevOps and infrastructure](by-topic/cloud-devops.md) | 575 | 265 | 178 |
-| [AI and machine learning](by-topic/ai-ml.md) | 456 | 171 | 180 |
-| [Developer tools](by-topic/devtools.md) | 397 | 168 | 155 |
-| [Web development](by-topic/web.md) | 303 | 88 | 110 |
-| [Data and databases](by-topic/data.md) | 285 | 157 | 95 |
-| [Security and privacy](by-topic/security.md) | 277 | 112 | 82 |
-| [Games and graphics](by-topic/games-graphics.md) | 219 | 122 | 61 |
-| [Systems and embedded](by-topic/systems.md) | 209 | 77 | 55 |
-| [Documentation and education](by-topic/docs-education.md) | 96 | 31 | 32 |
-| [Science and research](by-topic/science.md) | 95 | 48 | 29 |
-| [Finance and Web3](by-topic/finance-web3.md) | 61 | 40 | 18 |
-| [Accessibility](by-topic/accessibility.md) | 17 | 3 | 9 |
-| [Robotics](by-topic/robotics.md) | 12 | 7 | 9 |
+| [Cloud, DevOps and infrastructure](by-topic/cloud-devops.md) | 718 | 340 | 226 |
+| [Mobile and desktop apps](by-topic/mobile.md) | 711 | 238 | 265 |
+| [AI and machine learning](by-topic/ai-ml.md) | 624 | 248 | 235 |
+| [Developer tools](by-topic/devtools.md) | 483 | 190 | 192 |
+| [Web development](by-topic/web.md) | 347 | 105 | 136 |
+| [Data and databases](by-topic/data.md) | 329 | 181 | 106 |
+| [Security and privacy](by-topic/security.md) | 318 | 129 | 96 |
+| [Games and graphics](by-topic/games-graphics.md) | 289 | 160 | 84 |
+| [Systems and embedded](by-topic/systems.md) | 248 | 90 | 74 |
+| [Science and research](by-topic/science.md) | 150 | 78 | 45 |
+| [Documentation and education](by-topic/docs-education.md) | 113 | 41 | 38 |
+| [Finance and Web3](by-topic/finance-web3.md) | 72 | 50 | 26 |
+| [Robotics](by-topic/robotics.md) | 25 | 10 | 16 |
+| [Accessibility](by-topic/accessibility.md) | 21 | 5 | 12 |

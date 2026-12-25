@@ -1,10 +1,10 @@
 # Dart issues
 
-**106** open issues (51 labeled for beginners) across **36** active Dart projects.
+**107** open issues (51 labeled for beginners) across **37** active Dart projects.
 
 [Dart quickstart](../../languages/dart.md) · [RSS feed](https://radar.tanbirramim.com/feeds/dart.xml)
 
-> Updated automatically on **2026-12-25 20:28 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 22:54 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [\[Feature\]: spanish language](https://github.com/Regncreative/PulseDiagnostics/issues/106) 💬 1 | [Regncreative/PulseDiagnostics](https://github.com/Regncreative/PulseDiagnostics) | 944 | 🟡 help wanted | 2026-12-25 | 📄 AI policy · [📘 guide](https://github.com/Regncreative/PulseDiagnostics/blob/HEAD/CONTRIBUTING.md) |
 | [接单总表：想帮忙的从这里挑任务](https://github.com/hajisensai/Fushi/issues/5559) 💬 2 | [hajisensai/Fushi](https://github.com/hajisensai/Fushi) | 1.3k | 🟡 help wanted | 2026-12-24 | [📘 guide](https://github.com/hajisensai/Fushi/blob/HEAD/CONTRIBUTING.md) |
 | [connectiona failed](https://github.com/bia-pain-bache/BPB-VPN/issues/28) 💬 6 | [bia-pain-bache/BPB-VPN](https://github.com/bia-pain-bache/BPB-VPN) | 604 | 🟡 help wanted | 2026-12-24 |  |
 | [Improve test code coverage for lib/view_model/after_auth_view_models/event_view_models/edit_event_view_model.…](https://github.com/PalisadoesFoundation/talawa/issues/2916) 💬 9 | [PalisadoesFoundation/talawa](https://github.com/PalisadoesFoundation/talawa) | 485 | 🟢 beginner | 2026-12-24 | [📘 guide](https://github.com/PalisadoesFoundation/talawa/blob/HEAD/CONTRIBUTING.md) |
@@ -36,7 +37,7 @@
 | [Change message and flag icons on game page for clarity](https://github.com/lichess-org/mobile/issues/3484) 💬 7 | [lichess-org/mobile](https://github.com/lichess-org/mobile) | 2.7k | 🟢 beginner | 2026-12-16 | 🤖 disclose AI use · [📘 guide](https://github.com/lichess-org/mobile/blob/HEAD/CONTRIBUTING.md) |
 | [Add receipt and price tag icons](https://github.com/openfoodfacts/smooth-app/issues/5904) 💬 8 | [openfoodfacts/smooth-app](https://github.com/openfoodfacts/smooth-app) | 1.5k | 🟢 beginner | 2026-12-13 | [📘 guide](https://github.com/openfoodfacts/smooth-app/blob/HEAD/CONTRIBUTING.md) |
 | [Feature Request: iPad Support](https://github.com/gwitko/Conduit/issues/119) 💬 3 | [gwitko/Conduit](https://github.com/gwitko/Conduit) | 471 | 🟢 beginner | 2026-12-13 |  |
-| [Compose: support Amper projects (module.yaml) alongside Gradle](https://github.com/arxdeus/xcross/issues/266) | [arxdeus/xcross](https://github.com/arxdeus/xcross) | 291 | 🟢 beginner | 2026-12-12 |  |
+| [Compose: support Amper projects (module.yaml) alongside Gradle](https://github.com/arxdeus/xcross/issues/266) | [arxdeus/xcross](https://github.com/arxdeus/xcross) | 292 | 🟢 beginner | 2026-12-12 |  |
 | [\[native_toolchain_c\] Remove 'package:glob' as dependency or fix it](https://github.com/dart-lang/native/issues/3583) 💬 5 | [dart-lang/native](https://github.com/dart-lang/native) | 280 | 🟡 help wanted | 2026-12-12 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/dart-lang/native/blob/HEAD/CONTRIBUTING.md) |
 | [Implement a points system with gamification](https://github.com/openfoodfacts/smooth-app/issues/20) 💬 1 | [openfoodfacts/smooth-app](https://github.com/openfoodfacts/smooth-app) | 1.5k | 🟡 help wanted | 2026-12-11 | [📘 guide](https://github.com/openfoodfacts/smooth-app/blob/HEAD/CONTRIBUTING.md) |
 | [\[FR\] press Enter anywhere in the grid view to add a new row / shift + enter a new line](https://github.com/AppFlowy-IO/AppFlowy/issues/3074) 💬 3 | [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 80.9k | 🟡 help wanted | 2026-12-08 |  |
@@ -59,7 +60,7 @@
 | [Renderflex overflow on the inspector screen hover card](https://github.com/flutter/devtools/issues/5514) 💬 1 | [flutter/devtools](https://github.com/flutter/devtools) | 1.7k | 🟡 help wanted | 2026-11-19 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/flutter/devtools/blob/HEAD/CONTRIBUTING.md) |
 | [TreeTable sorting arrow buttons are not visible until clicked on](https://github.com/flutter/devtools/issues/4238) 💬 1 | [flutter/devtools](https://github.com/flutter/devtools) | 1.7k | 🟡 help wanted | 2026-11-19 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/flutter/devtools/blob/HEAD/CONTRIBUTING.md) |
 | [Add option to disable RSS graph or scale memory chart axis](https://github.com/flutter/devtools/issues/9625) 💬 1 | [flutter/devtools](https://github.com/flutter/devtools) | 1.7k | 🟡 help wanted | 2026-11-19 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/flutter/devtools/blob/HEAD/CONTRIBUTING.md) |
-| [It's possible to use xcross for signing shorebird?](https://github.com/arxdeus/xcross/issues/164) 💬 1 | [arxdeus/xcross](https://github.com/arxdeus/xcross) | 291 | 🟢 beginner | 2026-11-17 |  |
+| [It's possible to use xcross for signing shorebird?](https://github.com/arxdeus/xcross/issues/164) 💬 1 | [arxdeus/xcross](https://github.com/arxdeus/xcross) | 292 | 🟢 beginner | 2026-11-17 |  |
 | ["Paused in debugger" message not appearing after hot-restart](https://github.com/flutter/devtools/issues/7619) 💬 1 | [flutter/devtools](https://github.com/flutter/devtools) | 1.7k | 🟡 help wanted | 2026-11-16 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/flutter/devtools/blob/HEAD/CONTRIBUTING.md) |
 | [Quick search: semantic search](https://github.com/linagora/tmail-flutter/issues/2364) 💬 5 | [linagora/tmail-flutter](https://github.com/linagora/tmail-flutter) | 678 | 🟢 beginner | 2026-11-14 |  |
 | [\[FEAT\] Add transactions from incoming SMS](https://github.com/flow-mn/flow/issues/673) 💬 7 | [flow-mn/flow](https://github.com/flow-mn/flow) | 536 | 🟡 help wanted | 2026-11-14 | 📄 AI policy · [📘 guide](https://github.com/flow-mn/flow/blob/HEAD/CONTRIBUTING.md) |
@@ -69,7 +70,7 @@
 | [Product addition (tracker)](https://github.com/openfoodfacts/smooth-app/issues/1379) 💬 18 | [openfoodfacts/smooth-app](https://github.com/openfoodfacts/smooth-app) | 1.5k | 🟢 beginner | 2026-11-07 | [📘 guide](https://github.com/openfoodfacts/smooth-app/blob/HEAD/CONTRIBUTING.md) |
 | [添加课程信息时选择时间有点难操作](https://github.com/BenderBlog/traintime_pda/issues/219) 💬 6 | [BenderBlog/traintime_pda](https://github.com/BenderBlog/traintime_pda) | 366 | 🟡 help wanted | 2026-11-05 |  |
 | [App Crashes while Scrolling Broadcast Carousel](https://github.com/lichess-org/mobile/issues/1769) 💬 2 | [lichess-org/mobile](https://github.com/lichess-org/mobile) | 2.7k | 🟡 help wanted | 2026-11-02 | 🤖 disclose AI use · [📘 guide](https://github.com/lichess-org/mobile/blob/HEAD/CONTRIBUTING.md) |
-| [idea: 'React Native' support](https://github.com/arxdeus/xcross/issues/21) 💬 2 | [arxdeus/xcross](https://github.com/arxdeus/xcross) | 291 | 🟢 beginner | 2026-10-30 |  |
+| [idea: 'React Native' support](https://github.com/arxdeus/xcross/issues/21) 💬 2 | [arxdeus/xcross](https://github.com/arxdeus/xcross) | 292 | 🟢 beginner | 2026-10-30 |  |
 | [Add on-device search results integration](https://github.com/openfoodfacts/smooth-app/issues/2480) 💬 8 | [openfoodfacts/smooth-app](https://github.com/openfoodfacts/smooth-app) | 1.5k | 🟢 beginner | 2026-10-29 | [📘 guide](https://github.com/openfoodfacts/smooth-app/blob/HEAD/CONTRIBUTING.md) |
 | [It would be nice to use roughly the same revamped price layout to revamp Top Location, Top Products](https://github.com/openfoodfacts/smooth-app/issues/6842) 💬 2 | [openfoodfacts/smooth-app](https://github.com/openfoodfacts/smooth-app) | 1.5k | 🟢 beginner | 2026-10-29 | [📘 guide](https://github.com/openfoodfacts/smooth-app/blob/HEAD/CONTRIBUTING.md) |
 | [Use the default theme available by the themeData for tooltips instead of library's custom theme](https://github.com/imaNNeo/fl_chart/issues/1377) 💬 4 | [imaNNeo/fl_chart](https://github.com/imaNNeo/fl_chart) | 7.6k | 🟢 beginner | 2026-10-22 | [📘 guide](https://github.com/imaNNeo/fl_chart/blob/HEAD/CONTRIBUTING.md) |
