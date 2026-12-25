@@ -46,6 +46,8 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "scripts" / "config.toml"
 DATA_DIR = ROOT / "data"
 REPOS_PATH = DATA_DIR / "repos.json"
+# Discovery memory: when each project was last checked and last had listable issues.
+KNOWN_PATH = DATA_DIR / "known_repos.json"
 POLICY_PATH = DATA_DIR / "policies.json"
 ISSUES_PATH = DATA_DIR / "issues.json"
 SITE_DATA_PATH = ROOT / "site" / "data" / "issues.json"
@@ -168,14 +170,20 @@ class GitHub:
             return None
         return 60.0
 
-    def search_repositories(self, query: str, page: int) -> dict[str, Any]:
+    def _search(self, kind: str, query: str, page: int, sort: str) -> dict[str, Any]:
         # The search API allows 30 requests per minute for authenticated users.
         elapsed = time.time() - self.last_search
         if elapsed < 2.2:
             time.sleep(2.2 - elapsed)
         self.last_search = time.time()
-        params = urllib.parse.urlencode({"q": query, "sort": "stars", "order": "desc", "per_page": 100, "page": page})
-        return self._request("GET", f"{API}/search/repositories?{params}")
+        params = urllib.parse.urlencode({"q": query, "sort": sort, "order": "desc", "per_page": 100, "page": page})
+        return self._request("GET", f"{API}/search/{kind}?{params}")
+
+    def search_repositories(self, query: str, page: int, sort: str = "stars") -> dict[str, Any]:
+        return self._search("repositories", query, page, sort)
+
+    def search_issues(self, query: str, page: int) -> dict[str, Any]:
+        return self._search("issues", query, page, "created")
 
     def graphql(self, query: str) -> dict[str, Any]:
         payload = self._request("POST", f"{API}/graphql", {"query": query})
@@ -223,21 +231,282 @@ def discovery_queries(language: str, config: dict[str, Any], today: dt.date) -> 
     return [f"{base} good-first-issues:>=1", f"{base} help-wanted-issues:>=1"]
 
 
+STAR_BAND = re.compile(r"^(\d+)\.\.(\d+)$|^>=(\d+)$")
+# Entries in data/known_repos.json that saw no check and no listed issue for this long are dropped.
+KNOWN_FORGET_DAYS = 30
+
+
+def _setting_int(section: dict[str, Any], key: str, default: int) -> int:
+    value = section.get(key, default)
+    if isinstance(value, bool) or not isinstance(value, int) or value < 0:
+        raise SystemExit(f"config.toml: [discovery] {key} must be a whole number of 0 or more, got {value!r}")
+    return value
+
+
+def discovery_settings(config: dict[str, Any]) -> dict[str, Any]:
+    """Read the wider-discovery settings. Every one is optional, and a missing one switches its
+    feature off, so an older config keeps the plain top-by-stars discovery."""
+    section = config.get("discovery", {})
+    bands = section.get("star_bands", [])
+    labels = section.get("new_issue_labels", [])
+    if not isinstance(bands, list) or not all(isinstance(band, str) and STAR_BAND.match(band) for band in bands):
+        raise SystemExit(f'config.toml: [discovery] star_bands must look like ["200..499", ">=10000"], got {bands!r}')
+    if not isinstance(labels, list) or not all(isinstance(label, str) and label.strip() for label in labels):
+        raise SystemExit(f"config.toml: [discovery] new_issue_labels must be a list of label names, got {labels!r}")
+    if _setting_int(section, "reserve_percent", 0) > 100:
+        raise SystemExit("config.toml: [discovery] reserve_percent must be between 0 and 100")
+    return {
+        "floor_stars": _setting_int(section, "floor_stars", section.get("min_stars", 0)),
+        "star_bands": bands,
+        "band_pages": _setting_int(section, "band_pages", 1),
+        "new_issue_labels": labels,
+        "new_issue_days": _setting_int(section, "new_issue_days", 2),
+        "new_issue_pages": _setting_int(section, "new_issue_pages", 3),
+        "keep_days": _setting_int(section, "keep_days", 0),
+        "rest_days": _setting_int(section, "rest_days", 0),
+        "max_repos": _setting_int(section, "max_repos", 0),
+        "reserve_percent": _setting_int(section, "reserve_percent", 0),
+        "max_searches": _setting_int(section, "max_searches", 0),
+    }
+
+
+def run_slot(now: dt.datetime) -> int:
+    """A counter that moves on with every scheduled run (two a day), used to rotate star bands."""
+    return now.date().toordinal() * 2 + (1 if now.hour >= 12 else 0)
+
+
+def star_band_for_run(bands: list[str], now: dt.datetime) -> str | None:
+    return bands[run_slot(now) % len(bands)] if bands else None
+
+
+def band_queries(language: str, band: str, config: dict[str, Any], today: dt.date) -> list[str]:
+    """The usual discovery queries, limited to one star range instead of "the most stars"."""
+    stars = f"stars:>={config['discovery']['min_stars']}"
+    return [query.replace(stars, f"stars:{band}") for query in discovery_queries(language, config, today)]
+
+
+def new_issue_query(language: str, labels: list[str], days: int, today: dt.date) -> str:
+    """Recently opened, unassigned newcomer issues in one language. Projects show up here the day
+    they post a beginner issue, however few stars they have compared to the top of the language."""
+    since = today - dt.timedelta(days=days)
+    label_list = ",".join(gql_string(label) for label in labels)
+    return (
+        f"label:{label_list} is:issue is:open no:assignee archived:false "
+        f'created:>={since.isoformat()} language:"{language}"'
+    )
+
+
+def build_repo_check_query(repos: list[str]) -> str:
+    parts = []
+    for index, full_name in enumerate(repos):
+        owner, name = full_name.split("/", 1)
+        parts.append(
+            f"  r{index}: repository(owner: {gql_string(owner)}, name: {gql_string(name)}) {{\n"
+            "    nameWithOwner stargazerCount isArchived isFork isPrivate pushedAt primaryLanguage { name }\n  }"
+        )
+    return "query {\n" + "\n".join(parts) + "\n  rateLimit { cost remaining resetAt }\n}"
+
+
+def check_new_repos(
+    github: GitHub, found: dict[str, str], config: dict[str, Any], settings: dict[str, Any], today: dt.date
+) -> dict[str, dict[str, Any]]:
+    """Apply the repository filters (stars, recent push, not archived, not a fork) to projects found
+    through their issues, since issue search can't filter on those itself. `found` maps
+    owner/repo to the language it was searched under."""
+    pushed_since = today - dt.timedelta(days=config["discovery"]["pushed_within_days"])
+    names = sorted(found)
+    passed: dict[str, dict[str, Any]] = {}
+    for batch in chunked(names, 50):
+        try:
+            data = github.graphql(build_repo_check_query(batch)).get("data") or {}
+        except RuntimeError as error:
+            log(f"skipping {len(batch)} new-issue projects, repository check failed: {error}")
+            continue
+        for index, name in enumerate(batch):
+            repo = data.get(f"r{index}")
+            if not repo or repo.get("isArchived") or repo.get("isFork") or repo.get("isPrivate"):
+                continue
+            if repo["stargazerCount"] < settings["floor_stars"]:
+                continue
+            if not repo.get("pushedAt") or iso_to_datetime(repo["pushedAt"]).date() < pushed_since:
+                continue
+            primary = (repo.get("primaryLanguage") or {}).get("name")
+            language = primary if primary in config["languages"] else found[name]
+            passed[repo["nameWithOwner"]] = {"language": language, "stars": repo["stargazerCount"]}
+    return passed
+
+
+KNOWN_FIELDS = {"language": str, "stars": int, "checked": str, "listed": str, "pushed": str, "open": int}
+
+
+def load_known(path: Path) -> dict[str, Any]:
+    """Read data/known_repos.json. A broken file must not stop every later run (a failed run commits
+    nothing, so it would never heal), and the state rebuilds from repos.json and issues.json anyway."""
+    try:
+        known = read_json(path, {})
+    except (OSError, ValueError) as error:
+        log(f"ignoring unreadable {path.name}: {error}")
+        return {}
+    if not isinstance(known, dict):
+        log(f"ignoring {path.name}: expected an object, got {type(known).__name__}")
+        return {}
+    cleaned = {}
+    for name, entry in known.items():
+        if not isinstance(entry, dict) or name.count("/") != 1:
+            continue
+        cleaned[name] = {
+            key: value
+            for key, value in entry.items()
+            if key in KNOWN_FIELDS and isinstance(value, KNOWN_FIELDS[key]) and not isinstance(value, bool)
+        }
+    if len(cleaned) < len(known):
+        log(f"skipped {len(known) - len(cleaned)} malformed entries in {path.name}")
+    return cleaned
+
+
+def update_known(
+    known: dict[str, Any], previous_repos: dict[str, Any] | None, previous_issues: dict[str, Any] | None
+) -> dict[str, Any]:
+    """Record what the last fetch saw: every project it got an answer for gets a `checked` date, the
+    ones with listable issues also get a `listed` date. Skipped when the issue data predates the last
+    discovery, which means that fetch never finished."""
+    if not previous_repos or not previous_issues:
+        return known
+    discovered_at = previous_repos.get("discovered_at")
+    generated_at = previous_issues.get("generated_at")
+    if not discovered_at or not generated_at or iso_to_datetime(generated_at) < iso_to_datetime(discovered_at):
+        return known
+    day = generated_at[:10]
+    listed = previous_issues.get("repositories") or {}
+    tracked = previous_repos.get("repos") or {}
+    # fetch records which projects answered, under their current name (repos get renamed). Older
+    # files don't have it, so then every tracked project counts as checked.
+    fetched = previous_repos.get("fetched")
+    if not isinstance(fetched, dict):
+        fetched = {name: name for name in tracked}
+    for name, current in fetched.items():
+        info = tracked.get(name) or {}
+        entry = known.setdefault(current, {})
+        if current != name:
+            known.pop(name, None)
+        entry["language"] = info.get("language") or entry.get("language")
+        if isinstance(info.get("stars"), int):
+            entry["stars"] = info["stars"]
+        entry["checked"] = day
+        if current in listed:
+            entry["listed"] = day
+            entry["pushed"] = listed[current].get("pushed") or entry.get("pushed")
+            entry["stars"] = listed[current].get("stars", entry.get("stars"))
+            if isinstance(listed[current].get("open_count"), int):
+                entry["open"] = listed[current]["open_count"]
+    return known
+
+
+def forget_old(known: dict[str, Any], today: dt.date) -> dict[str, Any]:
+    cutoff = (today - dt.timedelta(days=KNOWN_FORGET_DAYS)).isoformat()
+    return {
+        name: entry
+        for name, entry in known.items()
+        if max(entry.get("checked") or "", entry.get("listed") or "") >= cutoff
+    }
+
+
+def _interleave(first: list[Any], second: list[Any]) -> list[Any]:
+    merged = []
+    for index in range(max(len(first), len(second))):
+        merged.extend(group[index] for group in (first, second) if index < len(group))
+    return merged
+
+
+def select_repos(
+    candidates: dict[str, dict[str, Any]],
+    known: dict[str, Any],
+    config: dict[str, Any],
+    settings: dict[str, Any],
+    today: dt.date,
+) -> tuple[dict[str, dict[str, Any]], dict[str, int]]:
+    """Choose which projects the fetch step checks, up to max_repos.
+
+    0. projects with a beginner issue opened in the last few days (most stars first)
+    1. projects that had listable issues within keep_days (so the list builds up between runs)
+    2. projects never checked before (most stars first)
+    3. projects whose last check found nothing, once they have rested for rest_days
+    Tiers 2 and 3 take turns and get at least reserve_percent of the cap, so a growing list can't
+    squeeze them out. Tier 3 goes longest-unchecked first, so whoever misses the cut this run is near
+    the front next run. Tier 1 goes by open issues, then stars: if the list outgrows its share, the
+    projects with the fewest issues sit out, and the totals stay steady from run to run."""
+    keep_since = (today - dt.timedelta(days=settings["keep_days"])).isoformat()
+    rest_since = (today - dt.timedelta(days=settings["rest_days"])).isoformat()
+    pushed_since = (today - dt.timedelta(days=config["discovery"]["pushed_within_days"])).isoformat()
+    pool = dict(candidates)
+    for name, entry in known.items():
+        if name in pool or is_excluded(name, config) or entry.get("language") not in config["languages"]:
+            continue
+        if (entry.get("listed") or "") >= keep_since and (entry.get("pushed") or "") >= pushed_since:
+            pool[name] = {"language": entry["language"], "stars": entry.get("stars") or 0, "source": "kept"}
+    tiers: list[list[tuple[str, int, str]]] = [[], [], [], []]
+    rested = 0
+    for name, info in pool.items():
+        entry = known.get(name) or {}
+        stars = -(info.get("stars") or 0)
+        checked = entry.get("checked") or ""
+        if info.get("source") == "new-issue":
+            tiers[0].append(("", stars, name))
+        elif (entry.get("listed") or "") >= keep_since:
+            tiers[1].append((-(entry.get("open") or 0), stars, name))
+        elif not checked:
+            tiers[2].append(("", stars, name))
+        elif checked >= rest_since:
+            rested += 1
+        else:
+            tiers[3].append((checked, stars, name))
+    for tier in tiers:
+        tier.sort()
+    head = [(0, *item) for item in tiers[0]] + [(1, *item) for item in tiers[1]]
+    tail = _interleave([(2, *item) for item in tiers[2]], [(3, *item) for item in tiers[3]])
+    cap = settings["max_repos"] or len(head) + len(tail)
+    reserve = min(len(tail), -(-cap * settings.get("reserve_percent", 0) // 100))
+    head = head[: cap - reserve]
+    chosen_items = head + tail[: cap - len(head)]
+    chosen = {name: pool[name] for *_, name in chosen_items}
+    counts = {"new-issue": 0, "listed": 0, "new": 0, "recheck": 0}
+    for tier, *_ in chosen_items:
+        counts[("new-issue", "listed", "new", "recheck")[tier]] += 1
+    counts["resting"] = rested
+    counts["over_cap"] = sum(len(tier) for tier in tiers) - len(chosen_items)
+    return chosen, counts
+
+
 def discover(github: GitHub, config: dict[str, Any]) -> dict[str, Any]:
-    today = now_utc().date()
+    now = now_utc()
+    today = now.date()
+    settings = discovery_settings(config)
     cap = config["discovery"]["repos_per_language"]
     pages = config["discovery"]["pages_per_query"]
+    searches = 0
+
+    def search(kind: str, query: str, page: int, **options: Any) -> list[dict[str, Any]] | None:
+        """One search request, or None once the max_searches budget for this run is spent."""
+        nonlocal searches
+        if settings["max_searches"] and searches >= settings["max_searches"]:
+            return None
+        searches += 1
+        if kind == "issues":
+            result = github.search_issues(query, page)
+        else:
+            result = github.search_repositories(query, page, **options)
+        # Search can answer with null or no items on secondary rate limits; treat it as an empty page.
+        return (result or {}).get("items") or []
+
     repos: dict[str, dict[str, Any]] = {}
     for language in config["languages"]:
         found: dict[str, dict[str, Any]] = {}
         for query in discovery_queries(language, config, today):
             for page in range(1, pages + 1):
-                result = github.search_repositories(query, page)
-                # Search can answer with null or no items on secondary rate limits; treat it as an empty page.
-                items = (result or {}).get("items") or []
-                for item in items:
+                items = search("repositories", query, page)
+                for item in items or []:
                     found.setdefault(item["full_name"], {"stars": item["stargazers_count"]})
-                if len(items) < 100:
+                if items is None or len(items) < 100:
                     break
         ranked = sorted(found.items(), key=lambda entry: entry[1]["stars"], reverse=True)[: cap * 2]
         for full_name, info in ranked:
@@ -245,16 +514,80 @@ def discover(github: GitHub, config: dict[str, Any]) -> dict[str, Any]:
                 continue
             repos.setdefault(full_name, {"language": language, "stars": info["stars"]})
         log(f"{language}: {len(ranked)} repositories")
+
+    # The two extra searches are optional: if one fails after its retries, keep what was found so far.
+    # One star range per run, most recently updated first, so each run looks past the usual top of the list.
+    band = star_band_for_run(settings["star_bands"], now)
+    if band:
+        band_found = 0
+        try:
+            for language in config["languages"]:
+                for query in band_queries(language, band, config, today):
+                    for page in range(1, settings["band_pages"] + 1):
+                        items = search("repositories", query, page, sort="updated")
+                        for item in items or []:
+                            if item["full_name"] not in repos and not is_excluded(item["full_name"], config):
+                                repos[item["full_name"]] = {
+                                    "language": language,
+                                    "stars": item["stargazers_count"],
+                                    "source": "band",
+                                }
+                                band_found += 1
+                        if items is None or len(items) < 100:
+                            break
+        except RuntimeError as error:
+            log(f"star band search stopped early: {error}")
+        log(f"star band {band}: {band_found} more repositories")
+
+    # Projects that opened a beginner issue in the last few days, whatever their place in the star ranking.
+    # The language order rotates per run, so a search budget that runs out doesn't always cut the same ones.
+    if settings["new_issue_labels"]:
+        found_by_issue: dict[str, str] = {}
+        languages = list(config["languages"])
+        offset = run_slot(now) % len(languages) if languages else 0
+        try:
+            for language in languages[offset:] + languages[:offset]:
+                query = new_issue_query(language, settings["new_issue_labels"], settings["new_issue_days"], today)
+                for page in range(1, settings["new_issue_pages"] + 1):
+                    items = search("issues", query, page)
+                    for item in items or []:
+                        name = item.get("repository_url", "").split("/repos/", 1)[-1]
+                        if name.count("/") == 1 and not is_excluded(name, config):
+                            found_by_issue.setdefault(name, language)
+                    if items is None or len(items) < 100:
+                        break
+        except RuntimeError as error:
+            log(f"new-issue search stopped early: {error}")
+        checked = check_new_repos(github, found_by_issue, config, settings, today)
+        for name, info in checked.items():
+            repos[name] = {**repos.get(name, info), "source": "new-issue"}
+        log(f"new issues: {len(found_by_issue)} projects found, {len(checked)} pass the repository filters")
+    if settings["max_searches"] and searches >= settings["max_searches"]:
+        log(f"search budget of {settings['max_searches']} requests used up; later searches were skipped")
+
+    if settings["keep_days"]:
+        known = update_known(load_known(KNOWN_PATH), read_json(REPOS_PATH, None), read_json(ISSUES_PATH, None))
+        known = forget_old(known, today)
+        repos, counts = select_repos(repos, known, config, settings, today)
+        write_json(KNOWN_PATH, known, compact=True)
+        log(
+            "selected {total} repositories: {new-issue} with new issues, {listed} listed recently, {new} new, "
+            "{recheck} re-checked; {resting} resting, {over_cap} over the max_repos cap".format(
+                total=len(repos), **counts
+            )
+        )
+
     if not repos:
-        # Every search came back empty (rate limit or API hiccup): keep the previous list instead of wiping it.
+        # Every search came back empty (rate limit or API hiccup), or everything found is resting:
+        # keep the previous list instead of wiping it.
         previous = read_json(REPOS_PATH, None)
         if previous:
             log("discovery found no repositories; keeping the existing data/repos.json")
             return previous
         raise SystemExit("discovery found no repositories and there is no data/repos.json to fall back on.")
-    payload = {"discovered_at": now_utc().isoformat(timespec="seconds"), "repos": repos}
+    payload = {"discovered_at": now.isoformat(timespec="seconds"), "repos": repos}
     write_json(REPOS_PATH, payload)
-    log(f"discovered {len(repos)} repositories")
+    log(f"discovered {len(repos)} repositories in {searches} searches")
     return payload
 
 
@@ -709,6 +1042,8 @@ def fetch(github: GitHub, config: dict[str, Any], *, force: bool = False) -> dic
     repositories: dict[str, Any] = {}
     issues: list[dict[str, Any]] = []
     names = sorted(name for name in tracked if not is_excluded(name, config))
+    # Which projects answered, and under which name; discovery reads it to know what was really checked.
+    fetched: dict[str, str] = {}
     core_started = time.perf_counter()
     core_api_seconds = 0.0
     for batch_index, batch in enumerate(chunked(names, 6)):
@@ -729,13 +1064,16 @@ def fetch(github: GitHub, config: dict[str, Any], *, force: bool = False) -> dic
         data = response.get("data") or {}
         for index, name in enumerate(batch):
             repo = data.get(f"r{index}")
+            if repo:
+                fetched[name] = repo["nameWithOwner"]
             if not repo or repo.get("isArchived"):
                 continue
             full_name = repo["nameWithOwner"]
             topics = [node["topic"]["name"] for node in repo["repositoryTopics"]["nodes"]]
             available = []
-            for issue in repo["issues"]["nodes"]:
-                if not issue_is_available(issue, updated_since, claimed_since):
+            # GraphQL answers with a null node for issues it can't return (hidden or deleted ones).
+            for issue in (repo.get("issues") or {}).get("nodes") or []:
+                if not issue or not issue_is_available(issue, updated_since, claimed_since):
                     continue
                 label_names = [label["name"] for label in issue["labels"]["nodes"]]
                 available.append(
@@ -812,6 +1150,7 @@ def fetch(github: GitHub, config: dict[str, Any], *, force: bool = False) -> dic
     if radar_stars is not None:
         payload["radar_stars"] = radar_stars
     write_json(POLICY_PATH, policies)
+    write_json(REPOS_PATH, {**repos_payload, "fetched": fetched})
     write_json(ISSUES_PATH, payload, compact=True)
     log(f"collected {len(issues)} issues from {len(repositories)} repositories")
     return payload
