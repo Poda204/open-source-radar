@@ -1,10 +1,10 @@
 # Vue issues
 
-**21** open issues (12 labeled for beginners) across **9** active Vue projects.
+**22** open issues (12 labeled for beginners) across **10** active Vue projects.
 
 [Vue quickstart](../../languages/vue.md) · [RSS feed](https://radar.tanbirramim.com/feeds/vue.xml)
 
-> Updated automatically on **2026-12-25 18:49 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 20:28 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -21,6 +21,7 @@
 | [\[功能建议\]NixOS适配](https://github.com/stark81/VutronMusic/issues/421) 💬 5 | [stark81/VutronMusic](https://github.com/stark81/VutronMusic) | 1.7k | 🟡 help wanted | 2026-10-25 |  |
 | [\[Enhancement\] Android TV Support](https://github.com/advplyr/audiobookshelf-app/issues/606) 💬 31 | [advplyr/audiobookshelf-app](https://github.com/advplyr/audiobookshelf-app) | 2.9k | 🟡 help wanted | 2026-10-23 |  |
 | [Forward Ticket to External Third Party / Supplier in Frappe Helpdesk](https://github.com/frappe/helpdesk/issues/3774) 💬 4 | [frappe/helpdesk](https://github.com/frappe/helpdesk) | 3.6k | 🟢 beginner | 2026-09-24 |  |
+| [上传大文件（比如100GB），由于部署服务主机磁盘容量小造成的上传失败](https://github.com/SkyDependence/tgDrive/issues/14) 💬 9 | [SkyDependence/tgDrive](https://github.com/SkyDependence/tgDrive) | 469 | 🟡 help wanted | 2026-09-23 |  |
 | [Command Line controls](https://github.com/tranxuanthang/lrcget/issues/61) 💬 6 | [tranxuanthang/lrcget](https://github.com/tranxuanthang/lrcget) | 3.5k | 🟡 help wanted | 2026-09-06 |  |
 | [Take a look at this issue if you come up with more features](https://github.com/zerotrac/leetcode_problem_rating/issues/15) 💬 9 | [zerotrac/leetcode_problem_rating](https://github.com/zerotrac/leetcode_problem_rating) | 711 | 🟢 beginner | 2026-08-16 |  |
 | [Cannot remove audio file, keeps UI in blocked state on error.](https://github.com/elk-zone/elk/issues/3626) | [elk-zone/elk](https://github.com/elk-zone/elk) | 6k | 🟡 help wanted | 2026-08-15 | 🔏 DCO · [📘 guide](https://github.com/elk-zone/elk/blob/HEAD/CONTRIBUTING.md) |

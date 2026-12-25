@@ -1,10 +1,10 @@
 # Jupyter Notebook issues
 
-**8** open issues (4 labeled for beginners) across **8** active Jupyter Notebook projects.
+**9** open issues (4 labeled for beginners) across **9** active Jupyter Notebook projects.
 
 [Jupyter Notebook quickstart](../../languages/jupyter.md) · [RSS feed](https://radar.tanbirramim.com/feeds/jupyter.xml)
 
-> Updated automatically on **2026-12-25 18:49 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 20:28 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -17,6 +17,7 @@
 | [Help wanted: photos of printed sheet music](https://github.com/liebharc/homr/issues/197) | [liebharc/homr](https://github.com/liebharc/homr) | 539 | 🟡 help wanted | 2026-10-25 | [📘 guide](https://github.com/liebharc/homr/blob/HEAD/CONTRIBUTING.md) |
 | [Make default deviation depend on baudrate](https://github.com/daniestevez/gr-satellites/issues/612) 💬 2 | [daniestevez/gr-satellites](https://github.com/daniestevez/gr-satellites) | 1k | 🟢 beginner | 2026-10-17 | [📘 guide](https://github.com/daniestevez/gr-satellites/blob/HEAD/CONTRIBUTING.md) |
 | [Query, Discussion & Bug Report](https://github.com/darkprinx/break-the-ice-with-python/issues/3) 💬 224 | [darkprinx/break-the-ice-with-python](https://github.com/darkprinx/break-the-ice-with-python) | 3.2k | 🟡 help wanted | 2026-09-09 | [📘 guide](https://github.com/darkprinx/break-the-ice-with-python/blob/HEAD/CONTRIBUTING.md) |
+| [Hybrid vertical coordinates](https://github.com/neuralgcm/dinosaur/issues/54) 💬 5 | [neuralgcm/dinosaur](https://github.com/neuralgcm/dinosaur) | 341 | 🟡 help wanted | 2026-09-04 | ✍️ CLA · [📘 guide](https://github.com/neuralgcm/dinosaur/blob/HEAD/CONTRIBUTING.md) |
 | [Output cells no longer collapse completely](https://github.com/jupyter/notebook/issues/7020) 💬 16 | [jupyter/notebook](https://github.com/jupyter/notebook) | 13.5k | 🟡 help wanted | 2026-09-01 | [📘 guide](https://github.com/jupyter/notebook/blob/HEAD/CONTRIBUTING.md) |
 | [More transparent error messages when calling effect functions on un-fitted estimators](https://github.com/py-why/EconML/issues/686) 💬 1 | [py-why/EconML](https://github.com/py-why/EconML) | 4.9k | 🟡 help wanted | 2026-08-18 |  |
 | [添加 colab 运行版本](https://github.com/walkinglabs/hands-on-modern-rl/issues/47) | [walkinglabs/hands-on-modern-rl](https://github.com/walkinglabs/hands-on-modern-rl) | 5.2k | 🟢 beginner | 2026-07-06 | ⚠️ AI restricted |

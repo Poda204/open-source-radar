@@ -1,10 +1,10 @@
 # Scala issues
 
-**34** open issues (16 labeled for beginners) across **18** active Scala projects.
+**38** open issues (20 labeled for beginners) across **20** active Scala projects.
 
 [Scala quickstart](../../languages/scala.md) · [RSS feed](https://radar.tanbirramim.com/feeds/scala.xml)
 
-> Updated automatically on **2026-12-25 18:49 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 20:28 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,11 +12,14 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [\[FEATURE\] Support http bearer token authentication](https://github.com/apache/kyuubi/issues/6590) 💬 1 | [apache/kyuubi](https://github.com/apache/kyuubi) | 2.4k | 🟢 beginner | 2026-12-25 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/apache/kyuubi/blob/HEAD/CONTRIBUTING.md) |
 | [RFE: required HTML5 attribute support on Fields](https://github.com/lift/framework/issues/1258) 💬 1 | [lift/framework](https://github.com/lift/framework) | 1.3k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/lift/framework/blob/HEAD/CONTRIBUTING.md) |
 | [Http: Make PredefinedFromEntityUnmarshallers bail-out after certain nr of bytes read-in](https://github.com/akka/akka-http/issues/143) 💬 10 | [akka/akka-http](https://github.com/akka/akka-http) | 1.4k | 🟡 help wanted | 2026-12-22 | ✍️ CLA · [📘 guide](https://github.com/akka/akka-http/blob/HEAD/CONTRIBUTING.md) |
 | [Retry-After delay-seconds parser throws NumberFormatException on overflow instead of returning ParseFailure](https://github.com/http4s/http4s/issues/7843) 💬 1 | [http4s/http4s](https://github.com/http4s/http4s) | 2.6k | 🟢 beginner | 2026-12-21 | [📘 guide](https://github.com/http4s/http4s/blob/HEAD/CONTRIBUTING.md) |
 | [Host header constructor and parser accept invalid port numbers (negative, &gt; 65535)](https://github.com/http4s/http4s/issues/7844) 💬 1 | [http4s/http4s](https://github.com/http4s/http4s) | 2.6k | 🟢 beginner | 2026-12-21 | [📘 guide](https://github.com/http4s/http4s/blob/HEAD/CONTRIBUTING.md) |
 | [Allow to specify a branch when filing for an issue](https://github.com/gitbucket/gitbucket/issues/1440) 💬 5 | [gitbucket/gitbucket](https://github.com/gitbucket/gitbucket) | 9.4k | 🟡 help wanted | 2026-12-20 | [📘 guide](https://github.com/gitbucket/gitbucket/blob/HEAD/.github/CONTRIBUTING.md) |
+| [\[GOOD FIRST ISSUE\] Examples gallery: add the seven integration samples (Tapir, Spring AI, jsoniter, typed pro…](https://github.com/llm4s/llm4s/issues/3615) 💬 1 | [llm4s/llm4s](https://github.com/llm4s/llm4s) | 301 | 🟢 beginner | 2026-12-12 | 🔏 DCO · [📘 guide](https://github.com/llm4s/llm4s/blob/HEAD/CONTRIBUTING.md) |
+| [\[GOOD FIRST ISSUE\] Examples gallery: add the nine RAG samples that have no entry in docs/examples/index.md](https://github.com/llm4s/llm4s/issues/3614) 💬 2 | [llm4s/llm4s](https://github.com/llm4s/llm4s) | 301 | 🟢 beginner | 2026-12-12 | 🔏 DCO · [📘 guide](https://github.com/llm4s/llm4s/blob/HEAD/CONTRIBUTING.md) |
 | [Recorder: Record WebSocket Upgrade requests as ws.connect](https://github.com/gatling/gatling/issues/3595) 💬 1 | [gatling/gatling](https://github.com/gatling/gatling) | 7k | 🟡 help wanted | 2026-12-06 | [📘 guide](https://github.com/gatling/gatling/blob/HEAD/CONTRIBUTING.md) |
 | [perf: let a partial aggregate skip aggregation when it computes AVG](https://github.com/apache/datafusion-comet/issues/7791) 💬 2 | [apache/datafusion-comet](https://github.com/apache/datafusion-comet) | 1.3k | 🟡 help wanted | 2026-12-02 | ✍️ CLA · [📘 guide](https://github.com/apache/datafusion-comet/blob/HEAD/CONTRIBUTING.md) |
 | [perf: measure whether exporting the output schema with every native batch matters outside microbenchmarks](https://github.com/apache/datafusion-comet/issues/7790) 💬 1 | [apache/datafusion-comet](https://github.com/apache/datafusion-comet) | 1.3k | 🟡 help wanted | 2026-12-01 | ✍️ CLA · [📘 guide](https://github.com/apache/datafusion-comet/blob/HEAD/CONTRIBUTING.md) |
@@ -29,6 +32,7 @@
 | [Fix scaladoc and javadoc references](https://github.com/akka/akka-http/issues/546) 💬 1 | [akka/akka-http](https://github.com/akka/akka-http) | 1.4k | 🟡 help wanted | 2026-11-09 | ✍️ CLA · [📘 guide](https://github.com/akka/akka-http/blob/HEAD/CONTRIBUTING.md) |
 | [Improve spray migration guide on marshallers](https://github.com/akka/akka-http/issues/520) | [akka/akka-http](https://github.com/akka/akka-http) | 1.4k | 🟡 help wanted | 2026-11-09 | ✍️ CLA · [📘 guide](https://github.com/akka/akka-http/blob/HEAD/CONTRIBUTING.md) |
 | [Fix/Add config section of deployment on kubernetes](https://github.com/apache/kyuubi/issues/5085) 💬 3 | [apache/kyuubi](https://github.com/apache/kyuubi) | 2.4k | 🟢 beginner | 2026-11-05 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/apache/kyuubi/blob/HEAD/CONTRIBUTING.md) |
+| [Payjoin Support](https://github.com/bitcoin-s/bitcoin-s/issues/1362) 💬 2 | [bitcoin-s/bitcoin-s](https://github.com/bitcoin-s/bitcoin-s) | 386 | 🟢 beginner | 2026-11-04 | [📘 guide](https://github.com/bitcoin-s/bitcoin-s/blob/HEAD/CONTRIBUTING.md) |
 | [chore: Improve cast MapType to String](https://github.com/apache/datafusion-comet/issues/4631) 💬 5 | [apache/datafusion-comet](https://github.com/apache/datafusion-comet) | 1.3k | 🟢 beginner | 2026-11-01 | ✍️ CLA · [📘 guide](https://github.com/apache/datafusion-comet/blob/HEAD/CONTRIBUTING.md) |
 | [\[4.x\] Atomic reference types should use new Java features, if possible](https://github.com/monix/monix/issues/1560) 💬 6 | [monix/monix](https://github.com/monix/monix) | 1.9k | 🟡 help wanted | 2026-10-11 | [📘 guide](https://github.com/monix/monix/blob/HEAD/CONTRIBUTING.md) |
 | [\[Improvement\] Update Spark Ranger plugin to 2.7.0](https://github.com/apache/kyuubi/issues/7234) 💬 2 | [apache/kyuubi](https://github.com/apache/kyuubi) | 2.4k | 🟢 beginner | 2026-09-29 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/apache/kyuubi/blob/HEAD/CONTRIBUTING.md) |

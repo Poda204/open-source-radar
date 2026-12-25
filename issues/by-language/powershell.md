@@ -1,10 +1,10 @@
 # PowerShell issues
 
-**18** open issues (11 labeled for beginners) across **6** active PowerShell projects.
+**26** open issues (13 labeled for beginners) across **10** active PowerShell projects.
 
 [PowerShell quickstart](../../languages/powershell.md) · [RSS feed](https://radar.tanbirramim.com/feeds/powershell.xml)
 
-> Updated automatically on **2026-12-25 18:49 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 20:28 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -14,6 +14,13 @@
 | --- | --- | ---: | --- | --- | --- |
 | [\[Work Item\] Add Script for Checking Time Zone Settings against a computer.](https://github.com/microsoft/CSS-Exchange/issues/1672) 💬 1 | [microsoft/CSS-Exchange](https://github.com/microsoft/CSS-Exchange) | 1.3k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/microsoft/CSS-Exchange/blob/HEAD/CONTRIBUTING.md) |
 | [\[Work Item\] VSSTester Script updates](https://github.com/microsoft/CSS-Exchange/issues/1961) 💬 1 | [microsoft/CSS-Exchange](https://github.com/microsoft/CSS-Exchange) | 1.3k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/microsoft/CSS-Exchange/blob/HEAD/CONTRIBUTING.md) |
+| [Add Bicep samples for Azure Policy rule docs](https://github.com/Azure/PSRule.Rules.Azure/issues/1724) 💬 1 | [Azure/PSRule.Rules.Azure](https://github.com/Azure/PSRule.Rules.Azure) | 452 | 🟢 beginner | 2026-12-25 | ✍️ CLA · [📘 guide](https://github.com/Azure/PSRule.Rules.Azure/blob/HEAD/CONTRIBUTING.md) |
+| [Test-SqlDscRSAccessible: Investigate a separate command for detailed site results](https://github.com/dsccommunity/SqlServerDsc/issues/2593) | [dsccommunity/SqlServerDsc](https://github.com/dsccommunity/SqlServerDsc) | 389 | 🟡 help wanted | 2026-12-22 | [📘 guide](https://github.com/dsccommunity/SqlServerDsc/blob/HEAD/CONTRIBUTING.md) |
+| [add "prepend" option to win_path](https://github.com/ansible-collections/ansible.windows/issues/661) 💬 2 | [ansible-collections/ansible.windows](https://github.com/ansible-collections/ansible.windows) | 301 | 🟢 beginner | 2026-12-22 |  |
+| ['Test-SqlDscDatabaseFullTextCatalog': New command proposal](https://github.com/dsccommunity/SqlServerDsc/issues/2548) | [dsccommunity/SqlServerDsc](https://github.com/dsccommunity/SqlServerDsc) | 389 | 🟡 help wanted | 2026-12-20 | [📘 guide](https://github.com/dsccommunity/SqlServerDsc/blob/HEAD/CONTRIBUTING.md) |
+| ['Test-SqlDscDatabaseFileGroup': New command proposal](https://github.com/dsccommunity/SqlServerDsc/issues/2547) | [dsccommunity/SqlServerDsc](https://github.com/dsccommunity/SqlServerDsc) | 389 | 🟡 help wanted | 2026-12-20 | [📘 guide](https://github.com/dsccommunity/SqlServerDsc/blob/HEAD/CONTRIBUTING.md) |
+| [New-SqlDscFileGroup: Support FILESTREAM filegroups during database creation](https://github.com/dsccommunity/SqlServerDsc/issues/2541) | [dsccommunity/SqlServerDsc](https://github.com/dsccommunity/SqlServerDsc) | 389 | 🟡 help wanted | 2026-12-20 | [📘 guide](https://github.com/dsccommunity/SqlServerDsc/blob/HEAD/CONTRIBUTING.md) |
+| [SqlServerDsc: Evaluate moving class-based DSC resource descriptions to standalone Markdown files](https://github.com/dsccommunity/SqlServerDsc/issues/2519) | [dsccommunity/SqlServerDsc](https://github.com/dsccommunity/SqlServerDsc) | 389 | 🟡 help wanted | 2026-12-12 | [📘 guide](https://github.com/dsccommunity/SqlServerDsc/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature\] - Block Flash activation in Office documents - Microsoft Secure Score](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/issues/278) 💬 2 | [SkipToTheEndpoint/OpenIntuneBaseline](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline) | 1.6k | 🟡 help wanted | 2026-12-09 |  |
 | [Entra section 7 policies can produce inaccurate results if two privileged users have the same name](https://github.com/cisagov/ScubaGear/issues/2541) 💬 3 | [cisagov/ScubaGear](https://github.com/cisagov/ScubaGear) | 2.9k | 🟢 beginner | 2026-12-03 | 🤖 disclose AI use · [📘 guide](https://github.com/cisagov/ScubaGear/blob/HEAD/CONTRIBUTING.md) |
 | [q-dir@12.85: download failed](https://github.com/ScoopInstaller/Extras/issues/19461) 💬 5 | [ScoopInstaller/Extras](https://github.com/ScoopInstaller/Extras) | 2.2k | 🟡 help wanted | 2026-11-23 |  |
@@ -24,6 +31,7 @@
 | [Proposal: Create a new Defender policy to disable PowerShell access to inboxes from non-administrative users](https://github.com/cisagov/ScubaGear/issues/1418) 💬 2 | [cisagov/ScubaGear](https://github.com/cisagov/ScubaGear) | 2.9k | 🟢 beginner | 2026-10-28 | 🤖 disclose AI use · [📘 guide](https://github.com/cisagov/ScubaGear/blob/HEAD/CONTRIBUTING.md) |
 | [Enhance UpdateCachedConditionalAccessPolicyByName functional test helper to make Entra tests more resilient](https://github.com/cisagov/ScubaGear/issues/2191) 💬 4 | [cisagov/ScubaGear](https://github.com/cisagov/ScubaGear) | 2.9k | 🟢 beginner | 2026-10-19 | 🤖 disclose AI use · [📘 guide](https://github.com/cisagov/ScubaGear/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature\] - Missing auditRuleInformation causes mismatch with monitoring tools](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/issues/236) 💬 2 | [SkipToTheEndpoint/OpenIntuneBaseline](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline) | 1.6k | 🟡 help wanted | 2026-10-07 |  |
+| [ascii-sector@0.7.2: download failed](https://github.com/ScoopInstaller/Games/issues/1816) 💬 1 | [ScoopInstaller/Games](https://github.com/ScoopInstaller/Games) | 374 | 🟡 help wanted | 2026-10-02 | [📘 guide](https://github.com/ScoopInstaller/Games/blob/HEAD/CONTRIBUTING.md) |
 | [ScubaGear progress bar shows incorrect product count](https://github.com/cisagov/ScubaGear/issues/1893) 💬 2 | [cisagov/ScubaGear](https://github.com/cisagov/ScubaGear) | 2.9k | 🟢 beginner | 2026-09-29 | 🤖 disclose AI use · [📘 guide](https://github.com/cisagov/ScubaGear/blob/HEAD/CONTRIBUTING.md) |
 | [Investigate Rego policy evaluation via WASM](https://github.com/cisagov/ScubaGear/issues/891) | [cisagov/ScubaGear](https://github.com/cisagov/ScubaGear) | 2.9k | 🟢 beginner | 2026-09-08 | 🤖 disclose AI use · [📘 guide](https://github.com/cisagov/ScubaGear/blob/HEAD/CONTRIBUTING.md) |
 | [Add 'MEP_MachineVariables' CRED technique](https://github.com/subat0mik/Misconfiguration-Manager/issues/25) 💬 1 | [subat0mik/Misconfiguration-Manager](https://github.com/subat0mik/Misconfiguration-Manager) | 1.2k | 🟢 beginner | 2026-08-28 | [📘 guide](https://github.com/subat0mik/Misconfiguration-Manager/blob/HEAD/CONTRIBUTING.md) |
