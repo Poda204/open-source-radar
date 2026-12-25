@@ -367,7 +367,7 @@ Thank you to everyone who has made the radar better:
 - [@laozhej](https://github.com/laozhej): Arabic glossary ([#934](https://github.com/TanbirRamim/open-source-radar/pull/934)), Serbian chapter 5 ([#935](https://github.com/TanbirRamim/open-source-radar/pull/935))
 - [@RaunakTiwari798](https://github.com/RaunakTiwari798): the Spanish FAQ answers on syncing a fork and squashing commits ([#950](https://github.com/TanbirRamim/open-source-radar/pull/950)); the Ukrainian translation of chapter 4 of the guide ([#955](https://github.com/TanbirRamim/open-source-radar/pull/955))
 - [@mahdi-taghi](https://github.com/mahdi-taghi): stale English chapter links caught anywhere in a translated chapter ([#951](https://github.com/TanbirRamim/open-source-radar/pull/951))
-- [@72umesh](https://github.com/72umesh): a small-project chip on issue cards ([#954](https://github.com/TanbirRamim/open-source-radar/pull/954))
+- [@72umesh](https://github.com/72umesh): a small-project chip on issue cards ([#954](https://github.com/TanbirRamim/open-source-radar/pull/954)); the first version of the contributor page ([#1031](https://github.com/TanbirRamim/open-source-radar/pull/1031))
 - [@irwanmaulana1607-crypto](https://github.com/irwanmaulana1607-crypto): the Ukrainian translation of chapter 5 of the guide ([#952](https://github.com/TanbirRamim/open-source-radar/pull/952))
 - [@shankarpranith](https://github.com/shankarpranith): tests for the Radar star count edge cases ([#970](https://github.com/TanbirRamim/open-source-radar/pull/970))
 - [@ConsistDust3838](https://github.com/ConsistDust3838): the storage module for the issue tracker ([#971](https://github.com/TanbirRamim/open-source-radar/pull/971))
