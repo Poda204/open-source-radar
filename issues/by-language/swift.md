@@ -1,10 +1,10 @@
 # Swift issues
 
-**87** open issues (33 labeled for beginners) across **48** active Swift projects.
+**86** open issues (34 labeled for beginners) across **49** active Swift projects.
 
 [Swift quickstart](../../languages/swift.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/swift.xml)
 
-> Updated automatically on **2026-12-24 22:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 13:06 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,12 +12,14 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Support documenting tuple return value elements individually](https://github.com/swiftlang/swift-docc/issues/1171) 💬 13 | [swiftlang/swift-docc](https://github.com/swiftlang/swift-docc) | 1.4k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/swiftlang/swift-docc/blob/HEAD/CONTRIBUTING.md) |
 | [🚀 功能建议：希望增加批量选择图片OCR功能](https://github.com/tisfeng/Easydict/issues/615) 💬 4 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.7k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
 | [🚀 Feature Request: Transcriptions for non-Latin script languages](https://github.com/tisfeng/Easydict/issues/458) 💬 7 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.7k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
 | [🚀 功能建议：增加对在线词典的支持（如MDX Server）](https://github.com/tisfeng/Easydict/issues/241) 💬 11 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.7k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
 | [\[BUG\] Smart Capitalization changes identifier case inside inline code](https://github.com/altic-dev/FluidVoice/issues/1568) 💬 1 | [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) | 13.8k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/altic-dev/FluidVoice/blob/HEAD/CONTRIBUTING.md) |
 | [Sleep Timer: Sleep after multiple chapters or a specific chapter](https://github.com/TortugaPower/BookPlayer/issues/300) 💬 5 | [TortugaPower/BookPlayer](https://github.com/TortugaPower/BookPlayer) | 2.3k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/TortugaPower/BookPlayer/blob/HEAD/CONTRIBUTING.md) |
 | [Include Unit Testing examples](https://github.com/swiftlang/swift-embedded-examples/issues/92) 💬 3 | [swiftlang/swift-embedded-examples](https://github.com/swiftlang/swift-embedded-examples) | 1k | 🟡 help wanted | 2026-12-12 |  |
+| [P12 Certificate Support](https://github.com/xtool-org/xtool/issues/120) 💬 2 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | 19.7k | 🟢 beginner | 2026-12-11 | 🤖 disclose AI use · [📘 guide](https://github.com/xtool-org/xtool/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature\] 为截图 OCR 增加关闭快门提示音的设置](https://github.com/cosZone/MoePeek/issues/135) 💬 1 | [cosZone/MoePeek](https://github.com/cosZone/MoePeek) | 899 | 🟢 beginner | 2026-12-11 |  |
 | [Extension "didn't start" when its manifest declares large content-script files](https://github.com/yetanotherbrowser/yab/issues/192) 💬 3 | [yetanotherbrowser/yab](https://github.com/yetanotherbrowser/yab) | 1k | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/yetanotherbrowser/yab/blob/HEAD/CONTRIBUTING.md) |
 | ['HTTPClientTransport' fails to build on Windows: '#if !os(Linux)' guards no longer match the 'EventSource' pl…](https://github.com/modelcontextprotocol/swift-sdk/issues/261) | [modelcontextprotocol/swift-sdk](https://github.com/modelcontextprotocol/swift-sdk) | 1.7k | 🟡 help wanted | 2026-12-09 | 🤖 disclose AI use · [📘 guide](https://github.com/modelcontextprotocol/swift-sdk/blob/HEAD/CONTRIBUTING.md) |
@@ -42,14 +44,11 @@
 | [Auto-distinguish agent workspaces: automatic color and name so parallel sessions are tellable at a glance](https://github.com/manaflow-ai/cmux/issues/15549) 💬 1 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-21 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
 | [Cloud sidebar: organization and at-a-glance metadata (owner, agent, model, status, color, hierarchy)](https://github.com/manaflow-ai/cmux/issues/15269) 💬 2 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-21 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
 | [CmuxSidebarGit: remote pwd test and first-trusted-directory clearing disagree](https://github.com/manaflow-ai/cmux/issues/14658) 💬 1 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-21 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
-| [Impossible to put same link in body and see also with different title](https://github.com/swiftlang/swift-docc/issues/480) 💬 5 | [swiftlang/swift-docc](https://github.com/swiftlang/swift-docc) | 1.4k | 🟢 beginner | 2026-11-20 | [📘 guide](https://github.com/swiftlang/swift-docc/blob/HEAD/CONTRIBUTING.md) |
-| [Write CDATA](https://github.com/tadija/AEXML/issues/101) 💬 6 | [tadija/AEXML](https://github.com/tadija/AEXML) | 1k | 🟡 help wanted | 2026-11-19 |  |
 | [Serial (UART?) input](https://github.com/swiftlang/swift-embedded-examples/issues/55) 💬 3 | [swiftlang/swift-embedded-examples](https://github.com/swiftlang/swift-embedded-examples) | 1k | 🟢 beginner | 2026-11-18 |  |
 | [Could not find module 'AEXML' for target 'x86_64-apple-ios-simulator'](https://github.com/tadija/AEXML/issues/188) 💬 2 | [tadija/AEXML](https://github.com/tadija/AEXML) | 1k | 🟡 help wanted | 2026-11-18 |  |
 | [AEXMLElement.value is empty string when running on Ubuntu](https://github.com/tadija/AEXML/issues/138) 💬 1 | [tadija/AEXML](https://github.com/tadija/AEXML) | 1k | 🟡 help wanted | 2026-11-18 |  |
-| [Support for DTDs?](https://github.com/tadija/AEXML/issues/168) 💬 5 | [tadija/AEXML](https://github.com/tadija/AEXML) | 1k | 🟡 help wanted | 2026-11-18 |  |
 | [Cold-launch first window opens in $HOME, ignoring working-directory config (later New Window actions work fin…](https://github.com/manaflow-ai/cmux/issues/14962) 💬 4 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-15 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
-| [Suggestion: display disk and size attributes with appropriate byte size units](https://github.com/openai/tart/issues/820) 💬 2 | [openai/tart](https://github.com/openai/tart) | 8.4k | 🟢 beginner | 2026-11-13 | [📘 guide](https://github.com/openai/tart/blob/HEAD/CONTRIBUTING.md) |
+| [Suggestion: display disk and size attributes with appropriate byte size units](https://github.com/openai/tart/issues/820) 💬 2 | [openai/tart](https://github.com/openai/tart) | 8.5k | 🟢 beginner | 2026-11-13 | [📘 guide](https://github.com/openai/tart/blob/HEAD/CONTRIBUTING.md) |
 | [🐝 Feature request: add a icon for unmaintained apps and/or move them to a seperate list](https://github.com/jaywcjlove/awesome-mac/issues/1584) 💬 4 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 121.7k | 🟡 help wanted | 2026-11-07 | 📄 AI policy · [📘 guide](https://github.com/jaywcjlove/awesome-mac/blob/HEAD/docs/CONTRIBUTING.md) |
 | [Feature request- how the player will look in the lockscreen](https://github.com/TortugaPower/BookPlayer/issues/864) 💬 7 | [TortugaPower/BookPlayer](https://github.com/TortugaPower/BookPlayer) | 2.3k | 🟢 beginner | 2026-11-06 | [📘 guide](https://github.com/TortugaPower/BookPlayer/blob/HEAD/CONTRIBUTING.md) |
 | [Workspaces and terminals have no creation time: the daemon never records one, so the sidebar cannot show an a…](https://github.com/manaflow-ai/cmux/issues/15855) 💬 2 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-04 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
@@ -78,7 +77,7 @@
 | [Ship SpeakType on Flathub](https://github.com/karansinghgit/speaktype/issues/163) | [karansinghgit/speaktype](https://github.com/karansinghgit/speaktype) | 613 | 🟡 help wanted | 2026-09-22 | [📘 guide](https://github.com/karansinghgit/speaktype/blob/HEAD/CONTRIBUTING.md) |
 | [FR: Add configurable Finder context menu actions and one-click compression](https://github.com/idawnlight/ShichiZip/issues/63) 💬 2 | [idawnlight/ShichiZip](https://github.com/idawnlight/ShichiZip) | 1k | 🟡 help wanted | 2026-09-20 |  |
 | [Add support for Raycast/Alfred](https://github.com/buresdv/Cork/issues/135) 💬 1 | [buresdv/Cork](https://github.com/buresdv/Cork) | 4.7k | 🟡 help wanted | 2026-09-19 | 📄 AI policy · [📘 guide](https://github.com/buresdv/Cork/blob/HEAD/CONTRIBUTING.md) |
-| [Feature Request: Resize Window with Ctrl + Mouse Scroll](https://github.com/pablopunk/SwiftShift/issues/98) 💬 4 | [pablopunk/SwiftShift](https://github.com/pablopunk/SwiftShift) | 686 | 🟡 help wanted | 2026-09-18 |  |
+| [Feature Request: Resize Window with Ctrl + Mouse Scroll](https://github.com/pablopunk/SwiftShift/issues/98) 💬 4 | [pablopunk/SwiftShift](https://github.com/pablopunk/SwiftShift) | 687 | 🟡 help wanted | 2026-09-18 |  |
 | [bug: かな入力でテンキーの入力がひらがなに化けてしまう](https://github.com/azooKey/azooKey-Desktop/issues/262) 💬 15 | [azooKey/azooKey-Desktop](https://github.com/azooKey/azooKey-Desktop) | 1.1k | 🟢 beginner | 2026-09-16 |  |
 | [Drop ZIG as the default build programme](https://github.com/idawnlight/ShichiZip/issues/52) 💬 1 | [idawnlight/ShichiZip](https://github.com/idawnlight/ShichiZip) | 1k | 🟡 help wanted | 2026-09-16 |  |
 | [Adopt iOS 17 nightstand landscape mode](https://github.com/vinhnx/Clendar/issues/255) 💬 8 | [vinhnx/Clendar](https://github.com/vinhnx/Clendar) | 749 | 🟢 beginner | 2026-09-06 |  |

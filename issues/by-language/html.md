@@ -1,10 +1,10 @@
 # HTML issues
 
-**68** open issues (25 labeled for beginners) across **26** active HTML projects.
+**67** open issues (25 labeled for beginners) across **26** active HTML projects.
 
 [HTML quickstart](../../languages/html-css.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/html.xml)
 
-> Updated automatically on **2026-12-24 22:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 13:06 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,12 +12,12 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [\[Initiative\]: Scale and performance testing guidance](https://github.com/cncf/toc/issues/2233) 💬 18 | [cncf/toc](https://github.com/cncf/toc) | 1.9k | 🟡 help wanted | 2026-12-25 | [📘 guide](https://github.com/cncf/toc/blob/HEAD/CONTRIBUTING.md) |
 | [examples.js: When formatting HTML source, the script truncates javascript in script tag](https://github.com/w3c/aria-practices/issues/1203) 💬 8 | [w3c/aria-practices](https://github.com/w3c/aria-practices) | 1.4k | 🟢 beginner | 2026-12-24 | [📘 guide](https://github.com/w3c/aria-practices/blob/HEAD/CONTRIBUTING.md) |
 | [Test the ChatGPT desktop install and report what you see](https://github.com/feimacode/open-design-agent-kit/issues/327) 💬 1 | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | 1.3k | 🟡 help wanted | 2026-12-24 | [📘 guide](https://github.com/feimacode/open-design-agent-kit/blob/HEAD/CONTRIBUTING.md) |
 | [NuGet plugin credential providers window is still visible](https://github.com/NuGet/Home/issues/8730) 💬 9 | [NuGet/Home](https://github.com/NuGet/Home) | 1.6k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/NuGet/Home/blob/HEAD/CONTRIBUTING.md) |
 | [Possible new ideas for challenges](https://github.com/OWASP/wrongsecrets/issues/37) 💬 15 | [OWASP/wrongsecrets](https://github.com/OWASP/wrongsecrets) | 1.5k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/OWASP/wrongsecrets/blob/HEAD/CONTRIBUTING.md) |
 | [\[Initiative\]: Cloud Native Business Continuity: whitepaper and best practices](https://github.com/cncf/toc/issues/1779) 💬 28 | [cncf/toc](https://github.com/cncf/toc) | 1.9k | 🟡 help wanted | 2026-12-21 | [📘 guide](https://github.com/cncf/toc/blob/HEAD/CONTRIBUTING.md) |
-| [\[Initiative\]: Scale and performance testing guidance](https://github.com/cncf/toc/issues/2233) 💬 17 | [cncf/toc](https://github.com/cncf/toc) | 1.9k | 🟡 help wanted | 2026-12-20 | [📘 guide](https://github.com/cncf/toc/blob/HEAD/CONTRIBUTING.md) |
 | [Test the Prompts to try section by section and report](https://github.com/feimacode/open-design-agent-kit/issues/326) | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | 1.3k | 🟡 help wanted | 2026-12-20 | [📘 guide](https://github.com/feimacode/open-design-agent-kit/blob/HEAD/CONTRIBUTING.md) |
 | [Add a test for the reason in the websocket close handshake](https://github.com/web-platform-tests/wpt/issues/2253) 💬 1 | [web-platform-tests/wpt](https://github.com/web-platform-tests/wpt) | 6.4k | 🟢 beginner | 2026-12-19 | [📘 guide](https://github.com/web-platform-tests/wpt/blob/HEAD/CONTRIBUTING.md) |
 | [\[Initiative\]: Cloud Native Observability Personas](https://github.com/cncf/toc/issues/2037) 💬 27 | [cncf/toc](https://github.com/cncf/toc) | 1.9k | 🟡 help wanted | 2026-12-17 | [📘 guide](https://github.com/cncf/toc/blob/HEAD/CONTRIBUTING.md) |
@@ -77,6 +77,5 @@
 | [Gateway API: implement session persistence + BackendLBPolicy \[experimental\]](https://github.com/projectcontour/contour/issues/6427) 💬 3 | [projectcontour/contour](https://github.com/projectcontour/contour) | 4k | 🟡 help wanted | 2026-07-21 | 🔏 DCO · [📘 guide](https://github.com/projectcontour/contour/blob/HEAD/CONTRIBUTING.md) |
 | [feat: use HyperFrames natively — skills for authoring + CLI for rendering](https://github.com/nexu-io/html-video/issues/82) 💬 4 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 5.1k | 🟡 help wanted | 2026-07-19 | ✍️ CLA · [📘 guide](https://github.com/nexu-io/html-video/blob/HEAD/CONTRIBUTING.md) |
 | [consider re-excluding oidc, gcp build tags from image build](https://github.com/projectcontour/contour/issues/5085) 💬 2 | [projectcontour/contour](https://github.com/projectcontour/contour) | 4k | 🟡 help wanted | 2026-07-19 | 🔏 DCO · [📘 guide](https://github.com/projectcontour/contour/blob/HEAD/CONTRIBUTING.md) |
-| [Contacting news orgs and publications](https://github.com/keepandroidopen/keepandroidopen.github.io/issues/25) 💬 4 | [keepandroidopen/keepandroidopen.github.io](https://github.com/keepandroidopen/keepandroidopen.github.io) | 513 | 🟡 help wanted | 2026-07-15 |  |
+| [Contacting news orgs and publications](https://github.com/keepandroidopen/keepandroidopen.github.io/issues/25) 💬 4 | [keepandroidopen/keepandroidopen.github.io](https://github.com/keepandroidopen/keepandroidopen.github.io) | 514 | 🟡 help wanted | 2026-07-15 |  |
 | [Translate content into Korean](https://github.com/HTTPArchive/almanac.httparchive.org/issues/926) 💬 14 | [HTTPArchive/almanac.httparchive.org](https://github.com/HTTPArchive/almanac.httparchive.org) | 698 | 🟢 beginner | 2026-07-05 | [📘 guide](https://github.com/HTTPArchive/almanac.httparchive.org/blob/HEAD/CONTRIBUTING.md) |
-| [solved](https://github.com/PKUFlyingPig/cs-self-learning/issues/423) 💬 2 | [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) | 77.2k | 🟡 help wanted | 2026-06-28 |  |

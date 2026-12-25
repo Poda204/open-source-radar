@@ -1,10 +1,10 @@
 # C issues
 
-**153** open issues (23 labeled for beginners) across **49** active C projects.
+**155** open issues (23 labeled for beginners) across **49** active C projects.
 
 [C quickstart](../../languages/c.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/c.xml)
 
-> Updated automatically on **2026-12-24 22:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 13:06 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,8 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [doc/API: should keygen "seed" / "dhkem-ikm" persist across repeated EVP_PKEY_generate() calls on the same con…](https://github.com/openssl/openssl/issues/34311) 💬 3 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-25 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
+| [Support for Android](https://github.com/microsoft/msquic/issues/4041) 💬 14 | [microsoft/msquic](https://github.com/microsoft/msquic) | 4.8k | 🟡 help wanted | 2026-12-25 | ✍️ CLA · [📘 guide](https://github.com/microsoft/msquic/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Add hot corners functionality to PowerToys](https://github.com/microsoft/PowerToys/issues/1305) 💬 64 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142.9k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md) |
 | [providers/legacy.so fails link stage on OpenBSD due to undefined reference to 'memset'](https://github.com/openssl/openssl/issues/32473) 💬 4 | [openssl/openssl](https://github.com/openssl/openssl) | 31.8k | 🟡 help wanted | 2026-12-22 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [network port usage app](https://github.com/microsoft/PowerToys/issues/23993) 💬 3 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142.9k | 🟡 help wanted | 2026-12-21 | [📘 guide](https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md) |

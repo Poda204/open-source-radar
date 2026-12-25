@@ -1,10 +1,10 @@
 # Julia issues
 
-**49** open issues (32 labeled for beginners) across **21** active Julia projects.
+**43** open issues (30 labeled for beginners) across **21** active Julia projects.
 
 [Julia quickstart](../../languages/julia.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/julia.xml)
 
-> Updated automatically on **2026-12-24 22:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 13:06 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,20 +12,14 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [Zygote.hessian_reverse for BatchNorm broken on julia v1.11](https://github.com/FluxML/Zygote.jl/issues/1531) 💬 2 | [FluxML/Zygote.jl](https://github.com/FluxML/Zygote.jl) | 1.6k | 🟡 help wanted | 2026-12-24 |  |
+| [remake(deepcopy(prob)) fails for alias-eliminated constant variables (var"N#0"(t) neither unknown nor paramet…](https://github.com/SciML/ModelingToolkit.jl/issues/5386) 💬 2 | [SciML/ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) | 1.7k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/SciML/ModelingToolkit.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Strip zygote frames from mutation error stack trace](https://github.com/FluxML/Zygote.jl/issues/1501) 💬 2 | [FluxML/Zygote.jl](https://github.com/FluxML/Zygote.jl) | 1.6k | 🟡 help wanted | 2026-12-25 |  |
+| [Add devdocs for important internal functions](https://github.com/FluxML/Zygote.jl/issues/1274) 💬 3 | [FluxML/Zygote.jl](https://github.com/FluxML/Zygote.jl) | 1.6k | 🟢 beginner | 2026-12-25 |  |
+| [Docs page for PolyStep.jl, a gradient-free optimizer with an OptimizationBase extension](https://github.com/SciML/Optimization.jl/issues/1448) 💬 1 | [SciML/Optimization.jl](https://github.com/SciML/Optimization.jl) | 854 | 🟢 beginner | 2026-12-25 |  |
 | [juliac --trim: Laplace transform execution fails on missing runtime dispatches (has_symwrapper, Base.isequal,…](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2223) 💬 3 | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.5k | 🟡 help wanted | 2026-12-23 |  |
 | [Provide interpolation function 'f(x, y)' for user-driven postprocessing of results](https://github.com/trixi-framework/Trixi.jl/issues/1291) 💬 5 | [trixi-framework/Trixi.jl](https://github.com/trixi-framework/Trixi.jl) | 744 | 🟢 beginner | 2026-12-23 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/trixi-framework/Trixi.jl/blob/HEAD/CONTRIBUTING.md) |
-| [Split SDE error estimates leave out 'f2' when a 'jac' is supplied](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5465) | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
-| [ImplicitEM uses an uncomputed Jacobian in its error estimate when Wfact_t is given](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5428) | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟡 help wanted | 2026-12-22 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
-| [Adaptive in-place 'ISSEM' and 'ISSEulerHeun' apply the wrong noise increment](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5414) | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
-| [Implicit SDE solvers throw for out-of-place diagonal and for matrix noise](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5415) | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟡 help wanted | 2026-12-22 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
-| [Implicit tau-leaping solvers fail with Newton-type nonlinear solvers](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5419) | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
-| [improvements for 'plotattr'](https://github.com/JuliaPlots/Plots.jl/issues/676) | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟢 beginner | 2026-12-20 |  |
-| [Use dimensionless 'Inf' sentinel in out-of-place 'NLNewton' singularity return](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5374) | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟢 beginner | 2026-12-20 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
-| [Check algebraic Jacobian singularity in in-place 'HybridExplicitImplicitCache' ('Tsit5DA')](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5375) | [SciML/OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) | 707 | 🟢 beginner | 2026-12-20 | [📘 guide](https://github.com/SciML/OrdinaryDiffEq.jl/blob/HEAD/CONTRIBUTING.md) |
-| [semilinear_form returns a zero coefficient for a quotient containing an element of an array-valued term](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2191) 💬 1 | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.5k | 🟡 help wanted | 2026-12-17 |  |
 | [Make CSE reapplication safe for replicated entries](https://github.com/JuliaSymbolics/SymbolicUtils.jl/issues/1238) 💬 1 | [JuliaSymbolics/SymbolicUtils.jl](https://github.com/JuliaSymbolics/SymbolicUtils.jl) | 566 | 🟡 help wanted | 2026-12-17 |  |
-| [Roadmap and ideas for Molly.jl development](https://github.com/JuliaMolSim/Molly.jl/issues/2) 💬 51 | [JuliaMolSim/Molly.jl](https://github.com/JuliaMolSim/Molly.jl) | 507 | 🟢 beginner | 2026-12-16 |  |
+| [Roadmap and ideas for Molly.jl development](https://github.com/JuliaMolSim/Molly.jl/issues/2) 💬 51 | [JuliaMolSim/Molly.jl](https://github.com/JuliaMolSim/Molly.jl) | 508 | 🟢 beginner | 2026-12-16 |  |
 | [Possible hard wall boundary condition for particle?](https://github.com/qojulia/QuantumOptics.jl/issues/380) 💬 5 | [qojulia/QuantumOptics.jl](https://github.com/qojulia/QuantumOptics.jl) | 627 | 🟢 beginner | 2026-12-15 |  |
 | [Add a 'BVHTree' field to 'GeoTable'](https://github.com/JuliaEarth/GeoStats.jl/issues/606) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 597 | 🟡 help wanted | 2026-12-15 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Implement '@formula' support in 'Kriging' model](https://github.com/JuliaEarth/GeoStats.jl/issues/573) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 597 | 🟡 help wanted | 2026-12-01 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |

@@ -1,10 +1,10 @@
 # PHP issues
 
-**129** open issues (58 labeled for beginners) across **40** active PHP projects.
+**130** open issues (58 labeled for beginners) across **40** active PHP projects.
 
 [PHP quickstart](../../languages/php.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/php.xml)
 
-> Updated automatically on **2026-12-24 22:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 13:06 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -13,6 +13,8 @@
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
 | [Missing translations for Burmese (my)](https://github.com/symfony/symfony/issues/51897) 💬 3 | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-24 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
+| [Docker: add a description-only Docker Hub sync trigger](https://github.com/ChurchCRM/CRM/issues/13839) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟡 help wanted | 2026-12-24 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
+| [Demo data: one active fundraiser with real bidding depth](https://github.com/ChurchCRM/CRM/issues/12106) 💬 2 | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟢 beginner | 2026-12-24 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
 | [Use i18next in the Family Editor and remove window.CRM.i18n](https://github.com/ChurchCRM/CRM/issues/12443) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟢 beginner | 2026-12-24 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
 | [Undefined array key "scheme" at /var/www/html/nextcloud/apps/news/lib/Vendor/FeedIo/Feed/Node.php#159](https://github.com/nextcloud/news/issues/3787) 💬 3 | [nextcloud/news](https://github.com/nextcloud/news) | 1k | 🟡 help wanted | 2026-12-23 | 🔏 DCO · [📘 guide](https://github.com/nextcloud/news/blob/HEAD/CONTRIBUTING.md) |
 | [Missing translations for Slovenian (sl)](https://github.com/symfony/symfony/issues/69751) | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
@@ -32,7 +34,6 @@
 | [Missing translations for Italian (it)](https://github.com/symfony/symfony/issues/69738) | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
 | [Missing translations for Hungarian (hu)](https://github.com/symfony/symfony/issues/69736) | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
 | [Missing translations for Greek (el)](https://github.com/symfony/symfony/issues/69734) | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
-| [Missing translations for German (de)](https://github.com/symfony/symfony/issues/69912) | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
 | [Missing translations for Galician (gl)](https://github.com/symfony/symfony/issues/64496) 💬 2 | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
 | [Missing translations for Finnish (fi)](https://github.com/symfony/symfony/issues/64494) 💬 5 | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
 | [Missing translations for Estonian (et)](https://github.com/symfony/symfony/issues/69733) | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
@@ -49,8 +50,8 @@
 | [Support NixOS](https://github.com/serveroshq/panel/issues/46) 💬 1 | [serveroshq/panel](https://github.com/serveroshq/panel) | 1.5k | 🟡 help wanted | 2026-12-18 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/serveroshq/panel/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Profile config creation is not made in a transaction](https://github.com/nextcloud/server/issues/35774) 💬 1 | [nextcloud/server](https://github.com/nextcloud/server) | 38k | 🟢 beginner | 2026-12-16 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
 | [\[Bug\]: Button to reset password not phrased well](https://github.com/nextcloud/server/issues/43632) 💬 2 | [nextcloud/server](https://github.com/nextcloud/server) | 38k | 🟢 beginner | 2026-12-16 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
-| [Scrolling Issue in Grader View](https://github.com/Submitty/Submitty/issues/13232) 💬 4 | [Submitty/Submitty](https://github.com/Submitty/Submitty) | 825 | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/Submitty/Submitty/blob/HEAD/CONTRIBUTING.md) |
-| [\[Feature:InstructorUI\] Improve error / success feedback on course creation](https://github.com/Submitty/Submitty/issues/13178) 💬 4 | [Submitty/Submitty](https://github.com/Submitty/Submitty) | 825 | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/Submitty/Submitty/blob/HEAD/CONTRIBUTING.md) |
+| [Scrolling Issue in Grader View](https://github.com/Submitty/Submitty/issues/13232) 💬 4 | [Submitty/Submitty](https://github.com/Submitty/Submitty) | 826 | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/Submitty/Submitty/blob/HEAD/CONTRIBUTING.md) |
+| [\[Feature:InstructorUI\] Improve error / success feedback on course creation](https://github.com/Submitty/Submitty/issues/13178) 💬 4 | [Submitty/Submitty](https://github.com/Submitty/Submitty) | 826 | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/Submitty/Submitty/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\]: database table column lengths mismatch in 'oc_files_trash' vs 'oc_filecache' causes deletion errors](https://github.com/nextcloud/server/issues/34983) 💬 3 | [nextcloud/server](https://github.com/nextcloud/server) | 38k | 🟢 beginner | 2026-12-15 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
 | [\[Bug\]: NC28: "SSL CA bundle not found" in the logs, calendar subscriptions not updated](https://github.com/nextcloud/server/issues/43276) 💬 3 | [nextcloud/server](https://github.com/nextcloud/server) | 38k | 🟢 beginner | 2026-12-15 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
 | [\[Feature\] Read articles from E-Reader Browser (Kindle)](https://github.com/FreshRSS/FreshRSS/issues/8198) 💬 13 | [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) | 16.9k | 🟡 help wanted | 2026-12-15 | [📘 guide](https://github.com/FreshRSS/FreshRSS/blob/HEAD/CONTRIBUTING.md) |
@@ -128,7 +129,7 @@
 | [Image Credits custom post meta not distributed](https://github.com/10up/distributor/issues/955) 💬 4 | [10up/distributor](https://github.com/10up/distributor) | 719 | 🟡 help wanted | 2026-08-18 | [📘 guide](https://github.com/10up/distributor/blob/HEAD/CONTRIBUTING.md) |
 | [Thrive editor compatibility issue: Pages and Post Distribute But Do Not Update](https://github.com/10up/distributor/issues/791) 💬 10 | [10up/distributor](https://github.com/10up/distributor) | 719 | 🟡 help wanted | 2026-08-18 | [📘 guide](https://github.com/10up/distributor/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature Request/Bug\] reordering feeds within a category](https://github.com/FreshRSS/FreshRSS/issues/3527) 💬 5 | [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) | 16.9k | 🟢 beginner | 2026-08-14 | [📘 guide](https://github.com/FreshRSS/FreshRSS/blob/HEAD/CONTRIBUTING.md) |
-| [Setup Onboarding Login-Flow (for Enforce 2FA)](https://github.com/WordPress/two-factor/issues/813) 💬 3 | [WordPress/two-factor](https://github.com/WordPress/two-factor) | 832 | 🟡 help wanted | 2026-08-10 | 🤖 disclose AI use |
+| [Setup Onboarding Login-Flow (for Enforce 2FA)](https://github.com/WordPress/two-factor/issues/813) 💬 3 | [WordPress/two-factor](https://github.com/WordPress/two-factor) | 831 | 🟡 help wanted | 2026-08-10 | 🤖 disclose AI use |
 | [docker UID/GID environment settings?](https://github.com/FreshRSS/FreshRSS/issues/2400) 💬 6 | [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) | 16.9k | 🟡 help wanted | 2026-08-09 | [📘 guide](https://github.com/FreshRSS/FreshRSS/blob/HEAD/CONTRIBUTING.md) |
 | [Scaled instances and the deletion problem](https://github.com/HaschekSolutions/pictshare/issues/80) 💬 8 | [HaschekSolutions/pictshare](https://github.com/HaschekSolutions/pictshare) | 954 | 🟡 help wanted | 2026-08-09 |  |
 | [Email address InlineEdit not working (Contact, Account, ...) in SuiteCRM 7.x](https://github.com/SuiteCRM/SuiteCRM/issues/9762) 💬 10 | [SuiteCRM/SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) | 5.9k | 🟡 help wanted | 2026-08-04 | ✍️ CLA · [📘 guide](https://github.com/SuiteCRM/SuiteCRM/blob/HEAD/.github/CONTRIBUTING.md) |

@@ -1,10 +1,10 @@
 # Dart issues
 
-**74** open issues (20 labeled for beginners) across **30** active Dart projects.
+**73** open issues (19 labeled for beginners) across **29** active Dart projects.
 
 [Dart quickstart](../../languages/dart.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/dart.xml)
 
-> Updated automatically on **2026-12-24 22:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 13:06 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -13,7 +13,7 @@
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
 | [接单总表：想帮忙的从这里挑任务](https://github.com/hajisensai/Fushi/issues/5559) 💬 2 | [hajisensai/Fushi](https://github.com/hajisensai/Fushi) | 1.3k | 🟡 help wanted | 2026-12-24 | [📘 guide](https://github.com/hajisensai/Fushi/blob/HEAD/CONTRIBUTING.md) |
-| [connectiona failed](https://github.com/bia-pain-bache/BPB-VPN/issues/28) 💬 6 | [bia-pain-bache/BPB-VPN](https://github.com/bia-pain-bache/BPB-VPN) | 601 | 🟡 help wanted | 2026-12-24 |  |
+| [connectiona failed](https://github.com/bia-pain-bache/BPB-VPN/issues/28) 💬 6 | [bia-pain-bache/BPB-VPN](https://github.com/bia-pain-bache/BPB-VPN) | 603 | 🟡 help wanted | 2026-12-24 |  |
 | [桌面微件裁剪幅度过大](https://github.com/Notsfsssf/pixez-flutter/issues/1455) | [Notsfsssf/pixez-flutter](https://github.com/Notsfsssf/pixez-flutter) | 13.8k | 🟡 help wanted | 2026-12-23 |  |
 | [\[Feature\] 希望能够增加低性能模式](https://github.com/hajisensai/Fushi/issues/4030) 💬 1 | [hajisensai/Fushi](https://github.com/hajisensai/Fushi) | 1.3k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/hajisensai/Fushi/blob/HEAD/CONTRIBUTING.md) |
 | [\[接单\] 一起看：多人同步播放，各用各的字幕和词典](https://github.com/hajisensai/Fushi/issues/5554) 💬 2 | [hajisensai/Fushi](https://github.com/hajisensai/Fushi) | 1.3k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/hajisensai/Fushi/blob/HEAD/CONTRIBUTING.md) |
@@ -29,7 +29,7 @@
 | [\[接单\] 复习库存储层收进 Rust（先交方案，等在途 PR 合完再动）](https://github.com/hajisensai/Fushi/issues/5571) 💬 4 | [hajisensai/Fushi](https://github.com/hajisensai/Fushi) | 1.3k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/hajisensai/Fushi/blob/HEAD/CONTRIBUTING.md) |
 | [\[接单\] 拆分偏好仓库 preferences_repository.dart（9669 行）](https://github.com/hajisensai/Fushi/issues/5573) 💬 4 | [hajisensai/Fushi](https://github.com/hajisensai/Fushi) | 1.3k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/hajisensai/Fushi/blob/HEAD/CONTRIBUTING.md) |
 | [\[接单\] 服务端音乐库：NAS 能单独当音乐主机](https://github.com/hajisensai/Fushi/issues/5551) 💬 2 | [hajisensai/Fushi](https://github.com/hajisensai/Fushi) | 1.3k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/hajisensai/Fushi/blob/HEAD/CONTRIBUTING.md) |
-| [مشکل نصب](https://github.com/bia-pain-bache/BPB-VPN/issues/2) 💬 9 | [bia-pain-bache/BPB-VPN](https://github.com/bia-pain-bache/BPB-VPN) | 601 | 🟡 help wanted | 2026-12-22 |  |
+| [مشکل نصب](https://github.com/bia-pain-bache/BPB-VPN/issues/2) 💬 9 | [bia-pain-bache/BPB-VPN](https://github.com/bia-pain-bache/BPB-VPN) | 603 | 🟡 help wanted | 2026-12-22 |  |
 | [Algorithmic Playlist Creation ("Sonic Analysis" / AudioMuse)](https://github.com/finamp-app/finamp/issues/1268) 💬 13 | [finamp-app/finamp](https://github.com/finamp-app/finamp) | 4.7k | 🟡 help wanted | 2026-12-19 | [📘 guide](https://github.com/finamp-app/finamp/blob/HEAD/CONTRIBUTING.md) |
 | [Change message and flag icons on game page for clarity](https://github.com/lichess-org/mobile/issues/3484) 💬 7 | [lichess-org/mobile](https://github.com/lichess-org/mobile) | 2.7k | 🟢 beginner | 2026-12-16 | 🤖 disclose AI use · [📘 guide](https://github.com/lichess-org/mobile/blob/HEAD/CONTRIBUTING.md) |
 | [Add receipt and price tag icons](https://github.com/openfoodfacts/smooth-app/issues/5904) 💬 8 | [openfoodfacts/smooth-app](https://github.com/openfoodfacts/smooth-app) | 1.5k | 🟢 beginner | 2026-12-13 | [📘 guide](https://github.com/openfoodfacts/smooth-app/blob/HEAD/CONTRIBUTING.md) |
@@ -41,9 +41,9 @@
 | [RadarChart Supporting ability and color filling](https://github.com/imaNNeo/fl_chart/issues/1476) 💬 1 | [imaNNeo/fl_chart](https://github.com/imaNNeo/fl_chart) | 7.6k | 🟢 beginner | 2026-12-02 | [📘 guide](https://github.com/imaNNeo/fl_chart/blob/HEAD/CONTRIBUTING.md) |
 | [Clear widget rebuild stats table when "Track widget rebuild counts" is turned off](https://github.com/flutter/devtools/issues/4886) 💬 5 | [flutter/devtools](https://github.com/flutter/devtools) | 1.7k | 🟡 help wanted | 2026-11-30 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/flutter/devtools/blob/HEAD/CONTRIBUTING.md) |
 | [Check for disk space before adding a download item](https://github.com/BrisklyDev/brisk/issues/10) 💬 1 | [BrisklyDev/brisk](https://github.com/BrisklyDev/brisk) | 1.8k | 🟢 beginner | 2026-11-28 |  |
-| [Merge app filter and sort options into one](https://github.com/ImranR98/Obtainium/issues/2355) 💬 1 | [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium) | 23k | 🟢 beginner | 2026-11-27 | 📄 AI policy · [📘 guide](https://github.com/ImranR98/Obtainium/blob/HEAD/docs/CONTRIBUTING.md) |
+| [Merge app filter and sort options into one](https://github.com/ImranR98/Obtainium/issues/2355) 💬 1 | [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium) | 23.1k | 🟢 beginner | 2026-11-27 | 📄 AI policy · [📘 guide](https://github.com/ImranR98/Obtainium/blob/HEAD/docs/CONTRIBUTING.md) |
 | [Add keyboard shortcut overlay to DevTools](https://github.com/flutter/devtools/issues/1608) 💬 7 | [flutter/devtools](https://github.com/flutter/devtools) | 1.7k | 🟢 beginner | 2026-11-25 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/flutter/devtools/blob/HEAD/CONTRIBUTING.md) |
-| [اتصال](https://github.com/bia-pain-bache/BPB-VPN/issues/3) 💬 5 | [bia-pain-bache/BPB-VPN](https://github.com/bia-pain-bache/BPB-VPN) | 601 | 🟡 help wanted | 2026-11-25 |  |
+| [اتصال](https://github.com/bia-pain-bache/BPB-VPN/issues/3) 💬 5 | [bia-pain-bache/BPB-VPN](https://github.com/bia-pain-bache/BPB-VPN) | 603 | 🟡 help wanted | 2026-11-25 |  |
 | [\[FEAT\] - Online synchronization](https://github.com/flow-mn/flow/issues/93) 💬 5 | [flow-mn/flow](https://github.com/flow-mn/flow) | 536 | 🟡 help wanted | 2026-11-21 | 📄 AI policy · [📘 guide](https://github.com/flow-mn/flow/blob/HEAD/CONTRIBUTING.md) |
 | [Modified Bloomee build published on Google Play as BitChord with ads (no source code offered)](https://github.com/HemantKArya/BloomeeTunes/issues/499) 💬 3 | [HemantKArya/BloomeeTunes](https://github.com/HemantKArya/BloomeeTunes) | 2.4k | 🟡 help wanted | 2026-11-19 | [📘 guide](https://github.com/HemantKArya/BloomeeTunes/blob/HEAD/CONTRIBUTING.md) |
 | [Renderflex overflow on the inspector screen hover card](https://github.com/flutter/devtools/issues/5514) 💬 1 | [flutter/devtools](https://github.com/flutter/devtools) | 1.7k | 🟡 help wanted | 2026-11-19 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/flutter/devtools/blob/HEAD/CONTRIBUTING.md) |
@@ -73,16 +73,15 @@
 | [Inconsistency between variable hovercard and variable inspection in the sidebar](https://github.com/flutter/devtools/issues/5378) | [flutter/devtools](https://github.com/flutter/devtools) | 1.7k | 🟡 help wanted | 2026-10-15 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/flutter/devtools/blob/HEAD/CONTRIBUTING.md) |
 | [File selection text field does not feel like a fully featured text input](https://github.com/flutter/devtools/issues/5337) | [flutter/devtools](https://github.com/flutter/devtools) | 1.7k | 🟡 help wanted | 2026-10-15 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/flutter/devtools/blob/HEAD/CONTRIBUTING.md) |
 | [Clean up feature controllers in Performance page](https://github.com/flutter/devtools/issues/5100) | [flutter/devtools](https://github.com/flutter/devtools) | 1.7k | 🟡 help wanted | 2026-10-15 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/flutter/devtools/blob/HEAD/CONTRIBUTING.md) |
-| [Port to KaiOS](https://github.com/localsend/localsend/issues/1511) 💬 4 | [localsend/localsend](https://github.com/localsend/localsend) | 106.1k | 🟡 help wanted | 2026-10-10 | [📘 guide](https://github.com/localsend/localsend/blob/HEAD/CONTRIBUTING.md) |
+| [Port to KaiOS](https://github.com/localsend/localsend/issues/1511) 💬 4 | [localsend/localsend](https://github.com/localsend/localsend) | 106.2k | 🟡 help wanted | 2026-10-10 | [📘 guide](https://github.com/localsend/localsend/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature Request\] implement a flickering method to introduce grayscale](https://github.com/fossasia/badgemagic-app/issues/1671) 💬 5 | [fossasia/badgemagic-app](https://github.com/fossasia/badgemagic-app) | 2k | 🟡 help wanted | 2026-10-08 |  |
 | [Create a utility that can convert SystemVerilog modules into ROHD](https://github.com/intel/rohd/issues/100) 💬 2 | [intel/rohd](https://github.com/intel/rohd) | 500 | 🟡 help wanted | 2026-09-29 | [📘 guide](https://github.com/intel/rohd/blob/HEAD/CONTRIBUTING.md) |
-| [Submit OpenNutriTracker to the F-Droid repository](https://github.com/simonoppowa/OpenNutriTracker/issues/575) 💬 4 | [simonoppowa/OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) | 3.3k | 🟢 beginner | 2026-09-27 | [📘 guide](https://github.com/simonoppowa/OpenNutriTracker/blob/HEAD/CONTRIBUTING.md) |
 | [Add more languages](https://github.com/ferraridamiano/ConverterNOW/issues/2) 💬 10 | [ferraridamiano/ConverterNOW](https://github.com/ferraridamiano/ConverterNOW) | 646 | 🟡 help wanted | 2026-09-16 | [📘 guide](https://github.com/ferraridamiano/ConverterNOW/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature Request\] Support range versions](https://github.com/btwld/fvm/issues/751) 💬 1 | [btwld/fvm](https://github.com/btwld/fvm) | 5.5k | 🟡 help wanted | 2026-09-08 |  |
 | [Migration guide Firebase to Serverpod](https://github.com/serverpod/serverpod/issues/3337) 💬 8 | [serverpod/serverpod](https://github.com/serverpod/serverpod) | 3.3k | 🟢 beginner | 2026-09-07 | [📘 guide](https://github.com/serverpod/serverpod/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\] When drag and dropping contact to Bcc, the field isn't highlighted](https://github.com/linagora/tmail-flutter/issues/3074) 💬 1 | [linagora/tmail-flutter](https://github.com/linagora/tmail-flutter) | 678 | 🟢 beginner | 2026-08-29 |  |
 | [\[Feature\] New icons set](https://github.com/RIP-Comm/sossoldi/issues/535) 💬 1 | [RIP-Comm/sossoldi](https://github.com/RIP-Comm/sossoldi) | 1.4k | 🟢 beginner | 2026-08-27 |  |
 | [Joplin integration](https://github.com/LinwoodDev/Butterfly/issues/253) 💬 3 | [LinwoodDev/Butterfly](https://github.com/LinwoodDev/Butterfly) | 2.2k | 🟢 beginner | 2026-08-23 | [📘 guide](https://github.com/LinwoodDev/Butterfly/blob/HEAD/CONTRIBUTING.md) |
-| [Refresh button for manage application page](https://github.com/ubuntu/app-center/issues/2027) | [ubuntu/app-center](https://github.com/ubuntu/app-center) | 951 | 🟢 beginner | 2026-08-17 | ✍️ CLA · [📘 guide](https://github.com/ubuntu/app-center/blob/HEAD/CONTRIBUTING.md) |
-| [iOS版本播放界面侧滑返回](https://github.com/Predidit/Kazumi/issues/2427) | [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | 46.9k | 🟡 help wanted | 2026-08-04 |  |
+| [Refresh button for manage application page](https://github.com/ubuntu/app-center/issues/2027) | [ubuntu/app-center](https://github.com/ubuntu/app-center) | 952 | 🟢 beginner | 2026-08-17 | ✍️ CLA · [📘 guide](https://github.com/ubuntu/app-center/blob/HEAD/CONTRIBUTING.md) |
+| [iOS版本播放界面侧滑返回](https://github.com/Predidit/Kazumi/issues/2427) | [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | 47k | 🟡 help wanted | 2026-08-04 |  |
 | [Creation of duplicate nodes](https://github.com/Zverik/every_door/issues/605) 💬 24 | [Zverik/every_door](https://github.com/Zverik/every_door) | 572 | 🟡 help wanted | 2026-07-20 |  |

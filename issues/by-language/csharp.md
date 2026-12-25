@@ -1,10 +1,10 @@
 # C# issues
 
-**195** open issues (45 labeled for beginners) across **69** active C# projects.
+**194** open issues (45 labeled for beginners) across **68** active C# projects.
 
 [C# quickstart](../../languages/csharp.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/csharp.xml)
 
-> Updated automatically on **2026-12-24 22:43 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 13:06 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,7 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [Unable to Retrieve Benchmarks Using Coreruns](https://github.com/dotnet/BenchmarkDotNet/issues/2679) 💬 4 | [dotnet/BenchmarkDotNet](https://github.com/dotnet/BenchmarkDotNet) | 11.5k | 🟡 help wanted | 2026-12-24 | [📘 guide](https://github.com/dotnet/BenchmarkDotNet/blob/HEAD/.github/CONTRIBUTING.md) |
+| [Add possibility to inject json reviver function in Typescript client](https://github.com/dotnet/aspnetcore/issues/5321) 💬 4 | [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) | 38.6k | 🟡 help wanted | 2026-12-25 | ✍️ CLA · [📘 guide](https://github.com/dotnet/aspnetcore/blob/HEAD/CONTRIBUTING.md) |
 | [add support for overlays in kiota](https://github.com/microsoft/kiota/issues/6727) 💬 1 | [microsoft/kiota](https://github.com/microsoft/kiota) | 3.9k | 🟡 help wanted | 2026-12-24 | ✍️ CLA · [📘 guide](https://github.com/microsoft/kiota/blob/HEAD/CONTRIBUTING.md) |
 | [UWPHook Crashes through Steam](https://github.com/BrianLima/UWPHook/issues/19) 💬 4 | [BrianLima/UWPHook](https://github.com/BrianLima/UWPHook) | 2.1k | 🟡 help wanted | 2026-12-24 |  |
 | [cant find games installed on different drives](https://github.com/BrianLima/UWPHook/issues/53) 💬 10 | [BrianLima/UWPHook](https://github.com/BrianLima/UWPHook) | 2.1k | 🟡 help wanted | 2026-12-24 |  |
@@ -77,6 +77,7 @@
 | [MudTextField with Mask enabled has unexpected behavior on mobile browsers](https://github.com/MudBlazor/MudBlazor/issues/4487) 💬 32 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-11-29 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [Are there no arm64 Vulkan libs in Linux or Windows runtimes?](https://github.com/SciSharp/LLamaSharp/issues/1495) 💬 1 | [SciSharp/LLamaSharp](https://github.com/SciSharp/LLamaSharp) | 3.8k | 🟢 beginner | 2026-11-29 | [📘 guide](https://github.com/SciSharp/LLamaSharp/blob/HEAD/CONTRIBUTING.md) |
 | [NUnitLite calls .NET Core 2.0 “.NET Core 4.0.0.0”](https://github.com/nunit/nunit/issues/2435) 💬 25 | [nunit/nunit](https://github.com/nunit/nunit) | 2.6k | 🟢 beginner | 2026-11-28 | ⚠️ AI restricted · [📘 guide](https://github.com/nunit/nunit/blob/HEAD/CONTRIBUTING.md) |
+| [\[Bug\]: Print stuck in infinite loading state on Windows 11](https://github.com/Ruben2776/PicView/issues/411) 💬 4 | [Ruben2776/PicView](https://github.com/Ruben2776/PicView) | 4k | 🟡 help wanted | 2026-11-26 | [📘 guide](https://github.com/Ruben2776/PicView/blob/HEAD/CONTRIBUTING.md) |
 | [Suggestion: IDE0079 (Remove unnecessary suppression) allow .editorconfig to support prefixes](https://github.com/dotnet/roslyn/issues/54435) 💬 6 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20.8k | 🟡 help wanted | 2026-11-25 | ✍️ CLA · [📘 guide](https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md) |
 | [Analyzer proposal: treat calls to ROS&lt;char&gt; op_Equality as warning](https://github.com/dotnet/runtime/issues/54794) 💬 22 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.6k | 🟡 help wanted | 2026-11-25 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
 | [\[Analyzer\] Adjust/simplify code for numeric IntPtr](https://github.com/dotnet/runtime/issues/74518) 💬 7 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.6k | 🟡 help wanted | 2026-11-25 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
@@ -90,7 +91,6 @@
 | [MudTextField cannot reliably submit on Enter key in Blazor MAUI Hybrid apps](https://github.com/MudBlazor/MudBlazor/issues/9136) 💬 8 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-11-23 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [Is it intended that the top video quality level ("1080p") sends the original file untouched instead of transc…](https://github.com/TelegramMessenger/Unigram/issues/3526) 💬 5 | [TelegramMessenger/Unigram](https://github.com/TelegramMessenger/Unigram) | 5.7k | 🟡 help wanted | 2026-11-23 | [📘 guide](https://github.com/TelegramMessenger/Unigram/blob/HEAD/CONTRIBUTING.md) |
 | [Variables set as a result of a custom handled command in ink can be skipped over](https://github.com/inkle/ink/issues/858) 💬 1 | [inkle/ink](https://github.com/inkle/ink) | 5.2k | 🟡 help wanted | 2026-11-23 |  |
-| [MudDataGrid: QuickFilter executes on every re-render causing performance issues](https://github.com/MudBlazor/MudBlazor/issues/9494) 💬 4 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-11-22 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [feat: Add Azure Synapse Analytics tools to Azure MCP Server](https://github.com/microsoft/mcp/issues/2122) 💬 4 | [microsoft/mcp](https://github.com/microsoft/mcp) | 4k | 🟡 help wanted | 2026-11-21 | [📘 guide](https://github.com/microsoft/mcp/blob/HEAD/CONTRIBUTING.md) |
 | [MudDataGrid Export Functionality](https://github.com/MudBlazor/MudBlazor/issues/6167) 💬 14 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-11-19 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [MudMenuItem: Add IsChecked prop](https://github.com/MudBlazor/MudBlazor/issues/6124) 💬 3 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟢 beginner | 2026-11-19 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
@@ -138,7 +138,6 @@
 | [Kavita on Alpine can't open PDFs](https://github.com/Kareadita/Kavita/issues/1507) 💬 4 | [Kareadita/Kavita](https://github.com/Kareadita/Kavita) | 12.4k | 🟡 help wanted | 2026-10-11 | ⚠️ AI restricted · [📘 guide](https://github.com/Kareadita/Kavita/blob/HEAD/CONTRIBUTING.md) |
 | [MQ: Enable Azure MCP Server to Query Recent Service Updates (e.g., Key Vault changes in last X days)](https://github.com/microsoft/mcp/issues/1073) 💬 5 | [microsoft/mcp](https://github.com/microsoft/mcp) | 4k | 🟡 help wanted | 2026-10-07 | [📘 guide](https://github.com/microsoft/mcp/blob/HEAD/CONTRIBUTING.md) |
 | [Parblo Ninos N7 not working on MacOS 26 Tahoe](https://github.com/OpenTabletDriver/OpenTabletDriver/issues/4115) 💬 1 | [OpenTabletDriver/OpenTabletDriver](https://github.com/OpenTabletDriver/OpenTabletDriver) | 4.4k | 🟡 help wanted | 2026-10-04 | ⚠️ AI restricted · [📘 guide](https://github.com/OpenTabletDriver/OpenTabletDriver/blob/HEAD/CONTRIBUTING.md) |
-| [Publish Output Performance](https://github.com/ElectronNET/Electron.NET/issues/979) 💬 17 | [ElectronNET/Electron.NET](https://github.com/ElectronNET/Electron.NET) | 7.6k | 🟡 help wanted | 2026-10-03 | ✍️ CLA · [📘 guide](https://github.com/ElectronNET/Electron.NET/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Tablet stops working after resuming from suspend](https://github.com/OpenTabletDriver/OpenTabletDriver/issues/3171) 💬 10 | [OpenTabletDriver/OpenTabletDriver](https://github.com/OpenTabletDriver/OpenTabletDriver) | 4.4k | 🟡 help wanted | 2026-10-02 | ⚠️ AI restricted · [📘 guide](https://github.com/OpenTabletDriver/OpenTabletDriver/blob/HEAD/CONTRIBUTING.md) |
 | [Support Request: Artist mode, cursor teleporting / flickering (Wayland)](https://github.com/OpenTabletDriver/OpenTabletDriver/issues/2934) 💬 8 | [OpenTabletDriver/OpenTabletDriver](https://github.com/OpenTabletDriver/OpenTabletDriver) | 4.4k | 🟡 help wanted | 2026-10-02 | ⚠️ AI restricted · [📘 guide](https://github.com/OpenTabletDriver/OpenTabletDriver/blob/HEAD/CONTRIBUTING.md) |
 | [Fedora 37 Gnome Wayland No Input Events Registered](https://github.com/OpenTabletDriver/OpenTabletDriver/issues/2618) 💬 14 | [OpenTabletDriver/OpenTabletDriver](https://github.com/OpenTabletDriver/OpenTabletDriver) | 4.4k | 🟡 help wanted | 2026-10-02 | ⚠️ AI restricted · [📘 guide](https://github.com/OpenTabletDriver/OpenTabletDriver/blob/HEAD/CONTRIBUTING.md) |
