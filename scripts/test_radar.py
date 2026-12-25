@@ -4756,6 +4756,57 @@ class SitemapTests(unittest.TestCase):
             text = (Path(tmp) / "site" / "llms.txt").read_text(encoding="utf-8")
         self.assertNotIn("## Beginner issues by", text)
 
+    def test_llms_txt_says_who_radar_is_for_and_answers_common_questions(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(radar, "ROOT", Path(tmp)):
+            radar.render_llms_txt({}, {}, 0, 0, "2026-12-13T08:30:00Z", programs=True, welcoming=True)
+            text = (Path(tmp) / "site" / "llms.txt").read_text(encoding="utf-8")
+        who = text[text.index("## Who it's for") : text.index("## Questions people ask")]
+        for audience in (
+            "New to open source",
+            "A few merged pull requests",
+            "Looking for a program",
+            "Not only code",
+            "Maintainers",
+            "Teachers and clubs",
+        ):
+            self.assertIn(f"- {audience}: ", who)
+        for page in ("first-pr/", "for-you/", "programs/", "welcoming/", "badge/", "?signal=docs"):
+            self.assertIn(f"]({radar.SITE_URL}{page})", text)
+        questions = text[text.index("## Questions people ask") : text.index("## Main pages")]
+        self.assertIn("GSoC and Outreachy deadlines?", questions)
+        self.assertIn("first pull request merged. What next?", questions)
+        self.assertIn("without writing code?", questions)
+        # Both sections come before the page list, so pages added to "Main pages" don't touch them.
+        self.assertLess(text.index("## Who it's for"), text.index("## Main pages"))
+        self.assertIn("GSoC and Outreachy deadlines?", questions)
+        self.assertIn("merge newcomers' pull requests fast?", questions)
+        self.assertIn("welcomeness score", who)
+
+    def test_llms_txt_only_links_programs_and_welcoming_when_those_pages_exist(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(radar, "ROOT", Path(tmp)):
+            radar.render_llms_txt({}, {}, 0, 0, "2026-12-13T08:30:00Z")
+            neither = (Path(tmp) / "site" / "llms.txt").read_text(encoding="utf-8")
+            radar.render_llms_txt({}, {}, 0, 0, "2026-12-13T08:30:00Z", programs=True)
+            programs_only = (Path(tmp) / "site" / "llms.txt").read_text(encoding="utf-8")
+            radar.render_llms_txt({}, {}, 0, 0, "2026-12-13T08:30:00Z", welcoming=True)
+            welcoming_only = (Path(tmp) / "site" / "llms.txt").read_text(encoding="utf-8")
+        self.assertNotIn("programs", neither)
+        self.assertNotIn("deadlines", neither)
+        self.assertNotIn(f"{radar.SITE_URL}welcoming/", neither)
+        self.assertNotIn("welcomeness", neither)
+        self.assertIn("- Maintainers: a [README badge]", neither)
+        self.assertIn(f"]({radar.SITE_URL}programs/)", programs_only)
+        self.assertNotIn(f"{radar.SITE_URL}welcoming/", programs_only)
+        self.assertIn(f"]({radar.SITE_URL}welcoming/)", welcoming_only)
+        self.assertNotIn("programs", welcoming_only)
+
+    def test_llms_txt_states_the_discovery_rules_from_config(self):
+        discovery = {"min_stars": 500, "floor_stars": 123, "pushed_within_days": 45}
+        with tempfile.TemporaryDirectory() as tmp, patch.object(radar, "ROOT", Path(tmp)):
+            radar.render_llms_txt({}, {}, 0, 0, "2026-12-13T08:30:00Z", discovery=discovery)
+            text = (Path(tmp) / "site" / "llms.txt").read_text(encoding="utf-8")
+        self.assertIn("at least 123 stars, commits in the last 45 days", text)
+
     def test_llms_txt_lists_stats_page_only_when_stats_exist(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(radar, "ROOT", Path(tmp)):
             radar.render_llms_txt({}, {}, 0, 0, "2026-12-13T08:30:00Z", stats=True)
@@ -5650,8 +5701,13 @@ class LanguagePageTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp, patch.object(radar, "ROOT", Path(tmp)):
             radar.render_language_pages({"Rust": "rust"}, repositories, issues, "2026-11-30T10:00:00Z")
             page = (Path(tmp) / "site" / "beginner" / "rust" / "index.html").read_text(encoding="utf-8")
-        self.assertIn('<meta property="og:image:width" content="1280">', page)
-        self.assertIn('<meta property="og:image:height" content="640">', page)
+        # The declared size has to be the real size of assets/og.png, on these pages and the home page.
+        header = (radar.ROOT / "site" / "assets" / "og.png").read_bytes()[16:24]
+        width, height = int.from_bytes(header[:4], "big"), int.from_bytes(header[4:], "big")
+        home = (radar.ROOT / "site" / "index.html").read_text(encoding="utf-8")
+        for html in (page, home):
+            self.assertIn(f'<meta property="og:image:width" content="{width}">', html)
+            self.assertIn(f'<meta property="og:image:height" content="{height}">', html)
         self.assertIn('<meta property="og:image:alt" content="Open Source Radar:', page)
         self.assertLess(page.index('property="og:image"'), page.index("og:image:width"))
 
