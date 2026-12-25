@@ -181,7 +181,7 @@ test("every page key exists in all locales, so the page never falls back to Engl
   const all = messages();
   const keys = [...html.matchAll(/data-i18n(?:-html)?="([^"]+)"/g)].map((m) => m[1]);
   keys.push(
-    "listed.copied", "footer.badge", "listed.checking", "listed.statusEmpty", "listed.statusScored",
+    "listed.copied", "listed.checking", "listed.statusEmpty", "listed.statusScored",
     "listed.statusListed", "listed.statusFew", "listed.statusNoMerges", "listed.statusBusy", "listed.statusNotListed",
     "listed.statusUnknown",
   );
@@ -242,4 +242,14 @@ test("the preview links on the page stay on the address they were opened from", 
     assert.equal(new URL(plain, `${root}badge/`).href, `${root}?repo=rust-lang%2Frust`);
     assert.equal(new URL(project, `${root}badge/`).href, `${root}welcoming/?repo=rust-lang%2Frust`);
   }
+});
+
+test("the What next rows follow the typed repository", () => {
+  const { withRepo } = badgeApi();
+  assert.equal(withRepo("../", "Owner/Repo"), "../?repo=Owner%2FRepo");
+  assert.equal(withRepo("../welcoming/", "a/b"), "../welcoming/?repo=a%2Fb");
+  assert.equal(withRepo("../welcoming/?repo=a%2Fb", ""), "../welcoming/");
+  const next = html.match(/<!-- chrome:next kind=badge -->([\s\S]*?)<!-- \/chrome:next -->/)[1];
+  assert.match(next, /<li[^>]*data-dest="preview"[^>]*><a href="\.\.\/"/);
+  assert.match(script, /querySelectorAll\('\[data-dest="preview"\] a, \[data-dest="score"\] a'\)/);
 });
