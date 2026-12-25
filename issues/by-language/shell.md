@@ -4,7 +4,7 @@
 
 [Shell quickstart](../../languages/shell.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/shell.xml)
 
-> Updated automatically on **2026-12-25 13:06 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 13:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Package request: iceb](https://github.com/termux/termux-packages/issues/2725) 💬 7 | [termux/termux-packages](https://github.com/termux/termux-packages) | 17.7k | 🟡 help wanted | 2026-12-25 | 🤖 disclose AI use · [📘 guide](https://github.com/termux/termux-packages/blob/HEAD/CONTRIBUTING.md) |
 | [App Request: rbackup](https://github.com/wimpysworld/deb-get/issues/2307) 💬 1 | [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get) | 1.8k | 🟢 beginner | 2026-12-25 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/wimpysworld/deb-get/blob/HEAD/CONTRIBUTING.md) |
 | [App Request: Bytween](https://github.com/wimpysworld/deb-get/issues/2306) | [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get) | 1.8k | 🟢 beginner | 2026-12-25 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/wimpysworld/deb-get/blob/HEAD/CONTRIBUTING.md) |
 | [App Request: OpenSnitch: Confidential Informant Edition](https://github.com/wimpysworld/deb-get/issues/2305) | [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get) | 1.8k | 🟢 beginner | 2026-12-25 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/wimpysworld/deb-get/blob/HEAD/CONTRIBUTING.md) |
@@ -99,4 +100,3 @@
 | [Add support for 32k page size (ARM?) to avoid 'ELF load command address/offset not page-aligned'](https://github.com/nextcloud/docker/issues/2078) 💬 12 | [nextcloud/docker](https://github.com/nextcloud/docker) | 7.5k | 🟡 help wanted | 2026-07-07 |  |
 | [welcome page - security question](https://github.com/Euro-Office/DocumentServer/issues/183) 💬 2 | [Euro-Office/DocumentServer](https://github.com/Euro-Office/DocumentServer) | 1.9k | 🟢 beginner | 2026-07-03 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/Euro-Office/DocumentServer/blob/HEAD/CONTRIBUTING.md) |
 | ["🙋 问题交流。。。 \| 设备别名可否保存到/etc/config/wechatpush里](https://github.com/tty228/luci-app-wechatpush/issues/404) | [tty228/luci-app-wechatpush](https://github.com/tty228/luci-app-wechatpush) | 1.4k | 🟡 help wanted | 2026-06-30 |  |
-| [bug? Cancel/Exclude object in Fluidd not working correctly](https://github.com/OpenNeptune3D/OpenNept4une/issues/287) 💬 5 | [OpenNeptune3D/OpenNept4une](https://github.com/OpenNeptune3D/OpenNept4une) | 704 | 🟡 help wanted | 2026-06-28 |  |

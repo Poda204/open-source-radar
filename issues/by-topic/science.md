@@ -1,8 +1,8 @@
 # Science and research issues
 
-**75** open issues (29 labeled for beginners) across **20** projects tagged with topics like `science`, `scientific-computing`, `bioinformatics`, `physics`, `astronomy`, `chemistry`.
+**78** open issues (32 labeled for beginners) across **22** projects tagged with topics like `science`, `scientific-computing`, `bioinformatics`, `physics`, `astronomy`, `chemistry`.
 
-> Updated automatically on **2026-12-25 13:06 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 13:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -10,6 +10,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Define write_record_header behavior for index-only record_traits mappings](https://github.com/vincentlaucsb/csv-parser/issues/380) 💬 1 | [vincentlaucsb/csv-parser](https://github.com/vincentlaucsb/csv-parser) | 1.1k | 🟢 beginner | 2026-12-25 |  |
 | [OPTICS Benchmark and improve the performance](https://github.com/scikit-learn/scikit-learn/issues/12442) 💬 9 | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 68.7k | 🟡 help wanted | 2026-12-24 | 🤖 disclose AI use · [📘 guide](https://github.com/scikit-learn/scikit-learn/blob/HEAD/CONTRIBUTING.md) |
 | [Different alpha selection strategies in LinearModelCV](https://github.com/scikit-learn/scikit-learn/issues/6630) 💬 12 | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 68.7k | 🟡 help wanted | 2026-12-24 | 🤖 disclose AI use · [📘 guide](https://github.com/scikit-learn/scikit-learn/blob/HEAD/CONTRIBUTING.md) |
 | [Fix JavaScript lint errors](https://github.com/stdlib-js/stdlib/issues/16453) 💬 6 | [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | 6.1k | 🟢 beginner | 2026-12-24 | 🤖 disclose AI use · [📘 guide](https://github.com/stdlib-js/stdlib/blob/HEAD/CONTRIBUTING.md) |
@@ -65,6 +66,7 @@
 | [Add option to send a file](https://github.com/kylecorry31/Trail-Sense/issues/2478) | [kylecorry31/Trail-Sense](https://github.com/kylecorry31/Trail-Sense) | 3.1k | 🟡 help wanted | 2026-11-12 | [📘 guide](https://github.com/kylecorry31/Trail-Sense/blob/HEAD/CONTRIBUTING.md) |
 | [Draw shaded polygons, lines, and arcs](https://github.com/Stellarium/stellarium/issues/3144) 💬 5 | [Stellarium/stellarium](https://github.com/Stellarium/stellarium) | 10.3k | 🟡 help wanted | 2026-11-10 | [📘 guide](https://github.com/Stellarium/stellarium/blob/HEAD/CONTRIBUTING.md) |
 | [Other worlds: Moon and Mars as alternate globes](https://github.com/bilawalsidhu/gods-eye-view/issues/738) 💬 7 | [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | 70.2k | 🟡 help wanted | 2026-11-07 | [📘 guide](https://github.com/bilawalsidhu/gods-eye-view/blob/HEAD/CONTRIBUTING.md) |
+| [ENH/REF GLM simplify computation if is_canonical](https://github.com/statsmodels/statsmodels/issues/4269) 💬 6 | [statsmodels/statsmodels](https://github.com/statsmodels/statsmodels) | 11.8k | 🟢 beginner | 2026-11-07 | 🤖 disclose AI use · [📘 guide](https://github.com/statsmodels/statsmodels/blob/HEAD/CONTRIBUTING.md) |
 | [Crash just after loading screen due to 'ERROR: Parameter "tex" is null'](https://github.com/Revolutionary-Games/Thrive/issues/6981) 💬 12 | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟡 help wanted | 2026-11-06 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\]: Refit in stations can fail if leading articulated part has 0 capacity](https://github.com/OpenTTD/OpenTTD/issues/11034) 💬 3 | [OpenTTD/OpenTTD](https://github.com/OpenTTD/OpenTTD) | 8.6k | 🟢 beginner | 2026-10-31 | ⚠️ AI restricted · [📘 guide](https://github.com/OpenTTD/OpenTTD/blob/HEAD/CONTRIBUTING.md) |
 | [Auto-evo exploring tool should list happened patch events for future reference](https://github.com/Revolutionary-Games/Thrive/issues/5667) 💬 6 | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟢 beginner | 2026-10-29 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
@@ -73,6 +75,7 @@
 | [Remove Safari 9 WebGL constants workaround](https://github.com/CesiumGS/cesium/issues/5315) 💬 3 | [CesiumGS/cesium](https://github.com/CesiumGS/cesium) | 16.1k | 🟢 beginner | 2026-09-28 | ✍️ CLA · [📘 guide](https://github.com/CesiumGS/cesium/blob/HEAD/CONTRIBUTING.md) |
 | [train: hot reloading for faster prototyping](https://github.com/tracel-ai/burn/issues/3571) 💬 2 | [tracel-ai/burn](https://github.com/tracel-ai/burn) | 16.5k | 🟡 help wanted | 2026-09-25 | 🤖 disclose AI use · [📘 guide](https://github.com/tracel-ai/burn/blob/HEAD/CONTRIBUTING.md) |
 | [tensor: add sparse tensor support](https://github.com/tracel-ai/burn/issues/846) 💬 12 | [tracel-ai/burn](https://github.com/tracel-ai/burn) | 16.5k | 🟡 help wanted | 2026-09-24 | 🤖 disclose AI use · [📘 guide](https://github.com/tracel-ai/burn/blob/HEAD/CONTRIBUTING.md) |
+| [Is there a function to generate a train set and test set from DataFrame？](https://github.com/statsmodels/statsmodels/issues/1498) 💬 12 | [statsmodels/statsmodels](https://github.com/statsmodels/statsmodels) | 11.8k | 🟢 beginner | 2026-08-31 | 🤖 disclose AI use · [📘 guide](https://github.com/statsmodels/statsmodels/blob/HEAD/CONTRIBUTING.md) |
 | [Improve wording when "continuing onto" motorways..](https://github.com/graphhopper/graphhopper/issues/1287) 💬 16 | [graphhopper/graphhopper](https://github.com/graphhopper/graphhopper) | 6.9k | 🟢 beginner | 2026-08-31 | [📘 guide](https://github.com/graphhopper/graphhopper/blob/HEAD/CONTRIBUTING.md) |
 | [cheat "Ignore research status" isn't useful inside Track Designer](https://github.com/OpenRCT2/OpenRCT2/issues/13356) 💬 4 | [OpenRCT2/OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) | 16.7k | 🟢 beginner | 2026-08-30 | [📘 guide](https://github.com/OpenRCT2/OpenRCT2/blob/HEAD/CONTRIBUTING.md) |
 | [Add prompt for the delete keybinding controller button in the keybindings menu](https://github.com/Revolutionary-Games/Thrive/issues/4049) 💬 17 | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟢 beginner | 2026-08-25 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |

@@ -1,10 +1,10 @@
 # JavaScript issues
 
-**161** open issues (50 labeled for beginners) across **60** active JavaScript projects.
+**171** open issues (60 labeled for beginners) across **62** active JavaScript projects.
 
 [JavaScript quickstart](../../languages/javascript.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/javascript.xml)
 
-> Updated automatically on **2026-12-25 13:06 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 13:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,10 +12,18 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [🐞Opening playlist in fullscreen not working anymore](https://github.com/code-charity/youtube/issues/4579) 💬 2 | [code-charity/youtube](https://github.com/code-charity/youtube) | 4.7k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/code-charity/youtube/blob/HEAD/CONTRIBUTING.md) |
+| [🐞Shortcuts won't work](https://github.com/code-charity/youtube/issues/4592) | [code-charity/youtube](https://github.com/code-charity/youtube) | 4.7k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/code-charity/youtube/blob/HEAD/CONTRIBUTING.md) |
+| [Burn down no-method-const in src/Main.mjs and non-VDOM src/worker](https://github.com/neomjs/neo/issues/24799) | [neomjs/neo](https://github.com/neomjs/neo) | 3.4k | 🟢 beginner | 2026-12-25 | 🤖 disclose AI use · [📘 guide](https://github.com/neomjs/neo/blob/HEAD/CONTRIBUTING.md) |
+| [Burn down class-summary-first in apps/portal](https://github.com/neomjs/neo/issues/24798) | [neomjs/neo](https://github.com/neomjs/neo) | 3.4k | 🟢 beginner | 2026-12-25 | 🤖 disclose AI use · [📘 guide](https://github.com/neomjs/neo/blob/HEAD/CONTRIBUTING.md) |
 | [Fix JavaScript lint errors](https://github.com/stdlib-js/stdlib/issues/16453) 💬 6 | [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | 6.1k | 🟢 beginner | 2026-12-24 | 🤖 disclose AI use · [📘 guide](https://github.com/stdlib-js/stdlib/blob/HEAD/CONTRIBUTING.md) |
+| [IDEA: 1. Skip intro & outro - X & Y seconds 2. Skip common phrases](https://github.com/code-charity/youtube/issues/514) 💬 4 | [code-charity/youtube](https://github.com/code-charity/youtube) | 4.7k | 🟢 beginner | 2026-12-24 | [📘 guide](https://github.com/code-charity/youtube/blob/HEAD/CONTRIBUTING.md) |
+| [🐞General tab features that doesn't work](https://github.com/code-charity/youtube/issues/4591) | [code-charity/youtube](https://github.com/code-charity/youtube) | 4.7k | 🟢 beginner | 2026-12-24 | [📘 guide](https://github.com/code-charity/youtube/blob/HEAD/CONTRIBUTING.md) |
 | [Tensor visualization](https://github.com/lutzroeder/netron/issues/65) 💬 5 | [lutzroeder/netron](https://github.com/lutzroeder/netron) | 33.8k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/lutzroeder/netron/blob/HEAD/CONTRIBUTING.md) |
 | ['top_p' has no effect in 'generate()': TopPLogitsWarper is never applied](https://github.com/huggingface/transformers.js/issues/1960) 💬 1 | [huggingface/transformers.js](https://github.com/huggingface/transformers.js) | 16.5k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/huggingface/transformers.js/blob/HEAD/CONTRIBUTING.md) |
 | [Limitation: Windows ARM64: Extend fails – Virtual Display Driver rejected by Code Integrity (0x800B0109)](https://github.com/InukaAsith/TwinDesk/issues/14) 💬 3 | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) | 7.8k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/InukaAsith/TwinDesk/blob/HEAD/CONTRIBUTING.md) |
+| [🐞video page new layout is causing few issues](https://github.com/code-charity/youtube/issues/4589) | [code-charity/youtube](https://github.com/code-charity/youtube) | 4.7k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/code-charity/youtube/blob/HEAD/CONTRIBUTING.md) |
+| [🐞"YouTube Homepage 'Empty', Without video previews" \[NOT WORKING\]](https://github.com/code-charity/youtube/issues/4586) 💬 2 | [code-charity/youtube](https://github.com/code-charity/youtube) | 4.7k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/code-charity/youtube/blob/HEAD/CONTRIBUTING.md) |
 | [Cross-tool English false-positive benchmark (new repo)](https://github.com/conorbronsdon/avoid-ai-writing/issues/84) 💬 1 | [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | 7k | 🟡 help wanted | 2026-12-22 | 🤖 disclose AI use · [📘 guide](https://github.com/conorbronsdon/avoid-ai-writing/blob/HEAD/CONTRIBUTING.md) |
 | [Polyglot microservices framework?](https://github.com/moleculerjs/moleculer/issues/347) 💬 7 | [moleculerjs/moleculer](https://github.com/moleculerjs/moleculer) | 6.4k | 🟡 help wanted | 2026-12-22 | [📘 guide](https://github.com/moleculerjs/moleculer/blob/HEAD/CONTRIBUTING.md) |
 | [\[Help\] Imported HMAC key length (0) must be a non-zero value up to 7 bits less than, and no greater than, the…](https://github.com/maillab/cloud-mail/issues/699) | [maillab/cloud-mail](https://github.com/maillab/cloud-mail) | 17.2k | 🟡 help wanted | 2026-12-19 |  |
@@ -43,6 +51,7 @@
 | [Setting 'globalAlpha' to a value other than 1 messes with CanvasPatterns](https://github.com/Automattic/node-canvas/issues/2172) | [Automattic/node-canvas](https://github.com/Automattic/node-canvas) | 10.7k | 🟢 beginner | 2026-12-10 | 🤖 disclose AI use |
 | [\[New Model\] ibm-granite/granite-speech-5.0-470m-turboctc](https://github.com/huggingface/transformers.js/issues/1996) 💬 1 | [huggingface/transformers.js](https://github.com/huggingface/transformers.js) | 16.5k | 🟡 help wanted | 2026-12-09 | [📘 guide](https://github.com/huggingface/transformers.js/blob/HEAD/CONTRIBUTING.md) |
 | [Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/docs/misc/built_in_math_bugs.md](https://github.com/stdlib-js/stdlib/issues/17026) 💬 4 | [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | 6.1k | 🟢 beginner | 2026-12-08 | 🤖 disclose AI use · [📘 guide](https://github.com/stdlib-js/stdlib/blob/HEAD/CONTRIBUTING.md) |
+| [🐞](https://github.com/code-charity/youtube/issues/4451) 💬 1 | [code-charity/youtube](https://github.com/code-charity/youtube) | 4.7k | 🟢 beginner | 2026-12-08 | [📘 guide](https://github.com/code-charity/youtube/blob/HEAD/CONTRIBUTING.md) |
 | [Feature request: AES EME Mode Support](https://github.com/gchq/CyberChef/issues/404) 💬 1 | [gchq/CyberChef](https://github.com/gchq/CyberChef) | 36.9k | 🟡 help wanted | 2026-12-07 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/gchq/CyberChef/blob/HEAD/CONTRIBUTING.md) |
 | [Long list of errors with Cordova-IOS on a new app install](https://github.com/meteor/meteor/issues/12682) 💬 5 | [meteor/meteor](https://github.com/meteor/meteor) | 44.8k | 🟡 help wanted | 2026-12-05 | ✍️ CLA · [📘 guide](https://github.com/meteor/meteor/blob/HEAD/CONTRIBUTING.md) |
 | [Module imports not working properly](https://github.com/meteor/meteor/issues/13737) 💬 16 | [meteor/meteor](https://github.com/meteor/meteor) | 44.8k | 🟡 help wanted | 2026-12-05 | ✍️ CLA · [📘 guide](https://github.com/meteor/meteor/blob/HEAD/CONTRIBUTING.md) |
@@ -68,6 +77,7 @@
 | [Range Ignore Support in HTML](https://github.com/prettier/prettier/issues/5508) 💬 8 | [prettier/prettier](https://github.com/prettier/prettier) | 52.9k | 🟡 help wanted | 2026-11-22 | 📄 AI policy · [📘 guide](https://github.com/prettier/prettier/blob/HEAD/CONTRIBUTING.md) |
 | [Simplify sometimes misorders monomials and introduces explicit multiplication](https://github.com/josdejong/mathjs/issues/2055) 💬 5 | [josdejong/mathjs](https://github.com/josdejong/mathjs) | 15.1k | 🟡 help wanted | 2026-11-22 | 🤖 disclose AI use · [📘 guide](https://github.com/josdejong/mathjs/blob/HEAD/CONTRIBUTING.md) |
 | [refactor font registration API](https://github.com/Automattic/node-canvas/issues/245) 💬 4 | [Automattic/node-canvas](https://github.com/Automattic/node-canvas) | 10.7k | 🟡 help wanted | 2026-11-22 | 🤖 disclose AI use |
+| [💡Skip silence during video playback (basic)](https://github.com/code-charity/youtube/issues/921) 💬 6 | [code-charity/youtube](https://github.com/code-charity/youtube) | 4.7k | 🟢 beginner | 2026-11-20 | [📘 guide](https://github.com/code-charity/youtube/blob/HEAD/CONTRIBUTING.md) |
 | [Create Embedding](https://github.com/PipedreamHQ/pipedream/issues/22400) | [PipedreamHQ/pipedream](https://github.com/PipedreamHQ/pipedream) | 11.8k | 🟢 beginner | 2026-11-19 | [📘 guide](https://github.com/PipedreamHQ/pipedream/blob/HEAD/CONTRIBUTING.md) |
 | [\[Help\] 同步代码后不自动更新](https://github.com/maillab/cloud-mail/issues/661) 💬 2 | [maillab/cloud-mail](https://github.com/maillab/cloud-mail) | 17.2k | 🟡 help wanted | 2026-11-18 |  |
 | [Feature request: abortController + no-leaked-event-listener](https://github.com/jsx-eslint/eslint-plugin-react/issues/3967) 💬 4 | [jsx-eslint/eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) | 9.3k | 🟡 help wanted | 2026-11-17 | [📘 guide](https://github.com/jsx-eslint/eslint-plugin-react/blob/HEAD/CONTRIBUTING.md) |

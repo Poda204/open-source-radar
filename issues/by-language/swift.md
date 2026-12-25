@@ -1,10 +1,10 @@
 # Swift issues
 
-**86** open issues (34 labeled for beginners) across **49** active Swift projects.
+**85** open issues (33 labeled for beginners) across **48** active Swift projects.
 
 [Swift quickstart](../../languages/swift.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/swift.xml)
 
-> Updated automatically on **2026-12-25 13:06 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 13:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -19,7 +19,6 @@
 | [\[BUG\] Smart Capitalization changes identifier case inside inline code](https://github.com/altic-dev/FluidVoice/issues/1568) 💬 1 | [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) | 13.8k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/altic-dev/FluidVoice/blob/HEAD/CONTRIBUTING.md) |
 | [Sleep Timer: Sleep after multiple chapters or a specific chapter](https://github.com/TortugaPower/BookPlayer/issues/300) 💬 5 | [TortugaPower/BookPlayer](https://github.com/TortugaPower/BookPlayer) | 2.3k | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/TortugaPower/BookPlayer/blob/HEAD/CONTRIBUTING.md) |
 | [Include Unit Testing examples](https://github.com/swiftlang/swift-embedded-examples/issues/92) 💬 3 | [swiftlang/swift-embedded-examples](https://github.com/swiftlang/swift-embedded-examples) | 1k | 🟡 help wanted | 2026-12-12 |  |
-| [P12 Certificate Support](https://github.com/xtool-org/xtool/issues/120) 💬 2 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | 19.7k | 🟢 beginner | 2026-12-11 | 🤖 disclose AI use · [📘 guide](https://github.com/xtool-org/xtool/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature\] 为截图 OCR 增加关闭快门提示音的设置](https://github.com/cosZone/MoePeek/issues/135) 💬 1 | [cosZone/MoePeek](https://github.com/cosZone/MoePeek) | 899 | 🟢 beginner | 2026-12-11 |  |
 | [Extension "didn't start" when its manifest declares large content-script files](https://github.com/yetanotherbrowser/yab/issues/192) 💬 3 | [yetanotherbrowser/yab](https://github.com/yetanotherbrowser/yab) | 1k | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/yetanotherbrowser/yab/blob/HEAD/CONTRIBUTING.md) |
 | ['HTTPClientTransport' fails to build on Windows: '#if !os(Linux)' guards no longer match the 'EventSource' pl…](https://github.com/modelcontextprotocol/swift-sdk/issues/261) | [modelcontextprotocol/swift-sdk](https://github.com/modelcontextprotocol/swift-sdk) | 1.7k | 🟡 help wanted | 2026-12-09 | 🤖 disclose AI use · [📘 guide](https://github.com/modelcontextprotocol/swift-sdk/blob/HEAD/CONTRIBUTING.md) |

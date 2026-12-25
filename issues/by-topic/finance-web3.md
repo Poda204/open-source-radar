@@ -1,8 +1,8 @@
 # Finance and Web3 issues
 
-**37** open issues (17 labeled for beginners) across **11** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `cryptocurrenc`.
+**44** open issues (19 labeled for beginners) across **13** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `cryptocurrenc`.
 
-> Updated automatically on **2026-12-25 13:06 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-25 13:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -10,6 +10,11 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Python engine: add the ε* search for all five axes, checked against TypeScript vectors](https://github.com/DresdenGman/EPSILON-trading-simulator/issues/80) | [DresdenGman/EPSILON-trading-simulator](https://github.com/DresdenGman/EPSILON-trading-simulator) | 295 | 🟡 help wanted | 2026-12-25 | [📘 guide](https://github.com/DresdenGman/EPSILON-trading-simulator/blob/HEAD/CONTRIBUTING.md) |
+| [Data: point-in-time universe packs to measure survivorship bias](https://github.com/DresdenGman/EPSILON-trading-simulator/issues/74) | [DresdenGman/EPSILON-trading-simulator](https://github.com/DresdenGman/EPSILON-trading-simulator) | 295 | 🟡 help wanted | 2026-12-25 | [📘 guide](https://github.com/DresdenGman/EPSILON-trading-simulator/blob/HEAD/CONTRIBUTING.md) |
+| [Statistics: persist the trial ledger beyond one browser tab so the deflated Sharpe cannot be reset](https://github.com/DresdenGman/EPSILON-trading-simulator/issues/72) | [DresdenGman/EPSILON-trading-simulator](https://github.com/DresdenGman/EPSILON-trading-simulator) | 295 | 🟡 help wanted | 2026-12-25 | [📘 guide](https://github.com/DresdenGman/EPSILON-trading-simulator/blob/HEAD/CONTRIBUTING.md) |
+| [PCA scores, reconstruction and residuals](https://github.com/lrvx/lrvx/issues/714) | [lrvx/lrvx](https://github.com/lrvx/lrvx) | 234 | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/lrvx/lrvx/blob/HEAD/.github/CONTRIBUTING.md) |
+| [Per-symbol scale is unchecked in release builds outside the venue module](https://github.com/lrvx/lrvx/issues/696) 💬 2 | [lrvx/lrvx](https://github.com/lrvx/lrvx) | 234 | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/lrvx/lrvx/blob/HEAD/.github/CONTRIBUTING.md) |
 | [🤖 \[Bug\]: ios - app crash-loops on startup with a large budget](https://github.com/actualbudget/actual/issues/10039) 💬 1 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-12-20 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [🤖 \[Bug\]: ios - OpenID sign-in hangs when Microsoft Edge is the default browser](https://github.com/actualbudget/actual/issues/10038) 💬 1 | [actualbudget/actual](https://github.com/actualbudget/actual) | 31k | 🟡 help wanted | 2026-12-20 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [Navigator - a minimap for the entire dataset](https://github.com/tradingview/lightweight-charts/issues/2083) 💬 2 | [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) | 18.5k | 🟡 help wanted | 2026-12-08 | [📘 guide](https://github.com/tradingview/lightweight-charts/blob/HEAD/CONTRIBUTING.md) |
@@ -31,6 +36,8 @@
 | [\[Roadmap\] Pairs and spread trading foundation](https://github.com/OpenByteInc/QuantDinger/issues/253) | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14.7k | 🟡 help wanted | 2026-09-18 | 🔏 DCO · [📘 guide](https://github.com/OpenByteInc/QuantDinger/blob/HEAD/CONTRIBUTING.md) |
 | [\[Roadmap\] Portfolio strategies and scheduled rebalancing](https://github.com/OpenByteInc/QuantDinger/issues/252) | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14.7k | 🟡 help wanted | 2026-09-18 | 🔏 DCO · [📘 guide](https://github.com/OpenByteInc/QuantDinger/blob/HEAD/CONTRIBUTING.md) |
 | [\[Roadmap\] Dynamic universe and point-in-time stock screening](https://github.com/OpenByteInc/QuantDinger/issues/251) | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14.7k | 🟡 help wanted | 2026-09-18 | 🔏 DCO · [📘 guide](https://github.com/OpenByteInc/QuantDinger/blob/HEAD/CONTRIBUTING.md) |
+| [Design a point-in-time universe contract for historical tests](https://github.com/DresdenGman/EPSILON-trading-simulator/issues/20) | [DresdenGman/EPSILON-trading-simulator](https://github.com/DresdenGman/EPSILON-trading-simulator) | 295 | 🟡 help wanted | 2026-09-07 | [📘 guide](https://github.com/DresdenGman/EPSILON-trading-simulator/blob/HEAD/CONTRIBUTING.md) |
+| [Make request rate limiting consistent across edge instances](https://github.com/DresdenGman/EPSILON-trading-simulator/issues/19) | [DresdenGman/EPSILON-trading-simulator](https://github.com/DresdenGman/EPSILON-trading-simulator) | 295 | 🟡 help wanted | 2026-09-07 | [📘 guide](https://github.com/DresdenGman/EPSILON-trading-simulator/blob/HEAD/CONTRIBUTING.md) |
 | [book_offers RPC does not validate domain existence](https://github.com/XRPLF/xrpld/issues/6589) 💬 1 | [XRPLF/xrpld](https://github.com/XRPLF/xrpld) | 5.3k | 🟢 beginner | 2026-08-06 | [📘 guide](https://github.com/XRPLF/xrpld/blob/HEAD/CONTRIBUTING.md) |
 | [AMMHelpers: Add defensive 'XRPL_ASSERT' for denominator in 'ammAssetOut'](https://github.com/XRPLF/xrpld/issues/6661) 💬 1 | [XRPLF/xrpld](https://github.com/XRPLF/xrpld) | 5.3k | 🟢 beginner | 2026-08-05 | [📘 guide](https://github.com/XRPLF/xrpld/blob/HEAD/CONTRIBUTING.md) |
 | [TypeError: 'NoneType' object is not iterable](https://github.com/saleor/saleor/issues/17891) 💬 1 | [saleor/saleor](https://github.com/saleor/saleor) | 23.7k | 🟡 help wanted | 2026-08-04 | 📄 AI policy · [📘 guide](https://github.com/saleor/saleor/blob/HEAD/CONTRIBUTING.md) |
