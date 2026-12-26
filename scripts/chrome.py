@@ -260,6 +260,23 @@ DEST: dict[str, Dest] = {
         "Wrong details, or a project that should not be here",
         offsite=True,
     ),
+    "project-pages": Dest(
+        "p/",
+        "footer.projectPages",
+        "Project pages and README cards",
+        "go.projectPagesWhy",
+        "Every project with a free beginner issue",
+        requires="p/index.html",
+    ),
+    # Not "report": that key is the 404 page's "Tell us about the broken link" (DEST.update below).
+    "year-report": Dest(
+        "report/2026/",
+        "footer.report",
+        "State of beginner issues 2026",
+        "go.reportWhy",
+        "The year in charts, from Radar's own data",
+        requires="report/2026/index.html",
+    ),
     "stats": Dest(
         "stats/",
         "footer.stats",
@@ -372,9 +389,9 @@ FOOTER_GROUPS: tuple[tuple[str, str, tuple[str, ...]], ...] = (
     (
         "footer.groupAround",
         "Around you",
-        ("events", "programs", "stories", "resources", "community", "welcoming", "stats", "contributor"),
+        ("events", "programs", "stories", "resources", "community", "welcoming", "stats", "year-report", "contributor"),
     ),
-    ("footer.groupMaintain", "Maintainers", ("maintainers", "score", "how-picked", "leave-out")),
+    ("footer.groupMaintain", "Maintainers", ("maintainers", "project-pages", "score", "how-picked", "leave-out")),
     (
         "footer.groupAbout",
         "About Radar",
@@ -515,6 +532,18 @@ NEXT: dict[str, object] = {
         PROGRAMS_OR_GSOC,
         Row("welcoming", fallback=(Row("docs"),)),
     ],
+    "report": [
+        Row("stats"),
+        Row("issues"),
+        Row("welcoming", fallback=(Row("beginner"),)),
+        Row("maintainers"),
+    ],
+    "project": [
+        _first_pr(WHY_TAKE),
+        Row("for-you"),
+        Row("welcoming", fallback=(Row("docs"),)),
+        Row("maintainers", ("go.maintainersWhyBadge", "Get your project's badge")),
+    ],
     "beginner-hub": [_first_pr(WHY_TAKE), Row("start"), Row("for-you"), Row("programs", fallback=(Row("docs"),))],
     "beginner-language": _beginner_language,
     "beginner-topic": _beginner_topic,
@@ -541,36 +570,38 @@ NEXT: dict[str, object] = {
     ],
 }
 
-# Entries that only "What next" uses; their URL always comes from the row.
-DEST.update(
-    {
-        "filter-these": Dest(
-            "issues/",
-            "go.filterThese",
-            "Filter these on the issue list",
-            "go.filterTheseWhy",
-            "Sort for a first PR, then track or save",
-        ),
-        "stats-archive": Dest(
-            "stats/",
-            "go.statsArchive",
-            "Earlier months",
-            "go.statsArchiveWhy",
-            "One snapshot per month",
-            requires="stats/index.html",
-        ),
-        "stats-prev": Dest(
-            "stats/",
-            "go.statsPrev",
-            "The month before",
-            "go.statsPrevWhy",
-            "Compare the numbers",
-            requires="stats/index.html",
-        ),
-        # 404.html's inline script fills in the prefilled issue link.
-        "report": Dest(f"{REPO}/issues/new", "go.report", "Tell us about the broken link", offsite=True),
-    }
-)
+# Entries that only "What next" uses; their URL always comes from the row. A key here must be new: one
+# that is already in DEST would silently replace that link everywhere it is used, footer included.
+_NEXT_ONLY: dict[str, Dest] = {
+    "filter-these": Dest(
+        "issues/",
+        "go.filterThese",
+        "Filter these on the issue list",
+        "go.filterTheseWhy",
+        "Sort for a first PR, then track or save",
+    ),
+    "stats-archive": Dest(
+        "stats/",
+        "go.statsArchive",
+        "Earlier months",
+        "go.statsArchiveWhy",
+        "One snapshot per month",
+        requires="stats/index.html",
+    ),
+    "stats-prev": Dest(
+        "stats/",
+        "go.statsPrev",
+        "The month before",
+        "go.statsPrevWhy",
+        "Compare the numbers",
+        requires="stats/index.html",
+    ),
+    # 404.html's inline script fills in the prefilled issue link.
+    "report": Dest(f"{REPO}/issues/new", "go.report", "Tell us about the broken link", offsite=True),
+}
+if set(_NEXT_ONLY) & set(DEST):
+    raise ValueError(f"chrome.DEST already has {sorted(set(_NEXT_ONLY) & set(DEST))}")
+DEST.update(_NEXT_ONLY)
 
 MIN_ROWS, MAX_ROWS, MAX_ROWS_404 = 2, 4, 6
 
