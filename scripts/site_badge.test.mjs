@@ -2,12 +2,13 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import vm from "node:vm";
+import { i18nSource } from "./i18n_source.mjs";
 
 const read = (path) => readFileSync(new URL(path, import.meta.url), "utf8");
 const html = read("../site/badge/index.html");
 const svg = read("../site/assets/listed.svg");
 const script = read("../site/assets/badge.js");
-const i18n = read("../site/assets/i18n.js");
+const i18n = i18nSource();
 
 function badgeApi() {
   const window = {};
@@ -179,7 +180,10 @@ test("the page's English text matches the English messages", () => {
 
 test("every page key exists in all locales, so the page never falls back to English", () => {
   const all = messages();
-  const keys = [...html.matchAll(/data-i18n(?:-html)?="([^"]+)"/g)].map((m) => m[1]);
+  // The shared chrome (header, What next, footer) is left out: i18n.js translates it key by key, with
+  // English for a key a locale lacks, so it never decides whether the page itself falls back.
+  const page = html.replace(/<!-- chrome:(head|header|next|footer)\b[\s\S]*?<!-- \/chrome:\1 -->/g, "");
+  const keys = [...page.matchAll(/data-i18n(?:-html)?="([^"]+)"/g)].map((m) => m[1]);
   keys.push(
     "listed.copied", "listed.checking", "listed.statusEmpty", "listed.statusScored",
     "listed.statusListed", "listed.statusFew", "listed.statusNoMerges", "listed.statusBusy", "listed.statusNotListed",
@@ -250,6 +254,6 @@ test("the What next rows follow the typed repository", () => {
   assert.equal(withRepo("../welcoming/", "a/b"), "../welcoming/?repo=a%2Fb");
   assert.equal(withRepo("../welcoming/?repo=a%2Fb", ""), "../welcoming/");
   const next = html.match(/<!-- chrome:next kind=badge -->([\s\S]*?)<!-- \/chrome:next -->/)[1];
-  assert.match(next, /<li[^>]*data-dest="preview"[^>]*><a href="\.\.\/"/);
+  assert.match(next, /<li[^>]*data-dest="preview"[^>]*><a href="\.\.\/issues\/"/);
   assert.match(script, /querySelectorAll\('\[data-dest="preview"\] a, \[data-dest="score"\] a'\)/);
 });

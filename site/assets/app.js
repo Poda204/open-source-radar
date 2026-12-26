@@ -3,6 +3,10 @@
   "use strict";
 
   const { locale, t } = window.RadarI18n;
+  // The list lives at /issues/, one folder down; <html data-root="../"> says how far the site root is,
+  // so data files and links to other pages resolve the same from any folder.
+  const ROOT = (typeof document !== "undefined" && document.documentElement?.dataset?.root) || "";
+  const fromRoot = (href) => (/^(?:[a-z]+:|\/|\?|#)/i.test(href) ? href : ROOT + href);
   // Glossary in the visitor's language when the guide has one, else English.
   const GLOSSARY_FOLDERS = { bn: "bn", es: "es", hi: "hi", pl: "pl", pt: "pt-BR" };
   const GLOSSARY_URL = "https://github.com/TanbirRamim/open-source-radar/blob/main/guide/" +
@@ -250,7 +254,7 @@
     if (!banner || !programs) return;
     let list;
     try {
-      const response = await fetch("data/programs.json", { cache: "no-cache" });
+      const response = await fetch(fromRoot("data/programs.json"), { cache: "no-cache" });
       if (!response.ok) return;
       list = await response.json();
     } catch (error) {
@@ -261,9 +265,9 @@
     const message = programs.seasonMessage(pick, locale);
     // The program name becomes a link to its card, wherever the translation puts {name}.
     const [before, ...after] = t(message.key, { ...message.values, name: NAME_MARK }).split(NAME_MARK);
-    const parts = [before, seasonLink(message.href, message.name), after.join(message.name), " "];
-    if (message.prepare) parts.push(seasonLink(message.prepare.href, t(message.prepare.key)), " · ");
-    parts.push(seasonLink("programs/", t("season.all")));
+    const parts = [before, seasonLink(fromRoot(message.href), message.name), after.join(message.name), " "];
+    if (message.prepare) parts.push(seasonLink(fromRoot(message.prepare.href), t(message.prepare.key)), " · ");
+    parts.push(seasonLink(fromRoot("programs/"), t("season.all")));
     banner.replaceChildren(...parts);
     banner.hidden = false;
   }
@@ -286,7 +290,8 @@
 
   // Exact day for the tooltip on relative dates ("3 days ago" -> "Nov 29, 2026").
   function exactDate(isoDate) {
-    return new Date(isoDate + "T00:00:00Z").toLocaleDateString(locale, { dateStyle: "medium", timeZone: "UTC" });
+    const loc = /^en\b/i.test(locale) ? "en-GB" : locale;
+    return new Date(isoDate + "T00:00:00Z").toLocaleDateString(loc, { dateStyle: "medium", timeZone: "UTC" });
   }
 
   function setAgo(element, isoDate, text) {
@@ -611,7 +616,7 @@
     languageFeed.hidden = !languageSlug && !quickstartSlug;
     languageFeedLink.hidden = !languageSlug;
     if (languageSlug) {
-      languageFeedLink.href = `feeds/${languageSlug}.xml`;
+      languageFeedLink.href = fromRoot(`feeds/${languageSlug}.xml`);
       languageFeedLink.textContent = t("feed.language", { name: values.language });
     }
     languageQuickstart.hidden = !quickstartSlug;
@@ -626,7 +631,7 @@
     topicFeed.hidden = !hasTopicFeed;
 
     if (hasTopicFeed) {
-      topicFeedLink.href = `feeds/topics/${values.topic}.xml`;
+      topicFeedLink.href = fromRoot(`feeds/topics/${values.topic}.xml`);
       topicFeedLink.textContent = t("feed.topic", { name: topicTitle(values.topic) });
     }
     // Only count hidden projects that still have issues in this data, so the note never says "3" for nothing.
@@ -781,7 +786,7 @@
   let welcomePanels = 0;
 
   function welcomeLink(name) {
-    return `welcoming/?repo=${encodeURIComponent(name)}`;
+    return fromRoot(`welcoming/?repo=${encodeURIComponent(name)}`);
   }
 
   function renderWelcome(listElement, issue, repo) {
@@ -823,7 +828,7 @@
     }
     // "How the score works" opens the explanation; the repo fact link opens this project's own breakdown.
     const how = document.createElement("a");
-    how.href = "welcoming/#how";
+    how.href = fromRoot("welcoming/#how");
     how.textContent = t("welcome.how");
     panel.append(lead, list, how);
     listElement.after(panel);
@@ -919,6 +924,26 @@
     startEmpty.hidden = picks.length > 0;
   }
 
+  // The parts of a row that look the same on /for-you/: owner avatar, language dot, the More menu.
+  function rowChrome(node, issue, repo) {
+    const owner = node.querySelector(".issue-owner");
+    if (owner) owner.src = `https://avatars.githubusercontent.com/${encodeURIComponent(issue.repo.split("/")[0])}?s=64`;
+    const lang = node.querySelector(".lang");
+    lang.textContent = repo.language || "";
+    if (repo.language) {
+      const dot = document.createElement("span");
+      dot.className = "lang-dot";
+      dot.dataset.lang = repo.language;
+      dot.setAttribute("aria-hidden", "true");
+      lang.prepend(dot);
+    }
+    const more = node.querySelector(".row-more summary");
+    if (more) {
+      more.textContent = t("issue.more");
+      more.title = t("issue.moreTitle", { name: issue.repo });
+    }
+  }
+
   function renderIssue(issue) {
     const repo = data.repositories[issue.repo];
     const node = template.content.firstElementChild.cloneNode(true);
@@ -935,6 +960,7 @@
     const repoLink = node.querySelector(".repo");
     repoLink.href = repo.url;
     repoLink.textContent = issue.repo;
+    rowChrome(node, issue, repo);
     const onlyRepo = node.querySelector(".only-repo");
     onlyRepo.textContent = t("issue.onlyProject");
     // Keep the visible text as the accessible name (WCAG 2.5.3); the repo goes in the tooltip.
@@ -1029,6 +1055,7 @@
       trackButton.addEventListener("click", () => {
         trackedIssues = tracker.update(siteStorage(), (fresh) => tracker.track(fresh, { url: issue.url, repo: issue.repo, title: issueTitle }, tracker.today()), trackedIssues);
         renderTrack();
+        trackButton.closest("details")?.removeAttribute("open");
         (trackNext.hidden ? trackStop : trackNext).focus();
       });
       trackNext.addEventListener("click", () => {
@@ -1050,7 +1077,6 @@
       });
     }
     node.querySelector(".stars").textContent = t("repo.stars", { count: compact.format(repo.stars) });
-    node.querySelector(".lang").textContent = repo.language || "";
     node.querySelector(".license").textContent = licenseName(repo);
     setAgo(node.querySelector(".updated"), issue.updated, daysAgo(issue.updated));
     setAgo(node.querySelector(".opened"), issue.created,
@@ -1169,7 +1195,7 @@
 
   async function boot() {
     try {
-      const response = await fetch("data/issues.json", { cache: "no-cache" });
+      const response = await fetch(fromRoot("data/issues.json"), { cache: "no-cache" });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       data = await response.json();
       showRepoStars(data.radar_stars);
@@ -1180,6 +1206,10 @@
       loadFailed.hidden = false;
       return;
     }
+    // A locale file that is still loading would rewrite [data-i18n] text after the list is drawn
+    // (back to "Loading issues..."), so wait for it first. Never more than a few seconds.
+    const i18nReady = window.RadarI18n?.ready;
+    if (i18nReady) await Promise.race([i18nReady, new Promise((resolve) => setTimeout(resolve, 4000))]);
 
     const repos = data.repositories;
     const languageCounts = new Map();

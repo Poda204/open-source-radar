@@ -2,12 +2,14 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import vm from "node:vm";
+import { i18nSource } from "./i18n_source.mjs";
 
 // Every page shares one footer, stamped by scripts/chrome.py (scripts/site_chrome.test.mjs checks the
-// rest). This keeps the meta line: who built it, the license and the star link, all translated.
-const pages = ["../site/index.html", "../site/first-pr/index.html", "../site/for-you/index.html", "../site/badge/index.html", "../site/404.html"];
-const keys = ["footer.built", "footer.license", "footer.star"];
-const i18n = readFileSync(new URL("../site/assets/i18n.js", import.meta.url), "utf8");
+// rest). This keeps the meta line: who made it, the license and the star link. footer.made and
+// footer.openSource are English only for now; t() falls back to English per key in the chrome.
+const pages = ["../site/issues/index.html", "../site/first-pr/index.html", "../site/for-you/index.html", "../site/badge/index.html", "../site/404.html"];
+const keys = ["footer.made", "footer.openSource", "footer.star"];
+const i18n = i18nSource();
 
 function messages() {
   const context = {
@@ -19,10 +21,10 @@ function messages() {
   return context.__m;
 }
 
-test("every page has the shared footer with the translated meta line", () => {
+test("every page has the shared footer with the keyed meta line", () => {
   for (const path of pages) {
     const html = readFileSync(new URL(path, import.meta.url), "utf8");
-    const start = html.indexOf('<footer class="site-footer wrap" id="site-map" data-chrome>');
+    const start = html.indexOf('<footer class="site-footer" id="site-map" data-chrome>');
     const end = html.indexOf("</footer>", start);
     assert.notEqual(start, -1, `${path} has the site footer`);
     const footer = html.slice(start, end);

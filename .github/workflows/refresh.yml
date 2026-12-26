@@ -53,6 +53,18 @@ jobs:
             python scripts/radar.py all $FORCE
           fi
 
+      # Radar's own contributors, merged pull requests and good first issues for /community/. Keeps the
+      # committed data/community.json if the API can't be reached, so it never blocks the refresh.
+      - name: Refresh the community page data
+        if: ${{ !inputs.languages }}
+        # The API client waits out rate limits, and the issue scan just used most of the budget. Cap it,
+        # and keep going with the committed data/community.json if it runs out of time.
+        timeout-minutes: 10
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.RADAR_TOKEN || github.token }}
+        run: python scripts/community.py
+
       - name: Summary
         run: |
           python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
@@ -100,7 +112,7 @@ jobs:
         if: ${{ !inputs.languages }}
         run: |
           v=$(git rev-parse HEAD | cut -c1-8)
-          find site -name '*.html' -exec sed -i -E "s#(assets/[a-z0-9-]+\.(js|css))\"#\1?v=$v\"#g" {} +
+          find site -name '*.html' -exec sed -i -E "s#(assets/[a-z0-9/-]+\.(js|css))\"#\1?v=$v\"#g" {} +
 
       - uses: actions/configure-pages@v6
         if: ${{ !inputs.languages }}
